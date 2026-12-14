@@ -1,0 +1,37 @@
+name: discover-companies
+
+# Run by hand (Actions -> discover-companies -> Run workflow) after editing data/candidates.json.
+on:
+  workflow_dispatch:
+
+# Shares the lock with the hourly check so the two never edit data/ at the same time.
+concurrency:
+  group: job-alert
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check candidate companies for India jobs
+        run: python discover.py
+
+      - name: Save the updated company list
+        run: |
+          git config user.name "job-alert-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/config.json data/discovery.md
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "discover: add companies with India jobs"
+          git pull --rebase
+          git push
