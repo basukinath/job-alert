@@ -1,0 +1,59 @@
+name: job-alert
+
+on:
+  # Main trigger: cron-job.org calls this every hour through the GitHub API.
+  workflow_dispatch:
+  # Backup only, in case the external trigger stops. GitHub may run it late.
+  schedule:
+    - cron: "17 */4 * * *"
+
+# Never run two checks at once (they would both send the same alerts).
+concurrency:
+  group: job-alert
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      JOB_ALERT_HOME: ${{ github.workspace }}/data
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Add the ntfy topic from the repository secret
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          python - <<'PY'
+          import json, os
+          path = os.path.join(os.environ["JOB_ALERT_HOME"], "config.json")
+          cfg = json.load(open(path))
+          cfg.setdefault("notify", {})["ntfy_topic"] = os.environ.get("NTFY_TOPIC", "")
+          cfg["notify"]["desktop"] = False
+          json.dump(cfg, open(path, "w"), indent=2)
+          PY
+
+      - name: Check companies for new jobs
+        run: |
+          python job_alert.py run || echo "run exited with an error; see the log below"
+          echo "----- log -----"
+          tail -n 60 data/log.txt || true
+
+      - name: Remember which jobs were already sent
+        run: |
+          git checkout -- data/config.json   # keep the ntfy topic out of the repository
+          git config user.name "job-alert-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/
+          if git diff --cached --quiet; then echo "Nothing new to save"; exit 0; fi
+          git commit -m "job-alert: update seen jobs"
+          git pull --rebase
+          git push
