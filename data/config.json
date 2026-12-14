@@ -1,0 +1,163 @@
+{
+  "profile": {
+    "roles": [
+      "java",
+      "spring",
+      "backend engineer",
+      "software engineer",
+      "software developer",
+      "member of technical staff"
+    ],
+    "role_label": "java",
+    "level": "6+",
+    "locations": [
+      "hyderabad",
+      "remote"
+    ],
+    "college": "NIT Calicut"
+  },
+  "companies": [
+    {
+      "name": "JPMorgan Chase",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+      "careers": ""
+    },
+    {
+      "name": "Wells Fargo",
+      "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs",
+      "careers": ""
+    },
+    {
+      "name": "Oracle",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001",
+      "careers": ""
+    },
+    {
+      "name": "Amazon",
+      "url": "https://www.amazon.jobs",
+      "careers": ""
+    },
+    {
+      "name": "Google",
+      "url": "https://www.google.com/about/careers/applications/",
+      "careers": ""
+    },
+    {
+      "name": "State Street",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global",
+      "careers": ""
+    },
+    {
+      "name": "Fidelity Investments",
+      "url": "https://fmr.wd1.myworkdayjobs.com/FidelityCareers",
+      "careers": ""
+    },
+    {
+      "name": "Salesforce",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
+      "careers": ""
+    },
+    {
+      "name": "Mastercard",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
+      "careers": ""
+    },
+    {
+      "name": "Visa",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa",
+      "careers": ""
+    },
+    {
+      "name": "PayPal",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs",
+      "careers": ""
+    },
+    {
+      "name": "Micron",
+      "url": "https://micron.wd1.myworkdayjobs.com/External",
+      "careers": ""
+    },
+    {
+      "name": "HighRadius",
+      "url": "https://job-boards.greenhouse.io/highradius",
+      "careers": ""
+    },
+    {
+      "name": "Vanguard",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external",
+      "careers": ""
+    },
+    {
+      "name": "Lloyds Technology Centre",
+      "url": "https://lbg.wd3.myworkdayjobs.com/Lloyds_Technology_Centre",
+      "careers": ""
+    },
+    {
+      "name": "Nationwide",
+      "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career_India",
+      "careers": ""
+    },
+    {
+      "name": "The Hartford",
+      "url": "https://thehartford.wd5.myworkdayjobs.com/Careers_External",
+      "careers": ""
+    },
+    {
+      "name": "Amgen",
+      "url": "https://amgen.wd1.myworkdayjobs.com/Careers",
+      "careers": ""
+    },
+    {
+      "name": "Blue Yonder",
+      "url": "https://jda.wd5.myworkdayjobs.com/JDA_Careers",
+      "careers": ""
+    },
+    {
+      "name": "SS&C",
+      "url": "https://ssctech.wd1.myworkdayjobs.com/ssctechnologies",
+      "careers": ""
+    },
+    {
+      "name": "HPE",
+      "url": "https://hpe.wd5.myworkdayjobs.com/ACJobSite",
+      "careers": ""
+    },
+    {
+      "name": "New Relic",
+      "url": "https://job-boards.greenhouse.io/newrelic",
+      "careers": ""
+    },
+    {
+      "name": "GHX",
+      "url": "https://job-boards.greenhouse.io/globalhealthcareexchangeinc",
+      "careers": ""
+    },
+    {
+      "name": "SingleStore",
+      "url": "https://job-boards.greenhouse.io/singlestore",
+      "careers": ""
+    },
+    {
+      "name": "Zenoti",
+      "url": "https://job-boards.greenhouse.io/zenoti",
+      "careers": ""
+    },
+    {
+      "name": "Veeva",
+      "url": "https://jobs.lever.co/veeva",
+      "careers": ""
+    },
+    {
+      "name": "Model N",
+      "url": "https://jobs.lever.co/modeln",
+      "careers": ""
+    }
+  ],
+  "check_every_minutes": 60,
+  "notify": {
+    "desktop": false,
+    "ntfy_topic": "",
+    "telegram_bot_token": "",
+    "telegram_chat_id": ""
+  }
+}
