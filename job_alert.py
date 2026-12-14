@@ -309,7 +309,7 @@ def ask_yes(prompt, default=True):
 # HTTP (standard library only; falls back to the system's curl if Python's
 # own certificates are missing, which happens with python.org installs on Mac)
 # --------------------------------------------------------------------------- #
-_state = {"curl": False, "last_workday": 0.0, "workday_blocked": False}
+_state = {"curl": False, "last_workday": 0.0, "workday_blocked": set()}  # hosts that answered 429 this run
 
 
 def _via_urllib(url, method, data, headers):
@@ -342,7 +342,7 @@ def _is_cert_error(e):
 
 def http(url, method="GET", body=None, want="json", workday=False):
     host = urllib.parse.urlparse(url).netloc
-    if workday and _state["workday_blocked"]:
+    if workday and host in _state["workday_blocked"]:
         raise FetchError("Workday asked us to slow down; trying again at the next check")
     data = json.dumps(body).encode() if body is not None else None
     headers = {"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9",
@@ -380,7 +380,7 @@ def http(url, method="GET", body=None, want="json", workday=False):
                 raise FetchError(f"{host} sent back a page instead of job data (it may be blocking scripts)")
         if code == 429:
             if workday:
-                _state["workday_blocked"] = True
+                _state["workday_blocked"].add(host)
                 raise FetchError("Workday asked us to slow down; trying again at the next check")
             err = FetchError(f"{host} is rate-limiting us")
             time.sleep(5)
