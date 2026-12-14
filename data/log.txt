@@ -25,3 +25,118 @@
 [2026-12-14 21:59] Zenoti: started watching. You'll be alerted about jobs posted from now on.
 [2026-12-14 21:59] Veeva: started watching. You'll be alerted about jobs posted from now on.
 [2026-12-14 21:59] Model N: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:43] JPMorgan Chase: 0 new matching job(s)
+[2026-12-14 22:43] Wells Fargo: couldn't check (Workday asked us to slow down; trying again at the next check)
+[2026-12-14 22:43] Oracle: 0 new matching job(s)
+[2026-12-14 22:43] Amazon: 0 new matching job(s)
+[2026-12-14 22:43] Google: 0 new matching job(s)
+[2026-12-14 22:43] State Street: couldn't check (Workday asked us to slow down; trying again at the next check)
+[2026-12-14 22:43] Fidelity Investments: couldn't check (Workday asked us to slow down; trying again at the next check)
+[2026-12-14 22:43] Salesforce: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:43] Mastercard: couldn't check (Workday asked us to slow down; trying again at the next check)
+[2026-12-14 22:43] Visa: couldn't check (Workday asked us to slow down; trying again at the next check)
+[2026-12-14 22:43] PayPal: couldn't check (Workday asked us to slow down; trying again at the next check)
+[2026-12-14 22:43] Micron: couldn't check (Workday asked us to slow down; trying again at the next check)
+[2026-12-14 22:43] HighRadius: 0 new matching job(s)
+[2026-12-14 22:43] Vanguard: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:43] Lloyds Technology Centre: couldn't check (Workday asked us to slow down; trying again at the next check)
+[2026-12-14 22:43] Nationwide: couldn't check (Workday asked us to slow down; trying again at the next check)
+[2026-12-14 22:43] The Hartford: couldn't check (Workday asked us to slow down; trying again at the next check)
+[2026-12-14 22:44] Amgen: couldn't check (Workday asked us to slow down; trying again at the next check)
+[2026-12-14 22:44] Blue Yonder: couldn't check (Workday asked us to slow down; trying again at the next check)
+[2026-12-14 22:44] SS&C: couldn't check (Workday asked us to slow down; trying again at the next check)
+[2026-12-14 22:44] HPE: couldn't check (Workday asked us to slow down; trying again at the next check)
+[2026-12-14 22:44] New Relic: 0 new matching job(s)
+[2026-12-14 22:44] GHX: 0 new matching job(s)
+[2026-12-14 22:44] SingleStore: 0 new matching job(s)
+[2026-12-14 22:44] Zenoti: 0 new matching job(s)
+[2026-12-14 22:44] Veeva: 0 new matching job(s)
+[2026-12-14 22:44] Model N: 0 new matching job(s)
+[2026-12-14 22:44] Arcesium: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Databricks: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Cloudflare: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Twilio: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Okta: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] MongoDB: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Elastic: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Datadog: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] GitLab: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Zscaler: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Harness: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Glean: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Razorpay: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Groww: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] InMobi: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Agoda: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Coinbase: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Rubrik: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Druva: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Stripe: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Palantir: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] CRED: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Meesho: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Paytm: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Freshworks: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] PhonePe: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Swiggy: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Snowflake: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Atlan: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] DevRev: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] HackerRank: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Turing: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Observe.AI: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Commvault: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Netskope: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Sumo Logic: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] YugabyteDB: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Fivetran : started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Mixpanel: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Zuora: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Airbnb: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Glance: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Sigmoid: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Nasdaq: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Figma: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Binance: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] JFrog: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Fastly: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Vonage: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Five9: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] NICE: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Toast: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] ChargePoint: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Tower Research Capital: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Qube Research & Technologies: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Graviton Research Capital: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] IMC: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Da Vinci: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Zeta: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Mindtickle: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Coupa: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] LinkedIn: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Findem: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Brillio: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Crypto: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Smart Working Solutions: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Sarvam: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Notion: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] OpenAI: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Redis: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Elevenlabs: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Spotdraft: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Zomato: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Grab: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Experian: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Bosch Group: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Continental: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] ValueLabs: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Whatfix: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Arista Networks: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Western Digital: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Anthropic: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Cubic: couldn't check (Workday asked us to slow down; trying again at the next check)
+[2026-12-14 22:44] Zelis: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:44] Walmart: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:45] Expedia: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:45] Postman: started watching. You'll be alerted about jobs posted from now on.
+[2026-12-14 22:45] Uniphore: started watching. You'll be alerted about jobs posted from now on.
