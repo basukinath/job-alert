@@ -505,7 +505,33 @@
       "210816748": 1797354093,
       "210817055": 1797354093,
       "210817096": 1797354093,
-      "210817341": 1797354093
+      "210817341": 1797354093,
+      "210778356": 1797357700,
+      "210779304": 1797357700,
+      "210781312": 1797357700,
+      "210785780": 1797357700,
+      "210793619": 1797357700,
+      "210801495": 1797357700,
+      "210806474": 1797357700,
+      "210809407": 1797357700,
+      "210810983": 1797357700,
+      "210813750": 1797357700,
+      "210815230": 1797357700,
+      "210815311": 1797357700,
+      "210815363": 1797357700,
+      "210815554": 1797357700,
+      "210815603": 1797357700,
+      "210815696": 1797357700,
+      "210816409": 1797357700,
+      "210816425": 1797357700,
+      "210817008": 1797357700,
+      "210817401": 1797357700,
+      "210817492": 1797357700,
+      "210817506": 1797357700,
+      "210815303": 1797357700,
+      "210815302": 1797357700,
+      "210815308": 1797357700,
+      "210815340": 1797357700
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -750,7 +776,20 @@
       "354025": 1797354115,
       "354026": 1797354115,
       "354035": 1797354115,
-      "354063": 1797354115
+      "354063": 1797354115,
+      "353772": 1797357705,
+      "337032": 1797357705,
+      "338844": 1797357705,
+      "348603": 1797357705,
+      "349085": 1797357705,
+      "353674": 1797357705,
+      "353921": 1797357705,
+      "353925": 1797357705,
+      "353923": 1797357705,
+      "354052": 1797357705,
+      "354077": 1797357705,
+      "353800": 1797357705,
+      "353824": 1797357705
     },
     "amazon": {
       "10628172": 1797285549,
@@ -1127,7 +1166,8 @@
       "94329294376837830": 1797346913,
       "126786890513687238": 1797350522,
       "116046860933571270": 1797350522,
-      "140649520231785158": 1797350522
+      "140649520231785158": 1797350522,
+      "72862442241041094": 1797357711
     },
     "greenhouse:highradius": {
       "6542907003": 1797285550,
@@ -2387,7 +2427,9 @@
       "/job/Virginia---Mclean/Senior-Account-Executive--Tableau--Department-of-War_JR372322": 1797354158,
       "/job/California---San-Francisco/Director--Qualified-Success-Architecture_JR362355-1": 1797354158,
       "/job/India---Bangalore/Senior-Manager--Workplace-Events_JR372353": 1797354158,
-      "/job/New-York---New-York/Enterprise-Security-Partner--Multiple-Levels----Senior-Analyst---Lead---Senior-Lead_JR359834": 1797354158
+      "/job/New-York---New-York/Enterprise-Security-Partner--Multiple-Levels----Senior-Analyst---Lead---Senior-Lead_JR359834": 1797354158,
+      "/job/District-of-Columbia---Washington/CS-Enablement-Manager--Qualified_JR371448": 1797357736,
+      "/job/California---San-Francisco/Customer-Operations-Director---Qualified_JR371450": 1797357736
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -4739,7 +4781,8 @@
       "8487283": 1797343444,
       "8336793": 1797347004,
       "8468298": 1797354281,
-      "8487846": 1797354281
+      "8487846": 1797354281,
+      "8153218": 1797357792
     },
     "greenhouse:elastic": {
       "7768040": 1797288262,
@@ -5488,7 +5531,9 @@
       "8463973": 1797332582,
       "8484543": 1797336278,
       "8471177": 1797336278,
-      "8469588": 1797354281
+      "8469588": 1797354281,
+      "7172466": 1797357793,
+      "7759965": 1797357793
     },
     "greenhouse:gitlab": {
       "8955474002": 1797288263,
@@ -5723,7 +5768,8 @@
       "8977490002": 1797318262,
       "8985127002": 1797325454,
       "8985119002": 1797329070,
-      "8981301002": 1797354282
+      "8981301002": 1797354282,
+      "8986627002": 1797357793
     },
     "greenhouse:zscaler": {
       "5280084007": 1797288263,
@@ -6917,7 +6963,8 @@
       "8486517": 1797289401,
       "8460673": 1797350679,
       "8475722": 1797350679,
-      "8417743": 1797354282
+      "8417743": 1797354282,
+      "8470800": 1797357794
     },
     "greenhouse:rubrik": {
       "8230703": 1797288263,
@@ -8508,7 +8555,8 @@
       "c8392d01-4ed5-4fbb-b622-61b02119991f": 1797288270,
       "90880e44-06b6-4fd3-a651-9b4a2616e730": 1797288270,
       "b1e79ea6-5f63-46a0-b341-df4105d8807c": 1797288270,
-      "fdd102ff-f128-462e-b5eb-7f48984f0df3": 1797336286
+      "fdd102ff-f128-462e-b5eb-7f48984f0df3": 1797336286,
+      "3b8bca27-382f-4750-8dee-fa79f1d0a9c6": 1797357796
     },
     "smartrecruiters:freshworks": {
       "744000167045390": 1797288270,
@@ -9981,7 +10029,8 @@
       "8098142": 1797288273,
       "8247021": 1797288273,
       "8266001": 1797288273,
-      "8290199": 1797288273
+      "8290199": 1797288273,
+      "8485782": 1797357800
     },
     "greenhouse:airbnb": {
       "8485054": 1797288273,
@@ -11545,7 +11594,12 @@
       "8487858": 1797354315,
       "8486750": 1797354315,
       "8476794": 1797354315,
-      "8405968": 1797354315
+      "8405968": 1797354315,
+      "8464994": 1797357802,
+      "8486737": 1797357802,
+      "8486754": 1797357802,
+      "8477194": 1797357802,
+      "8477183": 1797357802
     },
     "greenhouse:chargepoint": {
       "8969193002": 1797288274,
@@ -13645,7 +13699,8 @@
       "96d70065-38c7-4dc4-a58a-126eff528ea8": 1797311070,
       "ede45956-201e-4f46-b149-9952753cae25": 1797321800,
       "4dc968e0-933f-4081-a84f-c7597e92ad48": 1797332618,
-      "a2321d29-953b-4246-bdf3-f1e4168aa338": 1797354322
+      "a2321d29-953b-4246-bdf3-f1e4168aa338": 1797354322,
+      "a4453a40-6853-4361-a7c0-99accafae797": 1797357811
     },
     "ashby:redis": {
       "d6bbd442-7068-478b-9621-2d7d6cc1e7f7": 1797288280,
@@ -13767,7 +13822,10 @@
       "2a99d0a0-adae-41b5-a7ef-f1d3faee60a7": 1797288280,
       "445bbe06-55ea-4bce-ac3c-2f4b85841872": 1797293088,
       "71b1f886-593a-43a3-86db-1ab8e2a83496": 1797293088,
-      "ec95ed66-4bf5-4821-bc69-96e0b1b54c16": 1797329101
+      "ec95ed66-4bf5-4821-bc69-96e0b1b54c16": 1797329101,
+      "777342d9-9256-4227-8aaa-8bd8e4b6a08b": 1797357811,
+      "ee02db36-19e1-4a0c-9b74-4cc8cda524df": 1797357811,
+      "44f6bfc2-f5c3-45ff-98a2-229be504914b": 1797357811
     },
     "ashby:spotdraft": {
       "62a79224-efa6-4a0d-8cfc-29ab3fc48f7d": 1797288280,
@@ -15814,7 +15872,10 @@
       "744000167240879": 1797350709,
       "744000167239746": 1797350709,
       "744000167264489": 1797354328,
-      "744000167262129": 1797354328
+      "744000167262129": 1797354328,
+      "744000167280109": 1797357818,
+      "744000167270919": 1797357818,
+      "744000167268690": 1797357818
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -16366,7 +16427,8 @@
       "744000167246995": 1797350710,
       "744000167261380": 1797354330,
       "744000167260680": 1797354330,
-      "744000167260249": 1797354330
+      "744000167260249": 1797354330,
+      "744000167274279": 1797357820
     },
     "smartrecruiters:valuelabs": {
       "111917501": 1797288286
@@ -16966,7 +17028,8 @@
       "744000167063392": 1797300203,
       "744000167054174": 1797300203,
       "744000167108719": 1797325490,
-      "744000167104559": 1797325490
+      "744000167104559": 1797325490,
+      "744000167276664": 1797357822
     },
     "greenhouse:anthropic": {
       "5456619008": 1797288288,
@@ -17715,7 +17778,8 @@
       "/job/India-Hyderabad/Contracts---Data-Management-Specialist_JR111945": 1797288293,
       "/job/US-GA-Atlanta/Sr-Manager--Quality-Assurance_JR111521": 1797288293,
       "/job/US-FL-St-Petersburg/Expert-Claims-Review-Training-and-Quality-Assurance-Specialist_JR112053": 1797288293,
-      "/job/US-GA-Atlanta/Director--Workday-Financials_JR111897": 1797288293
+      "/job/US-GA-Atlanta/Director--Workday-Financials_JR111897": 1797288293,
+      "/job/US-NY-Remote/Litigator_JR112048": 1797357827
     },
     "workday:walmart/WalmartExternal": {
       "/job/USA-MO-KANSAS-CITY-06247-SAMS-CLUB/Tire---Battery-Technician---Automotive_R-2738808": 1797288298,
@@ -17741,7 +17805,8 @@
       "/job/USA-MD-SEVERN-01875-WM-SUPERCENTER/Coach-Ops-Mgr-Trainee_R-2738485-1": 1797311092,
       "/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2600904-1": 1797314699,
       "/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2650514": 1797325500,
-      "/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--SOFTWARE-ENGINEER_R-2719550": 1797339836
+      "/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--SOFTWARE-ENGINEER_R-2719550": 1797339836,
+      "/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--DATA-ENGINEER_R-2738274": 1797357832
     },
     "workday:expedia/search": {
       "/job/Washington---Seattle-Campus/Software-Development-Engineer-II---Marketplace-Technology_R-111891": 1797288304,
@@ -17797,7 +17862,9 @@
       "/job/UK---London/Software-Development-Engineer-III_R-104524-1": 1797347057,
       "/job/Washington---Seattle-Campus/Senior-Manager--Finance_R-110597": 1797350729,
       "/job/Washington---Seattle-Campus/Senior-Manager--Software-Development-Engineering_R-112093": 1797350729,
-      "/job/Washington---Seattle-Campus/Principal-Machine-Learning-Scientist---Search-and-Recommendations_R-108448-1": 1797354349
+      "/job/Washington---Seattle-Campus/Principal-Machine-Learning-Scientist---Search-and-Recommendations_R-108448-1": 1797354349,
+      "/job/Washington---Seattle-Campus/Lifecycle-Marketing-Director_R-111942-1": 1797357839,
+      "/job/Washington---Seattle-Campus/Applied-Scientist-III_R-111292-1": 1797357839
     },
     "workday:postman/careers": {
       "/job/NYC-NY-US/Frontier-AI-Engineer_JR1000136": 1797288308,
@@ -19665,6 +19732,62 @@
         [
           "Recruiters at Nationwide",
           "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Oracle",
+      "when": "15 Dec, 06:01 PM",
+      "job": {
+        "id": "353800",
+        "title": "Senior Application Software Engineer",
+        "location": "HYDERABAD, TELANGANA, India",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353800",
+        "age_h": 24.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Oracle%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Oracle",
+          "https://www.linkedin.com/search/results/people/?keywords=Oracle%20java%20India"
+        ],
+        [
+          "Recruiters at Oracle",
+          "https://www.linkedin.com/search/results/people/?keywords=Oracle%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Elevenlabs",
+      "when": "15 Dec, 06:03 PM",
+      "job": {
+        "id": "777342d9-9256-4227-8aaa-8bd8e4b6a08b",
+        "title": "Full-Stack Engineer (Backend Leaning) - Poland",
+        "location": "Poland, Warsaw, Remote",
+        "url": "https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b",
+        "age_h": 0.7645371708333333,
+        "precision": "time",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Elevenlabs%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Elevenlabs",
+          "https://www.linkedin.com/search/results/people/?keywords=Elevenlabs%20java%20India"
+        ],
+        [
+          "Recruiters at Elevenlabs",
+          "https://www.linkedin.com/search/results/people/?keywords=Elevenlabs%20recruiter%20India"
         ]
       ]
     }
