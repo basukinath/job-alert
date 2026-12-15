@@ -358,7 +358,16 @@
       "210816173": 1797318094,
       "210816571": 1797318094,
       "210817277": 1797318094,
-      "210817297": 1797318094
+      "210817297": 1797318094,
+      "210808194": 1797321693,
+      "210809302": 1797321693,
+      "210812580": 1797321693,
+      "210814201": 1797321693,
+      "210816196": 1797321693,
+      "210816538": 1797321693,
+      "210816539": 1797321693,
+      "210816541": 1797321693,
+      "210817298": 1797321693
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -795,7 +804,12 @@
       "10629107": 1797318118,
       "10629162": 1797318118,
       "10629157": 1797318118,
-      "10624736": 1797318118
+      "10624736": 1797318118,
+      "10629106": 1797321698,
+      "10621731": 1797321698,
+      "10629173": 1797321698,
+      "10629174": 1797321698,
+      "10629175": 1797321698
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -880,7 +894,10 @@
       "8010303003": 1797285550,
       "6558030003": 1797285550,
       "8012858003": 1797285550,
-      "8033180003": 1797285550
+      "8033180003": 1797285550,
+      "8026167003": 1797321738,
+      "8196365003": 1797321738,
+      "8196368003": 1797321738
     },
     "greenhouse:newrelic": {
       "5497332008": 1797285550,
@@ -2030,7 +2047,11 @@
       "/job/California---San-Francisco/Agentic-Customer-Success-Manager--Senior-Manager_JR343794": 1797303751,
       "/job/India---Bangalore---Remote/Customer-Success-Manager--Manager_JR363721": 1797314545,
       "/job/India---Bangalore/Manager-Technical-Consulting--Salesforce-Financial-Services-_JR372339": 1797318150,
-      "/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173": 1797318150
+      "/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173": 1797318150,
+      "/job/India---Bangalore/Senior-Technical-Architect---Revenue-Cloud_JR372344": 1797321722,
+      "/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1": 1797321722,
+      "/job/Finland---Espoo/Named-Account-Executive_JR371746": 1797321722,
+      "/job/India---Bangalore/Salesforce-Platform-Security-Architect---Security-Hub_JR372343-1": 1797321722
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -2094,7 +2115,8 @@
       "5239627007": 1797288262,
       "5292191007": 1797288262,
       "5204600007": 1797288262,
-      "5292884007": 1797288262
+      "5292884007": 1797288262,
+      "4802437007": 1797321774
     },
     "greenhouse:databricks": {
       "8805655002": 1797288262,
@@ -5680,7 +5702,8 @@
       "5156075007": 1797288263,
       "5139660007": 1797288263,
       "5322018007": 1797293048,
-      "5281290007": 1797296565
+      "5281290007": 1797296565,
+      "5324364007": 1797321775
     },
     "greenhouse:harnessinc": {
       "5088981007": 1797288263,
@@ -9715,7 +9738,8 @@
       "8411290": 1797288273,
       "8336959": 1797288273,
       "8349111": 1797288273,
-      "8486645": 1797311066
+      "8486645": 1797311066,
+      "8382057": 1797321783
     },
     "greenhouse:glance": {
       "7528890": 1797288273,
@@ -11655,7 +11679,8 @@
       "311bae0b-c6fb-433b-a1a0-f1626da9a906": 1797288277,
       "19dd7d9d-a44e-4fc6-90f4-ce87dd10102d": 1797288277,
       "fa250ba5-b54e-4660-bc2f-abdfebcc8a5f": 1797288277,
-      "238047a1-f7ac-430b-a255-9ccf9d2f31ea": 1797288277
+      "238047a1-f7ac-430b-a255-9ccf9d2f31ea": 1797288277,
+      "70fb4c72-d45a-499a-8944-b8a689089272": 1797321797
     },
     "lever:linkedin": {
       "5a4596c4-11c4-4852-821d-33dc3b529012": 1797288277,
@@ -13128,7 +13153,8 @@
       "52b36b1f-1fa9-413c-a4e2-186a71a9116b": 1797300194,
       "e9551d67-d247-483f-8e5b-1d6002ce9f3a": 1797303872,
       "176b9de4-a5cf-4655-987c-872da1f5fe57": 1797311070,
-      "96d70065-38c7-4dc4-a58a-126eff528ea8": 1797311070
+      "96d70065-38c7-4dc4-a58a-126eff528ea8": 1797311070,
+      "ede45956-201e-4f46-b149-9952753cae25": 1797321800
     },
     "ashby:redis": {
       "d6bbd442-7068-478b-9621-2d7d6cc1e7f7": 1797288280,
@@ -13697,7 +13723,8 @@
       "744000167081959": 1797307411,
       "744000167081369": 1797307411,
       "744000167081109": 1797307411,
-      "744000167084124": 1797311072
+      "744000167084124": 1797311072,
+      "744000167096479": 1797321802
     },
     "smartrecruiters:experian": {
       "744000167032789": 1797288283,
@@ -15172,7 +15199,19 @@
       "744000167089935": 1797318278,
       "744000167090534": 1797318278,
       "744000167090929": 1797318278,
-      "744000167090809": 1797318278
+      "744000167090809": 1797318278,
+      "744000167099776": 1797321806,
+      "744000167100069": 1797321806,
+      "744000167098589": 1797321806,
+      "744000167093850": 1797321806,
+      "744000167095599": 1797321806,
+      "744000167095551": 1797321806,
+      "744000167095498": 1797321806,
+      "744000167095418": 1797321806,
+      "744000167095240": 1797321806,
+      "744000167094478": 1797321806,
+      "744000167093763": 1797321806,
+      "744000167094298": 1797321806
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -18035,7 +18074,13 @@
       "/job/IND-Hyderabad-Aparna/Associate-Project-Manager---Launch-Readiness_REQ_50690": 1797318283
     }
   },
-  "details": {},
+  "details": {
+    "workday:salesforce/External_Career_Site|/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1": {
+      "y": 6,
+      "loc": "India - Hyderabad | India - Bangalore",
+      "t": 1797321722
+    }
+  },
   "alerts": [
     {
       "company": "JPMorgan Chase",
@@ -18311,6 +18356,118 @@
         [
           "Recruiters at Cubic",
           "https://www.linkedin.com/search/results/people/?keywords=Cubic%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "JPMorgan Chase",
+      "when": "15 Dec, 08:01 AM",
+      "job": {
+        "id": "210816538",
+        "title": "Software Engineer III Mainframe Developer",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816538",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20NIT%20Calicut"
+        ],
+        [
+          "Javas at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20java%20India"
+        ],
+        [
+          "Recruiters at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "JPMorgan Chase",
+      "when": "15 Dec, 08:01 AM",
+      "job": {
+        "id": "210816539",
+        "title": "Software Engineer III Java, AWS, Agentic AI;",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816539",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20NIT%20Calicut"
+        ],
+        [
+          "Javas at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20java%20India"
+        ],
+        [
+          "Recruiters at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "JPMorgan Chase",
+      "when": "15 Dec, 08:01 AM",
+      "job": {
+        "id": "210816541",
+        "title": "Lead Software Engineer Java, AWS, Agentic AI, strong system design and architecture",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816541",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20NIT%20Calicut"
+        ],
+        [
+          "Javas at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20java%20India"
+        ],
+        [
+          "Recruiters at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Salesforce",
+      "when": "15 Dec, 08:02 AM",
+      "job": {
+        "id": "/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1",
+        "title": "Software Engineering, SMTS/MTS (Backend + Kubernetes/Docker/Helm)",
+        "location": "India - Hyderabad | India - Bangalore",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": 6
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Salesforce%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Salesforce",
+          "https://www.linkedin.com/search/results/people/?keywords=Salesforce%20java%20India"
+        ],
+        [
+          "Recruiters at Salesforce",
+          "https://www.linkedin.com/search/results/people/?keywords=Salesforce%20recruiter%20India"
         ]
       ]
     }
