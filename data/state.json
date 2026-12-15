@@ -531,7 +531,47 @@
       "210815303": 1797357700,
       "210815302": 1797357700,
       "210815308": 1797357700,
-      "210815340": 1797357700
+      "210815340": 1797357700,
+      "210747513": 1797361298,
+      "210764119": 1797361298,
+      "210779561": 1797361298,
+      "210781308": 1797361298,
+      "210781309": 1797361298,
+      "210782036": 1797361298,
+      "210787782": 1797361298,
+      "210787993": 1797361298,
+      "210791679": 1797361298,
+      "210802699": 1797361298,
+      "210808429": 1797361298,
+      "210808619": 1797361298,
+      "210814021": 1797361298,
+      "210814690": 1797361298,
+      "210815285": 1797361298,
+      "210815512": 1797361298,
+      "210815551": 1797361298,
+      "210815599": 1797361298,
+      "210815629": 1797361298,
+      "210815641": 1797361298,
+      "210815651": 1797361298,
+      "210815888": 1797361298,
+      "210816415": 1797361298,
+      "210816771": 1797361298,
+      "210816781": 1797361298,
+      "210816820": 1797361298,
+      "210816873": 1797361298,
+      "210816875": 1797361298,
+      "210816902": 1797361298,
+      "210816907": 1797361298,
+      "210816978": 1797361298,
+      "210816987": 1797361298,
+      "210816999": 1797361298,
+      "210817065": 1797361298,
+      "210817077": 1797361298,
+      "210817081": 1797361298,
+      "210817237": 1797361298,
+      "210817249": 1797361298,
+      "210817260": 1797361298,
+      "210817430": 1797361298
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -789,7 +829,12 @@
       "354052": 1797357705,
       "354077": 1797357705,
       "353800": 1797357705,
-      "353824": 1797357705
+      "353824": 1797357705,
+      "341363": 1797361304,
+      "349084": 1797361304,
+      "350795": 1797361304,
+      "354076": 1797361304,
+      "354079": 1797361304
     },
     "amazon": {
       "10628172": 1797285549,
@@ -1131,7 +1176,11 @@
       "10629344": 1797346912,
       "10629317": 1797346912,
       "10629369": 1797350521,
-      "10624848": 1797354117
+      "10624848": 1797354117,
+      "10630090": 1797361306,
+      "10629931": 1797361306,
+      "10629933": 1797361306,
+      "10630097": 1797361306
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -2429,7 +2478,12 @@
       "/job/India---Bangalore/Senior-Manager--Workplace-Events_JR372353": 1797354158,
       "/job/New-York---New-York/Enterprise-Security-Partner--Multiple-Levels----Senior-Analyst---Lead---Senior-Lead_JR359834": 1797354158,
       "/job/District-of-Columbia---Washington/CS-Enablement-Manager--Qualified_JR371448": 1797357736,
-      "/job/California---San-Francisco/Customer-Operations-Director---Qualified_JR371450": 1797357736
+      "/job/California---San-Francisco/Customer-Operations-Director---Qualified_JR371450": 1797357736,
+      "/job/California---San-Francisco/Staff---Senior-Staff-Data-Platform-Engineer---Slack_JR365133-1": 1797361335,
+      "/job/Saudi-Arabia---Riyadh/Principal-Solution-Engineer---KSA_JR372224": 1797361335,
+      "/job/California---San-Francisco/Sr-Director-Product-Design---Messaging_JR369201-1": 1797361335,
+      "/job/Illinois---Chicago/Customer-Success-Manager--Own-from-Salesforce-_JR369941": 1797361335,
+      "/job/California---San-Francisco/Senior-Manager--Financial-Planning---Analysis_JR370494": 1797361335
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -3974,7 +4028,8 @@
       "8280711": 1797288262,
       "8476045": 1797311059,
       "8478015": 1797350678,
-      "8435213": 1797350678
+      "8435213": 1797350678,
+      "8486557": 1797361386
     },
     "greenhouse:okta": {
       "7992071": 1797288262,
@@ -4322,7 +4377,10 @@
       "8486467": 1797300170,
       "8485354": 1797329069,
       "8468181": 1797347004,
-      "6948361": 1797350678
+      "6948361": 1797350678,
+      "8488025": 1797361386,
+      "8488167": 1797361386,
+      "8486261": 1797361386
     },
     "greenhouse:mongodb": {
       "8462940": 1797288262,
@@ -5122,7 +5180,8 @@
       "8435426": 1797288262,
       "8487262": 1797339784,
       "8487295": 1797343444,
-      "8463921": 1797354281
+      "8463921": 1797354281,
+      "8337827": 1797361386
     },
     "greenhouse:datadog": {
       "7194969": 1797288262,
@@ -5769,7 +5828,8 @@
       "8985127002": 1797325454,
       "8985119002": 1797329070,
       "8981301002": 1797354282,
-      "8986627002": 1797357793
+      "8986627002": 1797357793,
+      "8982284002": 1797361386
     },
     "greenhouse:zscaler": {
       "5280084007": 1797288263,
@@ -6129,7 +6189,9 @@
       "5267233007": 1797336278,
       "5327396007": 1797354282,
       "5327400007": 1797354282,
-      "5298611007": 1797354282
+      "5298611007": 1797354282,
+      "5287744007": 1797361386,
+      "5327644007": 1797361386
     },
     "greenhouse:harnessinc": {
       "5088981007": 1797288263,
@@ -7970,7 +8032,9 @@
       "8467496": 1797350680,
       "8325023": 1797354282,
       "8195478": 1797354282,
-      "8476324": 1797354282
+      "8476324": 1797354282,
+      "8398395": 1797361388,
+      "8485422": 1797361388
     },
     "lever:palantir": {
       "6ed76ce8-4156-4b60-b120-403538bd66cd": 1797288266,
@@ -8671,7 +8735,8 @@
       "744000135243939": 1797288270,
       "744000134600399": 1797288270,
       "744000121531857": 1797288270,
-      "744000167225110": 1797347011
+      "744000167225110": 1797347011,
+      "744000167281645": 1797361423
     },
     "smartrecruiters:phonepelimited": {
       "1000000000008622": 1797288272,
@@ -9467,7 +9532,8 @@
       "8155938": 1797288272,
       "8121555": 1797288272,
       "7527218": 1797288272,
-      "8463448": 1797339805
+      "8463448": 1797339805,
+      "8474075": 1797361425
     },
     "greenhouse:turing": {
       "6128357004": 1797288272,
@@ -10429,7 +10495,8 @@
       "4546126009": 1797288273,
       "4536822009": 1797288273,
       "4548318009": 1797300181,
-      "4536313009": 1797354314
+      "4536313009": 1797354314,
+      "4541522009": 1797361427
     },
     "greenhouse:figma": {
       "6280374004": 1797288273,
@@ -11599,7 +11666,14 @@
       "8486737": 1797357802,
       "8486754": 1797357802,
       "8477194": 1797357802,
-      "8477183": 1797357802
+      "8477183": 1797357802,
+      "8488222": 1797361427,
+      "8488172": 1797361427,
+      "8488148": 1797361427,
+      "8488174": 1797361427,
+      "8488233": 1797361427,
+      "8488232": 1797361427,
+      "8485113": 1797361427
     },
     "greenhouse:chargepoint": {
       "8969193002": 1797288274,
@@ -14713,7 +14787,8 @@
       "744000167159619": 1797336320,
       "744000167228709": 1797347031,
       "744000167255199": 1797350705,
-      "744000167249689": 1797350705
+      "744000167249689": 1797350705,
+      "744000167279080": 1797361474
     },
     "smartrecruiters:boschgroup": {
       "744000167039714": 1797288285,
@@ -15875,7 +15950,11 @@
       "744000167262129": 1797354328,
       "744000167280109": 1797357818,
       "744000167270919": 1797357818,
-      "744000167268690": 1797357818
+      "744000167268690": 1797357818,
+      "744000167289709": 1797361477,
+      "744000167287144": 1797361477,
+      "744000167283219": 1797361477,
+      "744000167280240": 1797361477
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -16662,7 +16741,8 @@
       "744000001334065": 1797288287,
       "743999996527085": 1797288287,
       "743999996526905": 1797288287,
-      "744000167241100": 1797350712
+      "744000167241100": 1797350712,
+      "744000167286679": 1797361479
     },
     "smartrecruiters:westerndigital": {
       "744000167043889": 1797288288,
@@ -17756,7 +17836,9 @@
       "5510980008": 1797314689,
       "5510792008": 1797350713,
       "5510789008": 1797350713,
-      "5510796008": 1797354332
+      "5510796008": 1797354332,
+      "5511626008": 1797361481,
+      "5504358008": 1797361481
     },
     "workday:zelis/ZelisCareers": {
       "/job/Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797288293,
@@ -17864,7 +17946,8 @@
       "/job/Washington---Seattle-Campus/Senior-Manager--Software-Development-Engineering_R-112093": 1797350729,
       "/job/Washington---Seattle-Campus/Principal-Machine-Learning-Scientist---Search-and-Recommendations_R-108448-1": 1797354349,
       "/job/Washington---Seattle-Campus/Lifecycle-Marketing-Director_R-111942-1": 1797357839,
-      "/job/Washington---Seattle-Campus/Applied-Scientist-III_R-111292-1": 1797357839
+      "/job/Washington---Seattle-Campus/Applied-Scientist-III_R-111292-1": 1797357839,
+      "/job/Spain---Madrid/Senior-Business-Programs-Manager_R-111897": 1797361497
     },
     "workday:postman/careers": {
       "/job/NYC-NY-US/Frontier-AI-Engineer_JR1000136": 1797288308,
@@ -17886,7 +17969,8 @@
       "/job/Bangalore-India/Software-Engineer_JR1000159": 1797288308,
       "/job/Bangalore-India/Solutions-Architect_JR1000160-1": 1797288308,
       "/job/Austin-TX-US/Senior-Fullstack-Engineer---Codegen_JR1000011": 1797288308,
-      "/job/NYC-NY-US/Software-Engineer---Fern_JR1000037": 1797288308
+      "/job/NYC-NY-US/Software-Engineer---Fern_JR1000037": 1797288308,
+      "/job/NYC-NY-US/Senior-Engineering-Manager_JR1000169": 1797361501
     },
     "workday:uniphore/Uniphore": {
       "/job/USA---CA---Palo-Alto/VP-Product-Marketing_JR101268": 1797288312,
@@ -18175,7 +18259,10 @@
       "/job/India-GCC-Puppalaguda-Village/IND-Staff-Engineer--Infrastructure---Windows-Platform-Engineer_R2628130": 1797325414,
       "/job/India-GCC-Puppalaguda-Village/IND-Staff-Engineer--Infrastructure---Linux-Platform-Engineer_R2628129": 1797325414,
       "/job/Charlotte-NC/Cloud-Security-Engineering---Cyber---Talent-Community_R2627914": 1797350631,
-      "/job/Hartford-CT/Staff-Data-Engineer---AI---Data-Platforms---Talent-Community_R2627954": 1797350631
+      "/job/Hartford-CT/Staff-Data-Engineer---AI---Data-Platforms---Talent-Community_R2627954": 1797350631,
+      "/job/Carlsbad-CA/Small-Business-Field-Sales-Territory-Manager---San-Diego-County_R2628127": 1797361367,
+      "/job/India-GCC-Puppalaguda-Village/IND-Staff-Engineer--Infrastructure---Linux-Platform-Engineer_R2627295": 1797361367,
+      "/job/Hartford-CT/Actuarial-Analyst-Global-Specialty-Reserving_R2628109": 1797361367
     },
     "workday:jda/JDA_Careers": {
       "/job/Monterrey/Sr-Support-Engineer-1---WMS_263138": 1797289375,
@@ -19070,6 +19157,11 @@
       "y": 6,
       "loc": "India - Hyderabad | India - Bangalore",
       "t": 1797321722
+    },
+    "workday:salesforce/External_Career_Site|/job/California---San-Francisco/Staff---Senior-Staff-Data-Platform-Engineer---Slack_JR365133-1": {
+      "y": 8,
+      "loc": "California - San Francisco | New York - New York | Georgia - Atlanta | Washington - Seattle",
+      "t": 1797361335
     }
   },
   "alerts": [
@@ -19788,6 +19880,90 @@
         [
           "Recruiters at Elevenlabs",
           "https://www.linkedin.com/search/results/people/?keywords=Elevenlabs%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Amazon",
+      "when": "15 Dec, 07:01 PM",
+      "job": {
+        "id": "10629931",
+        "title": "Software Development Engineer II, Tax Services",
+        "location": "Hyderabad, Telangana, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10629931/software-development-engineer-ii-tax-services",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": 2
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20java%20India"
+        ],
+        [
+          "Recruiters at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Amazon",
+      "when": "15 Dec, 07:01 PM",
+      "job": {
+        "id": "10629933",
+        "title": "Software Development Engineer II, Tax Services",
+        "location": "Hyderabad, Telangana, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10629933/software-development-engineer-ii-tax-services",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": 2
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20java%20India"
+        ],
+        [
+          "Recruiters at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Amazon",
+      "when": "15 Dec, 07:01 PM",
+      "job": {
+        "id": "10630097",
+        "title": "Software Development Engineer II, FAI Asset Creation Technology (FACT)",
+        "location": "Hyderabad, Telangana, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10630097/software-development-engineer-ii-fai-asset-creation-technology-fact",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": 2
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20java%20India"
+        ],
+        [
+          "Recruiters at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20recruiter%20India"
         ]
       ]
     }
