@@ -314,7 +314,10 @@
       "210803668": 1797292911,
       "210805325": 1797292911,
       "210815753": 1797292911,
-      "210816691": 1797292911
+      "210816691": 1797292911,
+      "210816155": 1797296487,
+      "210816159": 1797296487,
+      "210816634": 1797296487
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -1959,7 +1962,8 @@
       "/job/California---San-Francisco/SVP-Experience-Operations---AI-Transformation_JR371855-1": 1797288208,
       "/job/California---San-Francisco/Experience-Design-Architect--Experience-Strategy---Studio_JR368968": 1797288208,
       "/job/Indiana---Indianapolis/Program-Manager--Research---Insights_JR371287": 1797288208,
-      "/job/Brazil---Sao-Paulo/Prime-Named-Account-Executive_JR370675": 1797292961
+      "/job/Brazil---Sao-Paulo/Prime-Named-Account-Executive_JR370675": 1797292961,
+      "/job/California---San-Francisco/Principal-Software-Engineer---NetSec-DDoS_JR371709-1": 1797296514
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -2816,7 +2820,8 @@
       "8885667002": 1797288262,
       "8824168002": 1797288262,
       "8578144002": 1797288262,
-      "8943772002": 1797288262
+      "8943772002": 1797288262,
+      "8969719002": 1797296564
     },
     "greenhouse:cloudflare": {
       "8419243": 1797288262,
@@ -3821,7 +3826,8 @@
       "7660357": 1797288262,
       "8175690": 1797288262,
       "8431725": 1797288262,
-      "8155421": 1797293048
+      "8155421": 1797293048,
+      "8486450": 1797296565
     },
     "greenhouse:mongodb": {
       "8462940": 1797288262,
@@ -5593,7 +5599,8 @@
       "5156077007": 1797288263,
       "5156075007": 1797288263,
       "5139660007": 1797288263,
-      "5322018007": 1797293048
+      "5322018007": 1797293048,
+      "5281290007": 1797296565
     },
     "greenhouse:harnessinc": {
       "5088981007": 1797288263,
@@ -6172,7 +6179,8 @@
       "8436654": 1797288263,
       "7515039": 1797288263,
       "8172727": 1797288263,
-      "8131828": 1797288263
+      "8131828": 1797288263,
+      "8063904": 1797296566
     },
     "greenhouse:coinbase": {
       "8173991": 1797288263,
@@ -10208,7 +10216,8 @@
       "5072991101": 1797288273,
       "5072993101": 1797288273,
       "5009524101": 1797288273,
-      "5002232101": 1797293080
+      "5002232101": 1797293080,
+      "5002226101": 1797296574
     },
     "greenhouse:jfrog": {
       "7480202": 1797288273,
@@ -16836,7 +16845,9 @@
       "5465637008": 1797288288,
       "5497737008": 1797288288,
       "5503976008": 1797289425,
-      "5510787008": 1797293097
+      "5510787008": 1797293097,
+      "5509053008": 1797296598,
+      "5510744008": 1797296598
     },
     "workday:zelis/ZelisCareers": {
       "/job/Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797288293,
@@ -16923,7 +16934,8 @@
       "/job/USA---Illinois---Chicago/Content-Designer-III_R-111878-1": 1797288304,
       "/job/Mexico---Mexico-City/Associate-Account-Manager_R-111952": 1797288304,
       "/job/Czech-Republic---Prague/Fraud---Risk-Investigator-I_R-111757-1": 1797288304,
-      "/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-112033-1": 1797289442
+      "/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-112033-1": 1797289442,
+      "/job/Washington---Seattle-Campus/Software-Development-Engineer-III_R-112084-1": 1797296614
     },
     "workday:postman/careers": {
       "/job/NYC-NY-US/Frontier-AI-Engineer_JR1000136": 1797288308,
