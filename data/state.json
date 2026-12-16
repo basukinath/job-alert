@@ -646,7 +646,12 @@
       "210815763": 1797379297,
       "210816688": 1797379297,
       "210816776": 1797379297,
-      "210817618": 1797379297
+      "210817618": 1797379297,
+      "210809627": 1797382898,
+      "210810882": 1797382898,
+      "210816453": 1797382898,
+      "210817215": 1797382898,
+      "210817585": 1797382898
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -942,7 +947,10 @@
       "354093": 1797379316,
       "354096": 1797379316,
       "354105": 1797379316,
-      "354107": 1797379316
+      "354107": 1797379316,
+      "333295": 1797382900,
+      "333345": 1797382900,
+      "353342": 1797382900
     },
     "amazon": {
       "10628172": 1797285549,
@@ -2616,7 +2624,9 @@
       "/job/Argentina---Buenos-Aires/Customer-Success-Manager--Senior-Manager_JR367874": 1797372136,
       "/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681": 1797375759,
       "/job/Ontario---Remote/Account-Executive--Data---Canadian-Federal-Government_JR361790": 1797375759,
-      "/job/California---San-Francisco-Metro---Remote/Senior-Director--Content-Design---Slack_JR366375-2": 1797375759
+      "/job/California---San-Francisco-Metro---Remote/Senior-Director--Content-Design---Slack_JR366375-2": 1797375759,
+      "/job/California---San-Francisco/Software-Engineer-Infrastructure-and-Distributed-Systems_JR368687": 1797382927,
+      "/job/California---San-Francisco/Sr-Manager-Director--Product-Management--Agent-Fabric-Adoption--MuleSoft-_JR371462": 1797382927
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -3507,7 +3517,14 @@
       "8982643002": 1797354281,
       "8199399002": 1797363354,
       "8806815002": 1797375886,
-      "8972941002": 1797375886
+      "8972941002": 1797375886,
+      "8635216002": 1797382995,
+      "8979817002": 1797382995,
+      "8979820002": 1797382995,
+      "8979819002": 1797382995,
+      "8979818002": 1797382995,
+      "8979816002": 1797382995,
+      "8979814002": 1797382995
     },
     "greenhouse:cloudflare": {
       "8419243": 1797288262,
@@ -5998,7 +6015,8 @@
       "8982284002": 1797361386,
       "8971680002": 1797363355,
       "8976711002": 1797375887,
-      "8987324002": 1797375887
+      "8987324002": 1797375887,
+      "8986265002": 1797382996
     },
     "greenhouse:zscaler": {
       "5280084007": 1797288263,
@@ -7197,7 +7215,8 @@
       "8460673": 1797350679,
       "8475722": 1797350679,
       "8417743": 1797354282,
-      "8470800": 1797357794
+      "8470800": 1797357794,
+      "8401028": 1797382997
     },
     "greenhouse:rubrik": {
       "8230703": 1797288263,
@@ -8207,7 +8226,8 @@
       "8476324": 1797354282,
       "8398395": 1797361388,
       "8485422": 1797361388,
-      "8477562": 1797363357
+      "8477562": 1797363357,
+      "8486680": 1797382997
     },
     "lever:palantir": {
       "6ed76ce8-4156-4b60-b120-403538bd66cd": 1797288266,
@@ -9662,7 +9682,8 @@
       "778dd5ad-6d76-42b8-b251-b55787c0d7f4": 1797350686,
       "b829a2ed-e034-4b0a-a9c2-138b1e577f5b": 1797363385,
       "ec3a2950-4e2d-4bc5-a4cf-361e44cfc333": 1797365106,
-      "10a57318-ad40-4920-b4da-0b061646d07a": 1797368674
+      "10a57318-ad40-4920-b4da-0b061646d07a": 1797368674,
+      "f5a5a641-e918-4ea0-a5e9-d4d8bca48e4b": 1797383000
     },
     "ashby:atlan": {
       "58b2c634-febb-40fa-9ccf-bfd67aabfd63": 1797288272,
@@ -11371,7 +11392,8 @@
       "6193884004": 1797288273,
       "6293026004": 1797336290,
       "6293020004": 1797336290,
-      "6293023004": 1797336290
+      "6293023004": 1797336290,
+      "6294413004": 1797383002
     },
     "greenhouse:nice": {
       "5040488101": 1797288273,
@@ -12721,7 +12743,8 @@
       "496ae7a0-f985-4db4-895d-8b5d241cb967": 1797288279,
       "feda167f-a57f-43b6-a57f-6dfffcb5bb4d": 1797288279,
       "838ed6e3-532d-4871-bcf9-a15313cede99": 1797288279,
-      "838303c3-c61c-483a-9a44-5bad5b1504e5": 1797363394
+      "838303c3-c61c-483a-9a44-5bad5b1504e5": 1797363394,
+      "ce33652f-f2a4-467f-998d-2d85e3e16cf3": 1797383013
     },
     "lever:crypto": {
       "0293d15f-836c-4489-8def-f0946c19ba0d": 1797288280,
@@ -20499,6 +20522,33 @@
         [
           "Recruiters at Wells Fargo",
           "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Coinbase",
+      "when": "16 Dec, 01:03 AM",
+      "job": {
+        "id": "8401028",
+        "title": "Software Engineer (Prime Spot)",
+        "location": "Remote - USA",
+        "url": "https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028",
+        "age_h": 0.04364790222222222,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Coinbase%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Coinbase",
+          "https://www.linkedin.com/search/results/people/?keywords=Coinbase%20java%20India"
+        ],
+        [
+          "Recruiters at Coinbase",
+          "https://www.linkedin.com/search/results/people/?keywords=Coinbase%20recruiter%20India"
         ]
       ]
     }
