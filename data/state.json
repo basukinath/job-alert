@@ -2778,7 +2778,8 @@
       "/job/Hyderabad-India/Application-Engineer-III_180486": 1797404642,
       "/job/Malvern-PA/Application-Security-Pentester_184640-1": 1797404642,
       "/job/Hyderabad-India/Cloud-Engineer--Specialist_182401": 1797408208,
-      "/job/Hyderabad-India/Cloud-Engineer--Specialist_182242": 1797408208
+      "/job/Hyderabad-India/Cloud-Engineer--Specialist_182242": 1797408208,
+      "/job/Hyderabad-India/Application-Engineering-Technical-Lead---II_177960": 1797412411
     },
     "greenhouse:arcesiumllc": {
       "5257251007": 1797288262,
@@ -5136,7 +5137,8 @@
       "8383896": 1797368651,
       "8403226": 1797393904,
       "8484523": 1797397408,
-      "8490743": 1797408268
+      "8490743": 1797408268,
+      "8491171": 1797412444
     },
     "greenhouse:elastic": {
       "7768040": 1797288262,
@@ -14745,7 +14747,8 @@
       "744000167364139": 1797404760,
       "744000167372650": 1797408289,
       "744000167367009": 1797408289,
-      "744000167375000": 1797411805
+      "744000167375000": 1797411805,
+      "744000167383609": 1797412460
     },
     "smartrecruiters:experian": {
       "744000167032789": 1797288283,
@@ -19892,7 +19895,10 @@
       "/job/Hyderabad-Knowledge-Park-Tower-2/Supply-Analysts_168207": 1797318211,
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Analyst_168202": 1797318211,
       "/job/Hyderabad-Knowledge-Park-Tower-2/Infrastructure-Engineer_168217": 1797404646,
-      "/job/Hyderabad-Knowledge-Park-Tower-2/Data---AI-Scientist_168280": 1797408212
+      "/job/Hyderabad-Knowledge-Park-Tower-2/Data---AI-Scientist_168280": 1797408212,
+      "/job/Hyderabad-Knowledge-Park-Tower-2/Team-Product-Lead_168286": 1797412415,
+      "/job/Hyderabad-Knowledge-Park-Tower-2/Lead-Data---AI-Scientist_168284": 1797412415,
+      "/job/Hyderabad-Knowledge-Park-Tower-2/Lead-Customer-Journey-Manager_168283": 1797412415
     },
     "workday:amgen/Careers": {
       "/job/US---Rhode-Island---West-Greenwich/Associate-Manufacturing---Nights--D-shift-_R-264524": 1797293025,
@@ -21228,6 +21234,33 @@
         [
           "Recruiters at Bosch Group",
           "https://www.linkedin.com/search/results/people/?keywords=Bosch%20Group%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Vanguard",
+      "when": "16 Dec, 09:13 AM",
+      "job": {
+        "id": "/job/Hyderabad-India/Application-Engineering-Technical-Lead---II_177960",
+        "title": "Lead Software Engineer – Platform / Backend (Cloud & DevOps)",
+        "location": "Hyderabad, India",
+        "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineering-Technical-Lead---II_177960",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Vanguard%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Vanguard",
+          "https://www.linkedin.com/search/results/people/?keywords=Vanguard%20java%20India"
+        ],
+        [
+          "Recruiters at Vanguard",
+          "https://www.linkedin.com/search/results/people/?keywords=Vanguard%20recruiter%20India"
         ]
       ]
     }
