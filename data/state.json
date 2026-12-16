@@ -683,7 +683,10 @@
       "210815773": 1797408096,
       "210817526": 1797408096,
       "210817582": 1797408096,
-      "210817779": 1797408096
+      "210817779": 1797408096,
+      "210787694": 1797411696,
+      "210817368": 1797411696,
+      "210817561": 1797411696
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -1005,7 +1008,8 @@
       "353983": 1797404521,
       "354042": 1797404521,
       "354123": 1797404521,
-      "353125": 1797408118
+      "353125": 1797408118,
+      "353893": 1797411701
     },
     "amazon": {
       "10628172": 1797285549,
@@ -1381,7 +1385,18 @@
       "10617805": 1797404524,
       "10617804": 1797404524,
       "10629263": 1797408122,
-      "10630640": 1797408122
+      "10630640": 1797408122,
+      "10627494": 1797411705,
+      "10626797": 1797411705,
+      "10628118": 1797411705,
+      "10626798": 1797411705,
+      "10628131": 1797411705,
+      "10626795": 1797411705,
+      "10626796": 1797411705,
+      "10626794": 1797411705,
+      "10628120": 1797411705,
+      "10630670": 1797411705,
+      "10628119": 1797411705
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -2712,7 +2727,11 @@
       "/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932": 1797400929,
       "/job/Australia---Sydney/Public-Sector-Account-Executive_JR364993": 1797400929,
       "/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314": 1797400929,
-      "/job/California---San-Francisco/Senior-Motion-Designer_JR370384": 1797408155
+      "/job/California---San-Francisco/Senior-Motion-Designer_JR370384": 1797408155,
+      "/job/India---Bangalore/Software-Engineering-LMTS_JR338174": 1797411730,
+      "/job/Finland---Espoo/Sr-Account-Executive---Finland_JR372488": 1797411730,
+      "/job/Taiwan---Remote/Sales-Development-Representative--Taiwan-Market-_JR368161": 1797411730,
+      "/job/France---Paris/Field-Marketing-Analyst_JR370093-1": 1797411730
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -8661,7 +8680,8 @@
       "3872db15-6c0d-4711-ad76-85bf935ded1f": 1797288266,
       "913a6616-78c9-4ca3-8c92-67ddea8a80df": 1797288266,
       "224c14b0-0317-4512-b380-60c8acb2d4c2": 1797288266,
-      "70783f5e-1264-4149-b165-bd3b72854da8": 1797288266
+      "70783f5e-1264-4149-b165-bd3b72854da8": 1797288266,
+      "d35908c1-4a6f-409b-9312-75acb103d83d": 1797411794
     },
     "lever:meesho": {
       "7d9af9b5-c1c7-48ec-bbb5-9b25e49f6596": 1797288267,
@@ -10418,7 +10438,8 @@
       "8247021": 1797288273,
       "8266001": 1797288273,
       "8290199": 1797288273,
-      "8485782": 1797357800
+      "8485782": 1797357800,
+      "8281559": 1797411799
     },
     "greenhouse:airbnb": {
       "8485054": 1797288273,
@@ -10602,7 +10623,8 @@
       "8349111": 1797288273,
       "8486645": 1797311066,
       "8382057": 1797321783,
-      "8485832": 1797372197
+      "8485832": 1797372197,
+      "8327049": 1797411799
     },
     "greenhouse:glance": {
       "7528890": 1797288273,
@@ -10819,7 +10841,10 @@
       "4536822009": 1797288273,
       "4548318009": 1797300181,
       "4536313009": 1797354314,
-      "4541522009": 1797361427
+      "4541522009": 1797361427,
+      "4555845009": 1797411799,
+      "4555844009": 1797411799,
+      "4555799009": 1797411799
     },
     "greenhouse:figma": {
       "6280374004": 1797288273,
@@ -11683,7 +11708,9 @@
       "5077844101": 1797318269,
       "5078900101": 1797329080,
       "5078351101": 1797365108,
-      "5077664101": 1797408279
+      "5077664101": 1797408279,
+      "5077701101": 1797411800,
+      "5078898101": 1797411800
     },
     "greenhouse:toast": {
       "8031372": 1797288274,
@@ -12010,7 +12037,8 @@
       "8487481": 1797372198,
       "8464992": 1797372198,
       "8048663": 1797372198,
-      "8261417": 1797375900
+      "8261417": 1797375900,
+      "8311988": 1797411800
     },
     "greenhouse:chargepoint": {
       "8969193002": 1797288274,
@@ -12972,7 +13000,8 @@
       "6fd7116b-ee7e-401c-9b22-4f0ddbc2747a": 1797288280,
       "a155c0e5-f80e-4b38-b9ad-f9f8bc683d37": 1797288280,
       "aa2dbb2a-1d58-4b46-9556-423500c0672f": 1797288280,
-      "be6c09e2-5f24-4a9f-a05f-125301db5097": 1797288280
+      "be6c09e2-5f24-4a9f-a05f-125301db5097": 1797288280,
+      "f2d6c07a-d6dc-4537-b40e-8c3666c7864c": 1797411803
     },
     "lever:smart-working-solutions": {
       "b54f0d60-9226-4292-b0a3-9caec516a2fd": 1797288280,
@@ -14127,7 +14156,8 @@
       "4b6bc170-0cb5-4868-8f2f-7ad4e0be9cd2": 1797401043,
       "7693a05a-2229-41fc-a2be-8f8326ba4098": 1797401043,
       "5b37b1ff-405c-4f2c-8c26-abc8aa96cfcf": 1797401043,
-      "74d7ff0f-e1d5-4d05-8d18-150b69893d48": 1797401043
+      "74d7ff0f-e1d5-4d05-8d18-150b69893d48": 1797401043,
+      "435a8ae6-a435-488f-9a48-c160a00a3b2d": 1797411803
     },
     "ashby:redis": {
       "d6bbd442-7068-478b-9621-2d7d6cc1e7f7": 1797288280,
@@ -14714,7 +14744,8 @@
       "744000167364599": 1797404760,
       "744000167364139": 1797404760,
       "744000167372650": 1797408289,
-      "744000167367009": 1797408289
+      "744000167367009": 1797408289,
+      "744000167375000": 1797411805
     },
     "smartrecruiters:experian": {
       "744000167032789": 1797288283,
@@ -16375,7 +16406,21 @@
       "744000167369704": 1797408295,
       "744000167369659": 1797408295,
       "744000167369139": 1797408295,
-      "744000167368119": 1797408295
+      "744000167368119": 1797408295,
+      "744000167380310": 1797411811,
+      "744000167380829": 1797411811,
+      "744000167380649": 1797411811,
+      "744000167378389": 1797411811,
+      "744000167376036": 1797411811,
+      "744000167377119": 1797411811,
+      "744000167377039": 1797411811,
+      "744000167376654": 1797411811,
+      "744000167376839": 1797411811,
+      "744000167375440": 1797411811,
+      "744000167375999": 1797411811,
+      "744000167375719": 1797411811,
+      "744000167373630": 1797411811,
+      "744000167373344": 1797411811
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -17172,7 +17217,9 @@
       "744000167241100": 1797350712,
       "744000167286679": 1797361479,
       "744000167366149": 1797404770,
-      "744000167372819": 1797408298
+      "744000167372819": 1797408298,
+      "744000167379869": 1797411815,
+      "744000167377969": 1797411815
     },
     "smartrecruiters:westerndigital": {
       "744000167043889": 1797288288,
@@ -18339,7 +18386,8 @@
       "/job/USA-FL-BRANDON-06403-SAMS-CLUB/XMLNAME--USA--Personal-Shopper---Sam-s-PT_R-2740072": 1797372224,
       "/job/Aurora-CO/Pharmacy-Tech-Certified-Sam-s--Part-Time-_R-2740197": 1797386621,
       "/job/IN-KA-BANGALORE-Home-Office-PTPP1/PRINCIPAL--SOFTWARE-ENGINEER_R-2716696-1": 1797408310,
-      "/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Staff--Software-Engineer_R-2716700": 1797408310
+      "/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Staff--Software-Engineer_R-2716700": 1797408310,
+      "/job/St-JohnS-NL/XMLNAME--CAN--Stocking-1-Team-Associate_R-2740402": 1797411826
     },
     "workday:expedia/search": {
       "/job/Washington---Seattle-Campus/Software-Development-Engineer-II---Marketplace-Technology_R-111891": 1797288304,
@@ -18406,7 +18454,8 @@
       "/job/Washington---Seattle-Campus/Director--Product-Design---Comms_R-112096": 1797379567,
       "/job/Czech-Republic---Prague/Associate-Account-Manager--PGA----Hotels---German-Speaking_R-111222": 1797379567,
       "/job/India---Gurgaon/Software-Development-Engineer-II_R-111497": 1797379567,
-      "/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-111927": 1797393962
+      "/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-111927": 1797393962,
+      "/job/China---Shenzhen/Software-Development-Engineer-III---Full-Stack_R-111396": 1797411833
     },
     "workday:postman/careers": {
       "/job/NYC-NY-US/Frontier-AI-Engineer_JR1000136": 1797288308,
@@ -20042,6 +20091,11 @@
       "y": null,
       "loc": "India - Bangalore | India - Hyderabad",
       "t": 1797393764
+    },
+    "workday:salesforce/External_Career_Site|/job/India---Bangalore/Software-Engineering-LMTS_JR338174": {
+      "y": 10,
+      "loc": "India - Bangalore | India - Hyderabad",
+      "t": 1797411730
     }
   },
   "alerts": [
@@ -21092,6 +21146,88 @@
         [
           "Recruiters at State Street",
           "https://www.linkedin.com/search/results/people/?keywords=State%20Street%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Salesforce",
+      "when": "16 Dec, 09:02 AM",
+      "job": {
+        "id": "/job/India---Bangalore/Software-Engineering-LMTS_JR338174",
+        "title": "Software Engineering LMTS - Backend Distributed Systems",
+        "location": "India - Bangalore | India - Hyderabad",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": 10
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Salesforce%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Salesforce",
+          "https://www.linkedin.com/search/results/people/?keywords=Salesforce%20java%20India"
+        ],
+        [
+          "Recruiters at Salesforce",
+          "https://www.linkedin.com/search/results/people/?keywords=Salesforce%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Bosch Group",
+      "when": "16 Dec, 09:03 AM",
+      "job": {
+        "id": "744000167380829",
+        "title": "Senior Full-Stack Software Engineer (w/m/div.)",
+        "location": "Ludwigsburg, BW, de, Remote",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167380829",
+        "age_h": 0.08734299444444445,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Bosch%20Group%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Bosch Group",
+          "https://www.linkedin.com/search/results/people/?keywords=Bosch%20Group%20java%20India"
+        ],
+        [
+          "Recruiters at Bosch Group",
+          "https://www.linkedin.com/search/results/people/?keywords=Bosch%20Group%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Bosch Group",
+      "when": "16 Dec, 09:03 AM",
+      "job": {
+        "id": "744000167380649",
+        "title": "Senior Full-Stack Software Engineer (m/f/div.)",
+        "location": "Ludwigsburg, BW, de, Remote",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167380649",
+        "age_h": 0.09706521916666667,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Bosch%20Group%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Bosch Group",
+          "https://www.linkedin.com/search/results/people/?keywords=Bosch%20Group%20java%20India"
+        ],
+        [
+          "Recruiters at Bosch Group",
+          "https://www.linkedin.com/search/results/people/?keywords=Bosch%20Group%20recruiter%20India"
         ]
       ]
     }
