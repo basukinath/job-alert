@@ -656,7 +656,10 @@
       "210803392": 1797386497,
       "210805093": 1797386497,
       "210814517": 1797390097,
-      "210817755": 1797390097
+      "210817755": 1797390097,
+      "210782914": 1797393695,
+      "210807634": 1797393695,
+      "210812235": 1797393695
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -968,7 +971,8 @@
       "353865": 1797390119,
       "353878": 1797390119,
       "353886": 1797390119,
-      "353917": 1797390119
+      "353917": 1797390119,
+      "352085": 1797393717
     },
     "amazon": {
       "10628172": 1797285549,
@@ -1321,7 +1325,8 @@
       "10630315": 1797372107,
       "10618718": 1797372107,
       "10618720": 1797375722,
-      "10618723": 1797375722
+      "10618723": 1797375722,
+      "10630555": 1797393719
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -2644,7 +2649,9 @@
       "/job/Ontario---Remote/Account-Executive--Data---Canadian-Federal-Government_JR361790": 1797375759,
       "/job/California---San-Francisco-Metro---Remote/Senior-Director--Content-Design---Slack_JR366375-2": 1797375759,
       "/job/California---San-Francisco/Software-Engineer-Infrastructure-and-Distributed-Systems_JR368687": 1797382927,
-      "/job/California---San-Francisco/Sr-Manager-Director--Product-Management--Agent-Fabric-Adoption--MuleSoft-_JR371462": 1797382927
+      "/job/California---San-Francisco/Sr-Manager-Director--Product-Management--Agent-Fabric-Adoption--MuleSoft-_JR371462": 1797382927,
+      "/job/India---Bangalore/Software-Engineering-AMTS_JR307116": 1797393764,
+      "/job/Australia---Sydney/Customer-Success-Manager_JR370327": 1797393764
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -4574,7 +4581,8 @@
       "8486261": 1797361386,
       "8469232": 1797368651,
       "8359941": 1797372187,
-      "8487724": 1797372187
+      "8487724": 1797372187,
+      "8487643": 1797393904
     },
     "greenhouse:mongodb": {
       "8462940": 1797288262,
@@ -5036,7 +5044,8 @@
       "8487846": 1797354281,
       "8153218": 1797357792,
       "8473744": 1797363355,
-      "8383896": 1797368651
+      "8383896": 1797368651,
+      "8403226": 1797393904
     },
     "greenhouse:elastic": {
       "7768040": 1797288262,
@@ -6597,7 +6606,8 @@
       "4763023005": 1797314653,
       "4746961005": 1797318262,
       "4762418005": 1797329070,
-      "4764674005": 1797343445
+      "4764674005": 1797343445,
+      "4764692005": 1797393905
     },
     "greenhouse:groww": {
       "4970739101": 1797288263,
@@ -16230,7 +16240,11 @@
       "744000167353539": 1797390328,
       "744000167353499": 1797390328,
       "744000167353220": 1797390328,
-      "744000167352729": 1797390328
+      "744000167352729": 1797390328,
+      "744000167357019": 1797393938,
+      "744000167356729": 1797393938,
+      "744000167356559": 1797393938,
+      "744000167356209": 1797393938
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -16786,7 +16800,10 @@
       "744000167274279": 1797357820,
       "744000167299479": 1797365134,
       "744000167298660": 1797365134,
-      "744000167299949": 1797368695
+      "744000167299949": 1797368695,
+      "744000167356779": 1797393940,
+      "744000167356769": 1797393940,
+      "744000167355540": 1797393940
     },
     "smartrecruiters:valuelabs": {
       "111917501": 1797288286
@@ -18247,7 +18264,8 @@
       "/job/UK---London/Senior-Customer-Performance-Analyst_R-111655": 1797379567,
       "/job/Washington---Seattle-Campus/Director--Product-Design---Comms_R-112096": 1797379567,
       "/job/Czech-Republic---Prague/Associate-Account-Manager--PGA----Hotels---German-Speaking_R-111222": 1797379567,
-      "/job/India---Gurgaon/Software-Development-Engineer-II_R-111497": 1797379567
+      "/job/India---Gurgaon/Software-Development-Engineer-II_R-111497": 1797379567,
+      "/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-111927": 1797393962
     },
     "workday:postman/careers": {
       "/job/NYC-NY-US/Frontier-AI-Engineer_JR1000136": 1797288308,
@@ -19160,7 +19178,9 @@
       "/job/LOUISA-VA/Teller-Part-Time-Louisa-Branch_R-588277": 1797390114,
       "/job/LEXINGTON-SC/Teller-Part-Time-Lexington-Main_R-585170": 1797390114,
       "/job/EL-PASO-TX/Teller-Bilingual-Bassett_R-592725": 1797390114,
-      "/job/EL-PASO-TX/Teller-Part-Time-El-Paso-Redd-Rd_R-592704": 1797390114
+      "/job/EL-PASO-TX/Teller-Part-Time-El-Paso-Redd-Rd_R-592704": 1797390114,
+      "/job/SUMMERVILLE-SC/Personal-Banker-Trolley-Rd_R-591724": 1797393712,
+      "/job/SOUTH-PASADENA-CA/Branch-Manager-Los-Angeles-Valley-Corridor_R-592518": 1797393712
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -19571,7 +19591,9 @@
       "/job/Taichung---Fab-16-Taiwan/SR-ENGINEER--ATCQ-DRM_JR120065": 1797390227,
       "/job/MSB-Singapore/STPG-Product-Engineering-Industrial-Engineer---Senior-Engineer_JR118225": 1797390227,
       "/job/Taichung---MTB-Taiwan/ENGINEER--MTB-PQA-LAB_JR120490": 1797390227,
-      "/job/Fab-10NX-Singapore/Process-Technician---F10-PEE-ODT_JR118942": 1797390227
+      "/job/Fab-10NX-Singapore/Process-Technician---F10-PEE-ODT_JR118942": 1797390227,
+      "/job/Taoyuan---Fab-11-Taiwan/MGR--OMT-TECH-PI1-MB-ESPEC_JR112229": 1797393828,
+      "/job/Miaoli---Tongluo-Taiwan/Front-End-Capital-Supplier-Manager_JR120219": 1797393828
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -19718,7 +19740,9 @@
       "/job/Canada---Ontario/Global-Medical-Affairs-Graduate-Intern_R-264649": 1797379460,
       "/job/United-States---Remote/National-Accounts-Senior-Manager_R-262528-1": 1797390267,
       "/job/United-States---Remote/Specialist-Quality-Complaints_R-263612": 1797390267,
-      "/job/Japan---Tokyo/Specialist-Contract-Development---Manufacturing_R-264243-5": 1797390267
+      "/job/Japan---Tokyo/Specialist-Contract-Development---Manufacturing_R-264243-5": 1797390267,
+      "/job/China---Shanghai/Associate-Director--Oncology-Search-and-Evaluation_R-264550": 1797393868,
+      "/job/US---Rhode-Island---West-Greenwich/Associate-Manufacturing---Nights_R-263099": 1797393868
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
@@ -19790,6 +19814,11 @@
       "y": 5,
       "loc": "Austin, Texas, United States of America | New York City, New York, United States of America",
       "t": 1797375795
+    },
+    "workday:salesforce/External_Career_Site|/job/India---Bangalore/Software-Engineering-AMTS_JR307116": {
+      "y": null,
+      "loc": "India - Bangalore | India - Hyderabad",
+      "t": 1797393764
     }
   },
   "alerts": [
@@ -20646,6 +20675,34 @@
         [
           "Recruiters at Coinbase",
           "https://www.linkedin.com/search/results/people/?keywords=Coinbase%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Salesforce",
+      "when": "16 Dec, 04:02 AM",
+      "job": {
+        "id": "/job/India---Bangalore/Software-Engineering-AMTS_JR307116",
+        "title": "Software Engineering AMTS",
+        "location": "India - Bangalore | India - Hyderabad",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Salesforce%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Salesforce",
+          "https://www.linkedin.com/search/results/people/?keywords=Salesforce%20java%20India"
+        ],
+        [
+          "Recruiters at Salesforce",
+          "https://www.linkedin.com/search/results/people/?keywords=Salesforce%20recruiter%20India"
         ]
       ]
     }
