@@ -1247,7 +1247,9 @@
       "354379": 1797469295,
       "348634": 1797472914,
       "348961": 1797472914,
-      "350386": 1797476514
+      "350386": 1797476514,
+      "347088": 1797486855,
+      "350305": 1797486855
     },
     "amazon": {
       "10628172": 1797285549,
@@ -1646,7 +1648,8 @@
       "10631112": 1797447699,
       "10631399": 1797454907,
       "10631636": 1797480118,
-      "10622913": 1797483704
+      "10622913": 1797483704,
+      "10631664": 1797486860
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -1931,7 +1934,8 @@
       "7765737003": 1797285550,
       "8203044003": 1797285550,
       "8044052003": 1797285550,
-      "7820887003": 1797462182
+      "7820887003": 1797462182,
+      "8207947003": 1797486956
     },
     "lever:veeva": {
       "9ac55b31-df46-4acb-b305-2c0b7ed56027": 1797285551,
@@ -3060,7 +3064,8 @@
       "/job/Taiwan---Remote/Named-Account-Executive_JR317761": 1797480159,
       "/job/India---Mumbai/Principal--Account-SE---IT-ITES_JR344881": 1797483729,
       "/job/Korea-Republic-of---Seoul/Sales-Development-Representative_JR372859": 1797483729,
-      "/job/Japan---Tokyo/Operations-Manager_JR370594": 1797483729
+      "/job/Japan---Tokyo/Operations-Manager_JR370594": 1797483729,
+      "/job/India---Bangalore/Senior-Manager--Technical-Consulting---Claudeforce---AIForce_JR372345-1": 1797486885
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -9405,7 +9410,8 @@
       "b1e79ea6-5f63-46a0-b341-df4105d8807c": 1797288270,
       "fdd102ff-f128-462e-b5eb-7f48984f0df3": 1797336286,
       "3b8bca27-382f-4750-8dee-fa79f1d0a9c6": 1797357796,
-      "572e7bf8-6a5b-4393-b550-f66fa409fb02": 1797404734
+      "572e7bf8-6a5b-4393-b550-f66fa409fb02": 1797404734,
+      "d472ed24-43e2-4ca5-99b4-bbe919f006e8": 1797486965
     },
     "smartrecruiters:freshworks": {
       "744000167045390": 1797288270,
@@ -11763,7 +11769,10 @@
       "5054520101": 1797415479,
       "5079121101": 1797415479,
       "5079971101": 1797419029,
-      "5078856101": 1797480304
+      "5078856101": 1797480304,
+      "5079283101": 1797486970,
+      "5082396101": 1797486970,
+      "5079285101": 1797486970
     },
     "greenhouse:jfrog": {
       "7480202": 1797288273,
@@ -15320,7 +15329,9 @@
       "744000167435445": 1797429955,
       "744000167436249": 1797429955,
       "744000167585749": 1797476715,
-      "744000167584849": 1797476715
+      "744000167584849": 1797476715,
+      "744000167593819": 1797486977,
+      "744000167592199": 1797486977
     },
     "smartrecruiters:experian": {
       "744000167032789": 1797288283,
@@ -17093,7 +17104,9 @@
       "744000167590729": 1797483831,
       "744000167590679": 1797483831,
       "744000167589589": 1797483831,
-      "744000167589239": 1797483831
+      "744000167589239": 1797483831,
+      "744000167592209": 1797486983,
+      "744000167591909": 1797486983
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -19182,7 +19195,8 @@
       "/job/Austin-Domain-11---HomeAway/Mobile-Engineer-II_R-111960-1": 1797447852,
       "/job/USA---California---San-Jose/Senior-EA_R-112126-2": 1797455037,
       "/job/Washington---Seattle-Campus/Talent-Strategy-Partner--Senior-Director_R-105627": 1797473137,
-      "/job/Washington---Seattle-Campus/Mobile-Engineer-II---iOS_R-111883-1": 1797483852
+      "/job/Washington---Seattle-Campus/Mobile-Engineer-II---iOS_R-111883-1": 1797483852,
+      "/job/India---Gurgaon/Data-Engineer-III_R-112012": 1797487004
     },
     "workday:postman/careers": {
       "/job/NYC-NY-US/Frontier-AI-Engineer_JR1000136": 1797288308,
@@ -20627,7 +20641,8 @@
       "/job/7171-Paradise-Lane-Scottsdale-AZ/Financial-Consultant-1---Scottsdale--AZ_2139819": 1797465761,
       "/job/900-Salem-St-Smithfield-RI/Director---Business-Process-Improvement_2136675": 1797465761,
       "/job/Covington-KY/Managing-Director--401K-Relationship-Manager_2139213": 1797465761,
-      "/job/100-Magellan-Way-Covington-KY/Sr-Manager--Business-Process-Improvement_2136677": 1797465761
+      "/job/100-Magellan-Way-Covington-KY/Sr-Manager--Business-Process-Improvement_2136677": 1797465761,
+      "/job/Bangalore-Karnataka/Full-Stack-Engineer---Java--Angular---AWS_2133470-1": 1797486865
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
