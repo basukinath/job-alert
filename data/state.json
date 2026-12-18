@@ -1419,7 +1419,16 @@
       "345477": 1797584531,
       "347343": 1797584531,
       "346210": 1797588121,
-      "350406": 1797588121
+      "350406": 1797588121,
+      "351866": 1797595316,
+      "351913": 1797595316,
+      "352504": 1797595316,
+      "352538": 1797595316,
+      "352537": 1797595316,
+      "352539": 1797595316,
+      "354511": 1797595316,
+      "354510": 1797595316,
+      "354509": 1797595316
     },
     "amazon": {
       "10628172": 1797285549,
@@ -1887,7 +1896,8 @@
       "10631738": 1797588123,
       "10628367": 1797588123,
       "10633020": 1797588123,
-      "10629400": 1797591721
+      "10629400": 1797591721,
+      "10633150": 1797595321
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -3377,7 +3387,8 @@
       "/job/Washington---Seattle/Analyst--Media-Analytics_JR347968": 1797577350,
       "/job/Washington---Seattle/ES-Strategic-Initiatives-Manager_JR372846": 1797580928,
       "/job/United-Kingdom---London/Senior-Manager---Sales-Strategy-UK-I_JR369134": 1797591750,
-      "/job/Switzerland---Zurich/Sales-Enablement-Business-Partner---Switzerland_JR352420": 1797591750
+      "/job/Switzerland---Zurich/Sales-Enablement-Business-Partner---Switzerland_JR352420": 1797591750,
+      "/job/Ireland---Dublin/Cloud-Account-Executive---Tableau_JR373018": 1797595342
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -6264,7 +6275,8 @@
       "8176627": 1797526994,
       "8487240": 1797530600,
       "8498927": 1797534252,
-      "8496981": 1797545089
+      "8496981": 1797545089,
+      "8155959": 1797595420
     },
     "greenhouse:datadog": {
       "7194969": 1797288262,
@@ -7514,7 +7526,8 @@
       "4765701005": 1797570322,
       "4765703005": 1797570322,
       "4765704005": 1797570322,
-      "4765706005": 1797570322
+      "4765706005": 1797570322,
+      "4765721005": 1797595421
     },
     "greenhouse:razorpaysoftwareprivatelimited": {
       "4753012005": 1797288263,
@@ -10376,7 +10389,9 @@
       "6000000001658460": 1797508990,
       "6000000001658503": 1797512647,
       "6000000001662443": 1797580998,
-      "6000000001662678": 1797591869
+      "6000000001662678": 1797591869,
+      "6000000001662737": 1797595428,
+      "6000000001662731": 1797595428
     },
     "ashby:snowflake": {
       "57131f28-cdf8-4776-aa87-8f9339e494ab": 1797288272,
@@ -11358,7 +11373,8 @@
       "8238197003": 1797541401,
       "8238195003": 1797541401,
       "8236646003": 1797545100,
-      "8238232003": 1797545100
+      "8238232003": 1797545100,
+      "8236649003": 1797595429
     },
     "greenhouse:mixpanel": {
       "8222210": 1797288273,
@@ -12313,7 +12329,9 @@
       "5080497101": 1797523415,
       "5028795101": 1797527009,
       "5059048101": 1797581000,
-      "5075910101": 1797591870
+      "5075910101": 1797591870,
+      "5082735101": 1797595430,
+      "5072103101": 1797595430
     },
     "greenhouse:jfrog": {
       "7480202": 1797288273,
@@ -12614,7 +12632,9 @@
       "6295534004": 1797426304,
       "6295608004": 1797429906,
       "6295921004": 1797433411,
-      "6298423004": 1797591870
+      "6298423004": 1797591870,
+      "6300109004": 1797595431,
+      "6300095004": 1797595431
     },
     "greenhouse:nice": {
       "5040488101": 1797288273,
@@ -12797,7 +12817,9 @@
       "5080244101": 1797541402,
       "5082190101": 1797545102,
       "5082652101": 1797581000,
-      "5058874101": 1797591871
+      "5058874101": 1797591871,
+      "5074035101": 1797595431,
+      "5024594101": 1797595431
     },
     "greenhouse:toast": {
       "8031372": 1797288274,
@@ -13501,7 +13523,8 @@
       "8894575002": 1797288274,
       "7868955002": 1797288274,
       "8986581002": 1797343462,
-      "8986520002": 1797347018
+      "8986520002": 1797347018,
+      "8992438002": 1797595431
     },
     "greenhouse:gravitonresearchcapital": {
       "8781321002": 1797288274,
@@ -16439,7 +16462,9 @@
       "744000167765559": 1797548601,
       "744000167798419": 1797563034,
       "744000167830864": 1797584690,
-      "744000167828829": 1797584690
+      "744000167828829": 1797584690,
+      "744000167867529": 1797595442,
+      "744000167862060": 1797595442
     },
     "smartrecruiters:boschgroup": {
       "744000167039714": 1797288285,
@@ -17958,7 +17983,24 @@
       "744000167851869": 1797591884,
       "744000167849693": 1797591884,
       "744000167850418": 1797591884,
-      "744000167845609": 1797591884
+      "744000167845609": 1797591884,
+      "744000167863295": 1797595447,
+      "744000167864014": 1797595447,
+      "744000167864312": 1797595447,
+      "744000167865439": 1797595447,
+      "744000167862406": 1797595447,
+      "744000167864490": 1797595447,
+      "744000167865109": 1797595447,
+      "744000167863460": 1797595447,
+      "744000167864434": 1797595447,
+      "744000167864638": 1797595447,
+      "744000167864369": 1797595447,
+      "744000167864259": 1797595447,
+      "744000167862639": 1797595447,
+      "744000167857200": 1797595447,
+      "744000167856443": 1797595447,
+      "744000167858999": 1797595447,
+      "744000167856960": 1797595447
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -18640,7 +18682,8 @@
       "744000167828769": 1797584695,
       "744000167828758": 1797584695,
       "744000167840359": 1797588302,
-      "744000167836010": 1797588302
+      "744000167836010": 1797588302,
+      "744000167868339": 1797595449
     },
     "smartrecruiters:valuelabs": {
       "111917501": 1797288286
@@ -20766,7 +20809,8 @@
       "/job/IN---Mumbai-India/Manager--Issuing-Risk-Solutions-Sales_REF091875W": 1797584588,
       "/job/AU---Melbourne-Australia/Marketing-Manager--Implementation---Rugby-World-Cup-2027---Fixed-Term-Contract_REF091452W": 1797584588,
       "/job/BE---Brussels-Belgium/Manager---Government-Affairs_REF091315W": 1797591774,
-      "/job/IN---Bengaluru-India/Lead-Software-Engineer_REF091910W-1": 1797591774
+      "/job/IN---Bengaluru-India/Lead-Software-Engineer_REF091910W-1": 1797591774,
+      "/job/ET---Addis-Ababa-Ethiopia/Director--Product-Development-Management_REF091759W-1": 1797595359
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -20799,7 +20843,11 @@
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Specialist--Cybersecurity_101820": 1797512563,
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Specialist--Cybersecurity_101821": 1797512563,
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Specialist--Cybersecurity_101814": 1797512563,
-      "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Specialist--Data---AI-Cybersecurity-Engineer_101926": 1797512563
+      "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Specialist--Data---AI-Cybersecurity-Engineer_101926": 1797512563,
+      "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Specialist--Software-Engineer--Technical-Lead---India_101885": 1797595379,
+      "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Sr-Analyst--Data-Engineer---India_101879": 1797595379,
+      "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Specialist--Data-Modeling---Management---India_101884": 1797595379,
+      "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Sr-Engineer--Software-Quality-Engineer_101880-1": 1797595379
     },
     "workday:thehartford/Careers_External": {
       "/job/United-States---Remote/Consultant-Performance-Analytics---General-Liability_R2627627": 1797289367,
@@ -23051,7 +23099,8 @@
       "/job/India---Hyderabad/Manager--Provider-Rebates---Contracts---Pricing-Execution_R-264122": 1797584648,
       "/job/India---Hyderabad/Senior-Associate--Provider-Rebates---Contracts---Pricing-Execution_R-264123-1": 1797584648,
       "/job/Netherlands---Breda/Senior-Technical-Operator_R-254689": 1797591834,
-      "/job/Netherlands---Breda/Senior-Operator---Delegate-Line-Lead_R-254688": 1797591834
+      "/job/Netherlands---Breda/Senior-Operator---Delegate-Line-Lead_R-254688": 1797591834,
+      "/job/Portugal---Lisbon/Contracts-and-Pricing-Manager_R-264193": 1797595398
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
@@ -25110,6 +25159,60 @@
         [
           "Recruiters at Amazon",
           "https://www.linkedin.com/search/results/people/?keywords=Amazon%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Nationwide",
+      "when": "18 Dec, 12:02 PM",
+      "job": {
+        "id": "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Specialist--Software-Engineer--Technical-Lead---India_101885",
+        "title": "Specialist, Software Engineer, Technical Lead - India",
+        "location": "",
+        "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career_India/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Specialist--Software-Engineer--Technical-Lead---India_101885",
+        "age_h": null,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Nationwide",
+          "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20java%20India"
+        ],
+        [
+          "Recruiters at Nationwide",
+          "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Nationwide",
+      "when": "18 Dec, 12:02 PM",
+      "job": {
+        "id": "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Sr-Engineer--Software-Quality-Engineer_101880-1",
+        "title": "Sr Engineer, Software Quality Engineer",
+        "location": "",
+        "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career_India/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Sr-Engineer--Software-Quality-Engineer_101880-1",
+        "age_h": null,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Nationwide",
+          "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20java%20India"
+        ],
+        [
+          "Recruiters at Nationwide",
+          "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20recruiter%20India"
         ]
       ]
     }
