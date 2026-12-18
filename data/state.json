@@ -1385,7 +1385,9 @@
       "354642": 1797552153,
       "354117": 1797552153,
       "354118": 1797552153,
-      "354129": 1797552153
+      "354129": 1797552153,
+      "353982": 1797555700,
+      "354707": 1797555700
     },
     "amazon": {
       "10628172": 1797285549,
@@ -1827,7 +1829,8 @@
       "10632626": 1797548505,
       "10632644": 1797548505,
       "10632685": 1797552155,
-      "10632686": 1797552155
+      "10632686": 1797552155,
+      "10632734": 1797555702
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -3303,7 +3306,9 @@
       "/job/Indiana---Indianapolis/Customer-Success-Manager--Senior-Manager_JR369849": 1797539726,
       "/job/Mexico---Mexico-City/Named-Account-Executive_JR371613": 1797539726,
       "/job/United-Arab-Emirates---Dubai/Lead-AI-Agent-Engineer---Forward-Deployed-Engineer--Arabic-Speaking_JR369990": 1797544958,
-      "/job/Ireland---Dublin/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732": 1797548530
+      "/job/Ireland---Dublin/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732": 1797548530,
+      "/job/New-York---New-York-City-Metro---Remote/Director--Industry-Advisor_JR370718": 1797555727,
+      "/job/United-Arab-Emirates---Dubai/FDE--Specialist-Builder--SWAT_JR368499": 1797555727
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -10765,7 +10770,8 @@
       "6250466004": 1797288272,
       "6145673004": 1797288272,
       "6241507004": 1797288272,
-      "6240371004": 1797288272
+      "6240371004": 1797288272,
+      "6299525004": 1797555789
     },
     "greenhouse:observeai": {
       "5254531008": 1797288272,
@@ -14235,7 +14241,8 @@
       "1ae1eab7-731f-4cf9-9a7c-adb22dc737c5": 1797372204,
       "fa8774a1-cf25-4837-913f-a295d1aa93da": 1797462220,
       "7fd77861-6fe7-45ba-958a-97ebe33f642d": 1797473107,
-      "f1c9385c-3be2-4f91-afdf-dadf302b5fe5": 1797545113
+      "f1c9385c-3be2-4f91-afdf-dadf302b5fe5": 1797545113,
+      "c2dbf320-838c-4740-8744-54393fc6f823": 1797555796
     },
     "ashby:openai": {
       "8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3": 1797288280,
@@ -15189,7 +15196,10 @@
       "c114b3b0-6b33-4027-b6a3-6d4ef39a1b25": 1797539808,
       "33b634f9-b92c-4cc8-a632-c33011ea9a37": 1797539808,
       "1feb4383-2671-43f1-8ab6-6b06e63104ef": 1797548598,
-      "e2eb2fe4-dcd3-4897-9d02-53c0b71aa54a": 1797548598
+      "e2eb2fe4-dcd3-4897-9d02-53c0b71aa54a": 1797548598,
+      "ee38846e-d933-4711-a406-892c3872833e": 1797555796,
+      "e9a498f6-957c-4a46-921f-da7353baeef1": 1797555796,
+      "bf959f6d-6542-45ca-9aee-44d51832b37a": 1797555796
     },
     "ashby:redis": {
       "d6bbd442-7068-478b-9621-2d7d6cc1e7f7": 1797288280,
@@ -17701,7 +17711,10 @@
       "744000167768204": 1797548604,
       "744000167767309": 1797548604,
       "744000167766819": 1797548604,
-      "744000167765999": 1797548604
+      "744000167765999": 1797548604,
+      "744000167774639": 1797555803,
+      "744000167774479": 1797555803,
+      "744000167774449": 1797555803
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -19013,7 +19026,9 @@
       "744000167610598": 1797498310,
       "744000167609559": 1797498310,
       "744000167608869": 1797498310,
-      "744000167768879": 1797548608
+      "744000167768879": 1797548608,
+      "744000167773749": 1797555808,
+      "744000167773359": 1797555808
     },
     "greenhouse:anthropic": {
       "5456619008": 1797288288,
@@ -24546,6 +24561,62 @@
         [
           "Recruiters at Wells Fargo",
           "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "OpenAI",
+      "when": "18 Dec, 01:03 AM",
+      "job": {
+        "id": "ee38846e-d933-4711-a406-892c3872833e",
+        "title": "Principal Full Stack Software Engineer, ChatSRE",
+        "location": "Mountain View, Remote",
+        "url": "https://jobs.ashbyhq.com/openai/ee38846e-d933-4711-a406-892c3872833e",
+        "age_h": 0.60214399,
+        "precision": "time",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=OpenAI%20NIT%20Calicut"
+        ],
+        [
+          "Javas at OpenAI",
+          "https://www.linkedin.com/search/results/people/?keywords=OpenAI%20java%20India"
+        ],
+        [
+          "Recruiters at OpenAI",
+          "https://www.linkedin.com/search/results/people/?keywords=OpenAI%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "OpenAI",
+      "when": "18 Dec, 01:03 AM",
+      "job": {
+        "id": "bf959f6d-6542-45ca-9aee-44d51832b37a",
+        "title": "Principal Software Engineer, ChatSRE",
+        "location": "Mountain View, Remote",
+        "url": "https://jobs.ashbyhq.com/openai/bf959f6d-6542-45ca-9aee-44d51832b37a",
+        "age_h": 0.6182551094444444,
+        "precision": "time",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=OpenAI%20NIT%20Calicut"
+        ],
+        [
+          "Javas at OpenAI",
+          "https://www.linkedin.com/search/results/people/?keywords=OpenAI%20java%20India"
+        ],
+        [
+          "Recruiters at OpenAI",
+          "https://www.linkedin.com/search/results/people/?keywords=OpenAI%20recruiter%20India"
         ]
       ]
     }
