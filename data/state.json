@@ -1431,7 +1431,23 @@
       "354509": 1797595316,
       "347628": 1797598911,
       "351930": 1797602529,
-      "351719": 1797602529
+      "351719": 1797602529,
+      "348708": 1797606115,
+      "353690": 1797606115,
+      "353688": 1797606115,
+      "353691": 1797606115,
+      "354168": 1797606115,
+      "354515": 1797606115,
+      "354513": 1797606115,
+      "354600": 1797606115,
+      "354601": 1797606115,
+      "354604": 1797606115,
+      "354607": 1797606115,
+      "354605": 1797606115,
+      "354606": 1797606115,
+      "354608": 1797606115,
+      "354609": 1797606115,
+      "354612": 1797606115
     },
     "amazon": {
       "10628172": 1797285549,
@@ -1902,7 +1918,9 @@
       "10629400": 1797591721,
       "10633150": 1797595321,
       "10633171": 1797598914,
-      "10633235": 1797602531
+      "10633235": 1797602531,
+      "10633308": 1797606121,
+      "10633296": 1797606121
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -1957,7 +1975,9 @@
       "128411212785296070": 1797588123,
       "124774028320613062": 1797588123,
       "116926126638408390": 1797598914,
-      "137918827269628614": 1797602531
+      "137918827269628614": 1797602531,
+      "82545222671573702": 1797606122,
+      "107048938808189638": 1797606122
     },
     "greenhouse:highradius": {
       "6542907003": 1797285550,
@@ -3398,7 +3418,10 @@
       "/job/Ireland---Dublin/Cloud-Account-Executive---Tableau_JR373018": 1797595342,
       "/job/Ireland---Dublin/Specialist-Solution-Engineer_JR373113": 1797602568,
       "/job/United-Kingdom---London/Enterprise-Account-Executive---Retail---Consumer-Goods_JR373208-1": 1797602568,
-      "/job/Mexico---Mexico-City/Customer-Success-Manager_JR372522": 1797602568
+      "/job/Mexico---Mexico-City/Customer-Success-Manager_JR372522": 1797602568,
+      "/job/Spain---Madrid/Lead-Forward-Deployed-Engineer_JR373222": 1797606142,
+      "/job/Spain---Madrid/Lead-Forward-Deployed-Engineer_JR373221": 1797606142,
+      "/job/United-Kingdom---London/Enterprise-Service-Cloud-Account-Executive---Public-Sector-Education--ITSM---HR-_JR370039": 1797606142
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -4947,7 +4970,8 @@
       "8355470": 1797559516,
       "8485088": 1797571778,
       "8485020": 1797573909,
-      "8484185": 1797573909
+      "8484185": 1797573909,
+      "7446340": 1797606222
     },
     "greenhouse:twilio": {
       "8316035": 1797288262,
@@ -6290,7 +6314,9 @@
       "8496981": 1797545089,
       "8155959": 1797595420,
       "8495395": 1797602680,
-      "8500541": 1797602680
+      "8500541": 1797602680,
+      "8498666": 1797606223,
+      "8496979": 1797606223
     },
     "greenhouse:datadog": {
       "7194969": 1797288262,
@@ -6719,7 +6745,8 @@
       "8487508": 1797519803,
       "8473467": 1797534252,
       "8440177": 1797571779,
-      "8442251": 1797571779
+      "8442251": 1797571779,
+      "8500618": 1797606223
     },
     "greenhouse:gitlab": {
       "8955474002": 1797288263,
@@ -6975,7 +7002,8 @@
       "8989582002": 1797534252,
       "8989579002": 1797534252,
       "8982507002": 1797570322,
-      "8973357002": 1797599007
+      "8973357002": 1797599007,
+      "8980011002": 1797606223
     },
     "greenhouse:zscaler": {
       "5280084007": 1797288263,
@@ -7361,7 +7389,8 @@
       "5307229007": 1797539790,
       "5122174007": 1797570322,
       "5271994007": 1797591864,
-      "5329200007": 1797599007
+      "5329200007": 1797599007,
+      "5297273007": 1797606223
     },
     "greenhouse:harnessinc": {
       "5088981007": 1797288263,
@@ -8501,7 +8530,9 @@
       "8407087": 1797545091,
       "8498463": 1797548583,
       "8500174": 1797580980,
-      "8487229": 1797584671
+      "8487229": 1797584671,
+      "8500724": 1797606224,
+      "8500726": 1797606224
     },
     "greenhouse:druva": {
       "7727374002": 1797288263,
@@ -9307,7 +9338,8 @@
       "8499408": 1797537913,
       "8485545": 1797537913,
       "8393107": 1797545091,
-      "8477560": 1797545091
+      "8477560": 1797545091,
+      "8102597": 1797606224
     },
     "lever:palantir": {
       "6ed76ce8-4156-4b60-b120-403538bd66cd": 1797288266,
@@ -10839,7 +10871,8 @@
       "667197da-d636-4da2-9535-19d013391d16": 1797530609,
       "1f1eeeed-ac1d-42c7-a2d8-a8836a8945df": 1797571784,
       "2518cce7-95de-45f3-9c12-f01aa7ecb45a": 1797580998,
-      "2486b423-5e68-49b0-b07c-50d0942ad1c3": 1797599017
+      "2486b423-5e68-49b0-b07c-50d0942ad1c3": 1797599017,
+      "ab750f26-0ea6-4cd3-890a-2a653525dcb3": 1797606234
     },
     "ashby:atlan": {
       "58b2c634-febb-40fa-9ccf-bfd67aabfd63": 1797288272,
@@ -11148,7 +11181,8 @@
       "8442208": 1797512648,
       "8443259": 1797512648,
       "8497875": 1797512648,
-      "8484566": 1797523413
+      "8484566": 1797523413,
+      "8494508": 1797606235
     },
     "greenhouse:sumologic": {
       "8392471": 1797288273,
@@ -11692,7 +11726,9 @@
       "8495674": 1797548591,
       "8490917": 1797559524,
       "8498326": 1797563024,
-      "8496460": 1797584681
+      "8496460": 1797584681,
+      "8367604": 1797606235,
+      "8367440": 1797606235
     },
     "greenhouse:glance": {
       "7528890": 1797288273,
@@ -11922,7 +11958,8 @@
       "4555821009": 1797473101,
       "4536203009": 1797505488,
       "4537596009": 1797505488,
-      "4555823009": 1797570330
+      "4555823009": 1797570330,
+      "4555831009": 1797606236
     },
     "greenhouse:figma": {
       "6280374004": 1797288273,
@@ -12087,7 +12124,8 @@
       "6223879004": 1797494627,
       "6281440004": 1797523415,
       "6293029004": 1797523415,
-      "6295398004": 1797588276
+      "6295398004": 1797588276,
+      "6298084004": 1797606236
     },
     "greenhouse:binance": {
       "5002667101": 1797288273,
@@ -13238,7 +13276,8 @@
       "8889103002": 1797288274,
       "8924808002": 1797288274,
       "8918712002": 1797318269,
-      "8649191002": 1797318269
+      "8649191002": 1797318269,
+      "8986414002": 1797606237
     },
     "greenhouse:towerresearchcapital": {
       "7583213": 1797288274,
@@ -15526,7 +15565,9 @@
       "945abd50-09e6-4adb-b59b-0f0d17b9d507": 1797415489,
       "e53c5be6-5c1a-4870-ad85-8397a1f201de": 1797433438,
       "f090d901-2305-4e72-b09d-32b7e2e0ca49": 1797523430,
-      "9d13a6ac-6dfc-4bd1-bd81-d341b576c44e": 1797534296
+      "9d13a6ac-6dfc-4bd1-bd81-d341b576c44e": 1797534296,
+      "ce3d5a59-fb8c-482b-bc3f-60e44576c5e0": 1797606246,
+      "e4e0450f-d139-4f8e-b210-2f326a680d90": 1797606246
     },
     "ashby:spotdraft": {
       "62a79224-efa6-4a0d-8cfc-29ab3fc48f7d": 1797288280,
@@ -16524,7 +16565,12 @@
       "744000167880009": 1797602719,
       "744000167879799": 1797602719,
       "744000167879689": 1797602719,
-      "744000167878157": 1797602719
+      "744000167878157": 1797602719,
+      "744000167905539": 1797606251,
+      "744000167903034": 1797606251,
+      "744000167893543": 1797606251,
+      "744000167893649": 1797606251,
+      "744000167888491": 1797606251
     },
     "smartrecruiters:boschgroup": {
       "744000167039714": 1797288285,
@@ -18075,7 +18121,12 @@
       "744000167884520": 1797602723,
       "744000167881219": 1797602723,
       "744000167878873": 1797602723,
-      "744000167880919": 1797602723
+      "744000167880919": 1797602723,
+      "744000167903739": 1797606256,
+      "744000167896020": 1797606256,
+      "744000167894365": 1797606256,
+      "744000167893865": 1797606256,
+      "744000167890871": 1797606256
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -18764,7 +18815,9 @@
       "744000167872306": 1797599051,
       "744000167871789": 1797599051,
       "744000167868234": 1797599051,
-      "744000167884510": 1797602725
+      "744000167884510": 1797602725,
+      "744000167900681": 1797606259,
+      "744000167896144": 1797606259
     },
     "smartrecruiters:valuelabs": {
       "111917501": 1797288286
@@ -19009,7 +19062,8 @@
       "744000167526259": 1797458625,
       "744000167526109": 1797458625,
       "744000167532719": 1797462234,
-      "744000167885880": 1797602727
+      "744000167885880": 1797602727,
+      "744000167903849": 1797606261
     },
     "smartrecruiters:westerndigital": {
       "744000167043889": 1797288288,
@@ -20176,7 +20230,9 @@
       "5513317008": 1797548609,
       "5513121008": 1797552383,
       "5491596008": 1797559559,
-      "5412724008": 1797577452
+      "5412724008": 1797577452,
+      "5510545008": 1797606263,
+      "5510700008": 1797606263
     },
     "workday:zelis/ZelisCareers": {
       "/job/Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797288293,
@@ -20358,7 +20414,9 @@
       "/job/Austin-Domain-11---HomeAway/Senior-Manager--Strategy---Vrbo_R-111140": 1797552403,
       "/job/India---Gurgaon/Operations-Specialist_R-111937": 1797577473,
       "/job/India---Gurgaon/Senior-Product-Designer_R-108349": 1797584716,
-      "/job/UK---London/Product-Manager-III_R-111729": 1797588321
+      "/job/UK---London/Product-Manager-III_R-111729": 1797588321,
+      "/job/USA---Illinois---Chicago/Strategic-Initiative-Manager_R-111167": 1797606283,
+      "/job/USA---Illinois---Chicago/Integration-Consultant_R-111431": 1797606283
     },
     "workday:postman/careers": {
       "/job/NYC-NY-US/Frontier-AI-Engineer_JR1000136": 1797288308,
@@ -25530,6 +25588,145 @@
         [
           "Recruiters at Experian",
           "https://www.linkedin.com/search/results/people/?keywords=Experian%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Amazon",
+      "when": "18 Dec, 03:02 PM",
+      "job": {
+        "id": "10633308",
+        "title": "Software Dev Engineer II, Amazon Freight",
+        "location": "Hyderabad, Telangana, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10633308/software-dev-engineer-ii-amazon-freight",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": 2
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20java%20India"
+        ],
+        [
+          "Recruiters at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Amazon",
+      "when": "18 Dec, 03:02 PM",
+      "job": {
+        "id": "10633296",
+        "title": "Software Dev Engineer II, Amazon Freight",
+        "location": "Hyderabad, Telangana, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10633296/software-dev-engineer-ii-amazon-freight",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": 2
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20java%20India"
+        ],
+        [
+          "Recruiters at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "GitLab",
+      "when": "18 Dec, 03:03 PM",
+      "job": {
+        "id": "8980011002",
+        "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+        "location": "Remote, Canada; Remote, United States",
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980011002",
+        "age_h": 0.8195675783333334,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=GitLab%20NIT%20Calicut"
+        ],
+        [
+          "Javas at GitLab",
+          "https://www.linkedin.com/search/results/people/?keywords=GitLab%20java%20India"
+        ],
+        [
+          "Recruiters at GitLab",
+          "https://www.linkedin.com/search/results/people/?keywords=GitLab%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Elevenlabs",
+      "when": "18 Dec, 03:04 PM",
+      "job": {
+        "id": "e4e0450f-d139-4f8e-b210-2f326a680d90",
+        "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+        "location": "Remote, Ireland, Europe, United States, United Kingdom, Remote",
+        "url": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90",
+        "age_h": 0.5522380458333334,
+        "precision": "time",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Elevenlabs%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Elevenlabs",
+          "https://www.linkedin.com/search/results/people/?keywords=Elevenlabs%20java%20India"
+        ],
+        [
+          "Recruiters at Elevenlabs",
+          "https://www.linkedin.com/search/results/people/?keywords=Elevenlabs%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Elevenlabs",
+      "when": "18 Dec, 03:04 PM",
+      "job": {
+        "id": "ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
+        "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+        "location": "Remote, Ireland, Europe, United States, United Kingdom, Remote",
+        "url": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
+        "age_h": 0.5625158213888889,
+        "precision": "time",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Elevenlabs%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Elevenlabs",
+          "https://www.linkedin.com/search/results/people/?keywords=Elevenlabs%20java%20India"
+        ],
+        [
+          "Recruiters at Elevenlabs",
+          "https://www.linkedin.com/search/results/people/?keywords=Elevenlabs%20recruiter%20India"
         ]
       ]
     }
