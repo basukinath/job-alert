@@ -1396,7 +1396,12 @@
       "354657": 1797562903,
       "354291": 1797562903,
       "354524": 1797566505,
-      "350294": 1797570127
+      "350294": 1797570127,
+      "353734": 1797571600,
+      "354401": 1797571600,
+      "354411": 1797571600,
+      "354473": 1797571600,
+      "354656": 1797571600
     },
     "amazon": {
       "10628172": 1797285549,
@@ -1845,7 +1850,10 @@
       "10632898": 1797570128,
       "10632910": 1797570128,
       "10632911": 1797570128,
-      "10632913": 1797570128
+      "10632913": 1797570128,
+      "10632928": 1797571602,
+      "10632921": 1797571602,
+      "10632919": 1797571602
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -4867,7 +4875,8 @@
       "8495615": 1797545089,
       "7493493": 1797548580,
       "8499831": 1797548580,
-      "8355470": 1797559516
+      "8355470": 1797559516,
+      "8485088": 1797571778
     },
     "greenhouse:twilio": {
       "8316035": 1797288262,
@@ -6632,7 +6641,9 @@
       "8437261": 1797512587,
       "8494463": 1797519803,
       "8487508": 1797519803,
-      "8473467": 1797534252
+      "8473467": 1797534252,
+      "8440177": 1797571779,
+      "8442251": 1797571779
     },
     "greenhouse:gitlab": {
       "8955474002": 1797288263,
@@ -8425,7 +8436,8 @@
       "8751008002": 1797288263,
       "8923767002": 1797288263,
       "8793808002": 1797419022,
-      "8207141002": 1797491119
+      "8207141002": 1797491119,
+      "8720275002": 1797571780
     },
     "greenhouse:stripe": {
       "8138044": 1797288263,
@@ -10722,7 +10734,8 @@
       "dde19231-6834-4955-aef0-ec780ac04de5": 1797491139,
       "3413667b-29e0-40d5-846e-d35f8503222d": 1797491139,
       "314b4b3a-6a24-4b78-a9bb-2f8d8ced45fb": 1797491139,
-      "667197da-d636-4da2-9535-19d013391d16": 1797530609
+      "667197da-d636-4da2-9535-19d013391d16": 1797530609,
+      "1f1eeeed-ac1d-42c7-a2d8-a8836a8945df": 1797571784
     },
     "ashby:atlan": {
       "58b2c634-febb-40fa-9ccf-bfd67aabfd63": 1797288272,
@@ -15856,7 +15869,8 @@
       "744000167799665": 1797566690,
       "744000167800229": 1797566690,
       "744000167805199": 1797570344,
-      "744000167804979": 1797570344
+      "744000167804979": 1797570344,
+      "744000167806159": 1797571791
     },
     "smartrecruiters:experian": {
       "744000167032789": 1797288283,
@@ -20364,7 +20378,8 @@
       "/job/Boston-Massachusetts/Lead-Product-Owner---AVP_R-802450": 1797544934,
       "/job/Boston-Massachusetts/Global-Head-of-Liquidity-Management_R-802518-1": 1797559343,
       "/job/Fukuoka-Japan/Client-Service-Operations--Assistant-Vice-President_R-794111": 1797570145,
-      "/job/Hangzhou-China/Alternative-Ops-Clearance--Settlement----Trading-Ops--Associate2_R-800169": 1797570145
+      "/job/Hangzhou-China/Alternative-Ops-Clearance--Settlement----Trading-Ops--Associate2_R-800169": 1797570145,
+      "/job/Bangalore-India/Benefits--Assistant-Vice-President_R-794958-2": 1797571619
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -22029,7 +22044,8 @@
       "/job/Toronto-Canada/Senior-Investigator--BRAM-Program_R-293187": 1797544970,
       "/job/Purchase-New-York/Manager--Product-Development--Digital-Assets---Money-Movement_R-295604": 1797544970,
       "/job/Purchase-New-York/Senior-Counsel--Blockchain---Digital-Assets_R-295593-1": 1797544970,
-      "/job/Singapore/VP---AP-Franchise-Customer-Engagement-and-Performance-Lead_R-296794": 1797552208
+      "/job/Singapore/VP---AP-Franchise-Customer-Engagement-and-Performance-Lead_R-296794": 1797552208,
+      "/job/Pune-India/Vice-President--Product-Management-Technical_R-295533": 1797571655
     },
     "workday:paypal/jobs": {
       "/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer---Android_R0139799": 1797292981,
@@ -24774,6 +24790,33 @@
         [
           "Recruiters at PayPal",
           "https://www.linkedin.com/search/results/people/?keywords=PayPal%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Druva",
+      "when": "18 Dec, 05:29 AM",
+      "job": {
+        "id": "8720275002",
+        "title": "Senior Staff Software Engineer",
+        "location": "Hyderabad, Andhra Pradesh, India",
+        "url": "https://www.druva.com/why-druva/explore/careers/jobs/8720275002/?gh_jid=8720275002",
+        "age_h": 1512.7615170927777,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Druva%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Druva",
+          "https://www.linkedin.com/search/results/people/?keywords=Druva%20java%20India"
+        ],
+        [
+          "Recruiters at Druva",
+          "https://www.linkedin.com/search/results/people/?keywords=Druva%20recruiter%20India"
         ]
       ]
     }
