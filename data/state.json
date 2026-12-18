@@ -1387,7 +1387,9 @@
       "354118": 1797552153,
       "354129": 1797552153,
       "353982": 1797555700,
-      "354707": 1797555700
+      "354707": 1797555700,
+      "353446": 1797559324,
+      "353621": 1797559324
     },
     "amazon": {
       "10628172": 1797285549,
@@ -3308,7 +3310,8 @@
       "/job/United-Arab-Emirates---Dubai/Lead-AI-Agent-Engineer---Forward-Deployed-Engineer--Arabic-Speaking_JR369990": 1797544958,
       "/job/Ireland---Dublin/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732": 1797548530,
       "/job/New-York---New-York-City-Metro---Remote/Director--Industry-Advisor_JR370718": 1797555727,
-      "/job/United-Arab-Emirates---Dubai/FDE--Specialist-Builder--SWAT_JR368499": 1797555727
+      "/job/United-Arab-Emirates---Dubai/FDE--Specialist-Builder--SWAT_JR368499": 1797555727,
+      "/job/Australia---Sydney/Account-Executive---Commerce-Cloud_JR364094": 1797559367
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -4845,7 +4848,8 @@
       "8496796": 1797530599,
       "8495615": 1797545089,
       "7493493": 1797548580,
-      "8499831": 1797548580
+      "8499831": 1797548580,
+      "8355470": 1797559516
     },
     "greenhouse:twilio": {
       "8316035": 1797288262,
@@ -5814,7 +5818,8 @@
       "8474102": 1797523398,
       "8313416": 1797526994,
       "8305915": 1797526994,
-      "8499562": 1797545089
+      "8499562": 1797545089,
+      "8486016": 1797559516
     },
     "greenhouse:elastic": {
       "7768040": 1797288262,
@@ -11536,7 +11541,8 @@
       "8495429": 1797537938,
       "8495472": 1797537938,
       "8477985": 1797537938,
-      "8495674": 1797548591
+      "8495674": 1797548591,
+      "8490917": 1797559524
     },
     "greenhouse:glance": {
       "7528890": 1797288273,
@@ -15199,7 +15205,11 @@
       "e2eb2fe4-dcd3-4897-9d02-53c0b71aa54a": 1797548598,
       "ee38846e-d933-4711-a406-892c3872833e": 1797555796,
       "e9a498f6-957c-4a46-921f-da7353baeef1": 1797555796,
-      "bf959f6d-6542-45ca-9aee-44d51832b37a": 1797555796
+      "bf959f6d-6542-45ca-9aee-44d51832b37a": 1797555796,
+      "5ba77799-2f8d-40d5-b873-ee97f2d48311": 1797559548,
+      "cf9a13db-d145-4177-8f9b-2078b1554b5b": 1797559548,
+      "247afa9c-48ee-4b89-a2ba-6005c92f5e3e": 1797559548,
+      "e7562d50-063b-498e-a834-a8ff067e3b3e": 1797559548
     },
     "ashby:redis": {
       "d6bbd442-7068-478b-9621-2d7d6cc1e7f7": 1797288280,
@@ -17714,7 +17724,9 @@
       "744000167765999": 1797548604,
       "744000167774639": 1797555803,
       "744000167774479": 1797555803,
-      "744000167774449": 1797555803
+      "744000167774449": 1797555803,
+      "744000167796350": 1797559554,
+      "744000167796300": 1797559554
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -19786,7 +19798,8 @@
       "5513899008": 1797537975,
       "5471539008": 1797539819,
       "5513317008": 1797548609,
-      "5513121008": 1797552383
+      "5513121008": 1797552383,
+      "5491596008": 1797559559
     },
     "workday:zelis/ZelisCareers": {
       "/job/Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797288293,
@@ -20297,7 +20310,8 @@
       "/job/Quincy-Massachusetts/Derivatives-Operations--Assistant-Vice-President_R-801065": 1797537749,
       "/job/Toronto-Ontario/Financial-Engineer--truView--Vice-President_R-795952": 1797544934,
       "/job/Boston-Massachusetts/Application-Development---Maintenance--VP_R-802457": 1797544934,
-      "/job/Boston-Massachusetts/Lead-Product-Owner---AVP_R-802450": 1797544934
+      "/job/Boston-Massachusetts/Lead-Product-Owner---AVP_R-802450": 1797544934,
+      "/job/Boston-Massachusetts/Global-Head-of-Liquidity-Management_R-802518-1": 1797559343
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -20477,7 +20491,8 @@
       "/job/US---Ashburn-VA/Staff-Network-Engineer_REF085289W": 1797544986,
       "/job/US---San-Francisco-CA/Sr-Associate-Council_REF091624W": 1797544986,
       "/job/US---San-Francisco-CA/Manager--Global-Communications_REF088928W": 1797552224,
-      "/job/US---Austin-TX/Product-Manager--Embedded-Experience-Platform_REF089328W": 1797552224
+      "/job/US---Austin-TX/Product-Manager--Embedded-Experience-Platform_REF089328W": 1797552224,
+      "/job/US---San-Francisco-CA/Director--Corporate-Treasury_REF091983W": 1797559395
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -20626,7 +20641,9 @@
       "/job/Dallas/Sr-Data-Scientist_263205": 1797534217,
       "/job/Dallas/Staff-Workday-Engineer_263439": 1797534217,
       "/job/Dallas/Project-Manager--Professional-Services-PMO_263338-1": 1797545062,
-      "/job/Dallas/Solution-Architect--Transportation-Management-Systems-_263281-1": 1797552300
+      "/job/Dallas/Solution-Architect--Transportation-Management-Systems-_263281-1": 1797552300,
+      "/job/IND---Coimbatore-708/IN-Sr-Technical-Architect---Cloud_261952": 1797559479,
+      "/job/IND---Coimbatore-708/IN-Technical-Consultant-Int---Cloud_261924": 1797559479
     },
     "workday:ssctech/ssctechnologies": {
       "/job/Maharashtra-Navi-Mumbai/Hiring-Private-Equity-Accounting-Professionals-_R46445": 1797289379,
@@ -20898,7 +20915,26 @@
       "/job/All-Washington-United-States-of-America/Data-Protection-Sales-Specialist_1215717-2": 1797545086,
       "/job/Spring-Texas-United-States-of-America/Senior-Thermal-Engineer--Houston--TX-_1214928": 1797545086,
       "/job/Houston-Texas-United-States-of-America/Sr-Network-Engineer---Juniper-Operating-Systems---Houston--TX-or-Westford--MA-_1210632": 1797545086,
-      "/job/Seattle-Washington-United-States-of-America/HPC---AI-Performance-Engineer_1206826-1": 1797545086
+      "/job/Seattle-Washington-United-States-of-America/HPC---AI-Performance-Engineer_1206826-1": 1797545086,
+      "/job/Spring-Texas-United-States-of-America/HR-Business-Leader--HPE-Operations-Service-Delivery_1220068": 1797559503,
+      "/job/Roseville-California-United-States-of-America/Network-Software-Test-Engineer-III_1220059": 1797559503,
+      "/job/Herndon-Virginia-United-States-of-America/Service-Provider-and-Cloud-Security-SE_1219058": 1797559503,
+      "/job/Singapore-Singapore/Strategic-Business-Pursuit---Business-Development---APAC_1215207": 1797559503,
+      "/job/Durham-North-Carolina-United-States-of-America/Inside-Sales-Account-Manager-II_1220213": 1797559503,
+      "/job/Spring-Texas-United-States-of-America/North-America-Field-Marketing-Demand-Programs---Comms-Specialist_1219293": 1797559503,
+      "/job/All-New-York-United-States-of-America/Territory-Manager---SLED-East_1220155": 1797559503,
+      "/job/All-Colorado-United-States-of-America/Pre-Sales-Cloud-and-Service-Provider-Security-SE_1219626": 1797559503,
+      "/job/All-New-York-United-States-of-America/Principal-Presales-Systems-Engeineer_1219082-1": 1797559503,
+      "/job/Ottawa-Ontario/HPC---AI-Senior-Datacenter-Solutions-Consultant_1218851-1": 1797559503,
+      "/job/Ft-Collins-Colorado-United-States-of-America/HPE-Networking--Presales-Solutions-Engineer_1218710-3": 1797559503,
+      "/job/Sunnyvale-California/Director-of-Creative-Agency-Operations--Brand---Creative_1218539": 1797559503,
+      "/job/All-Minnesota-United-States-of-America/Enterprise-Account-Executive---Data-Protection--Minnesota-_1214888": 1797559503,
+      "/job/Sunnyvale-California-United-States-of-America/Sr-Supply-Planner_1219672": 1797559503,
+      "/job/All-New-York-United-States-of-America/Storage-Senior-Presales-Architect_1215988": 1797559503,
+      "/job/San-Jose-California-United-States-of-America/Hardware-Product-Line-Manager--SASE---Security_1210959": 1797559503,
+      "/job/All-Georgia-United-States-of-America/Data-Protection-Sales-Specialist_1215053": 1797559503,
+      "/job/Sunnyvale-California-United-States-of-America/Senior-Product-Manager---Data-Center-Switching_1189674": 1797559503,
+      "/job/Tlaquepaque-Jalisco-Mexico/Networking-FCF---FP-A-Communications_1214720": 1797559503
     },
     "workday:wf/WellsFargoJobs": {
       "/job/LAS-VEGAS-NV/North-Vegas-Valley-Branch-Manager_R-592732": 1797292928,
@@ -22040,7 +22076,9 @@
       "/job/Luxembourg-City-Luxembourg-Luxembourg/Employee-Relations-Business-Partner_R0138957": 1797534149,
       "/job/New-York-City-New-York-United-States-of-America/Sr-Specialist--Social---Events-Operations--PayPal---Venmo_R0139059-1": 1797534149,
       "/job/New-York-City-New-York-United-States-of-America/Lead-Product-Manager---Venmo-Commerce-Ecosystem_R0139821": 1797544994,
-      "/job/New-York-City-New-York-United-States-of-America/Senior-Lead-Product-Manager---Venmo_R0139840": 1797544994
+      "/job/New-York-City-New-York-United-States-of-America/Senior-Lead-Product-Manager---Venmo_R0139840": 1797544994,
+      "/job/New-York-City-New-York-United-States-of-America/Senior-Software-Engineer--Python-Backend_R0139615": 1797559410,
+      "/job/San-Jose-California-United-States-of-America/Senior-Software-Engineer---Python_R0137549": 1797559410
     },
     "workday:micron/External": {
       "/job/Hsinchu-Taiwan/Staff-ASIC-Product-Engineer_JR119958": 1797293000,
@@ -22390,7 +22428,11 @@
       "/job/Boise-ID---Main-Site/New-College-Grad---Thermals-IC-Packaging-Engineer_JR120088": 1797545013,
       "/job/Boise-ID---Main-Site/Senior-Engineer--CAD_JR118640-1": 1797552251,
       "/job/Boise-ID---Main-Site/SAP-Security-Leader-Architect_JR110490": 1797552251,
-      "/job/Manassas-VA----Fab-6/Emergency-Response-Technician_JR120089": 1797552251
+      "/job/Manassas-VA----Fab-6/Emergency-Response-Technician_JR120089": 1797552251,
+      "/job/Taichung---MTB-Taiwan/EFA-TECH_JR114941": 1797559431,
+      "/job/Taipei---MTT-office-Taiwan/XMLNAME--2027-SPRING-SEMESTER-INTERN---CORPORATE-DEVELOPMENT_JR118305": 1797559431,
+      "/job/Boise-ID---Main-Site/DRAM-Senior-Design-Verification-Engineer_JR120918": 1797559431,
+      "/job/Manassas-VA----Fab-6/Process-Engineer-Intern---VMEC_JR116718": 1797559431
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -22646,7 +22688,9 @@
       "/job/United-States---Remote/Marketing-CRM-Campaign-Planning---Delivery-Manager_R-262023-1": 1797552292,
       "/job/US---Texas---Fort-Worth/Senior-Specialty-Representative-Respiratory-Biologic---Ft-Worth--TX_R-264764": 1797552292,
       "/job/US---Massachusetts---Cambridge/Process-Development-Senior-Associate_R-256554": 1797552292,
-      "/job/United-States---Remote/HCP-Paid-Media---Activation--Manager---Obesity-and-Related-Conditions_R-264885": 1797552292
+      "/job/United-States---Remote/HCP-Paid-Media---Activation--Manager---Obesity-and-Related-Conditions_R-264885": 1797552292,
+      "/job/China---Chengdu/Biopharmaceutical-Rep-Nanchong_R-257324": 1797559471,
+      "/job/India---Hyderabad/Manager---International-Regulatory-Lead_R-264130": 1797559471
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
@@ -22775,6 +22819,11 @@
       "y": 10,
       "loc": "Boise, ID - Main Site | Boise, ID - ID1",
       "t": 1797537837
+    },
+    "workday:paypal/jobs|/job/New-York-City-New-York-United-States-of-America/Senior-Software-Engineer--Python-Backend_R0139615": {
+      "y": 3,
+      "loc": "New York City, New York, United States of America | San Jose, California, United States of America | Austin, Texas, United States of America",
+      "t": 1797559406
     }
   },
   "alerts": [
@@ -24617,6 +24666,33 @@
         [
           "Recruiters at OpenAI",
           "https://www.linkedin.com/search/results/people/?keywords=OpenAI%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "PayPal",
+      "when": "18 Dec, 02:03 AM",
+      "job": {
+        "id": "/job/San-Jose-California-United-States-of-America/Senior-Software-Engineer---Python_R0137549",
+        "title": "Senior Software Engineer - Python",
+        "location": "2 Locations",
+        "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Senior-Software-Engineer---Python_R0137549",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=PayPal%20NIT%20Calicut"
+        ],
+        [
+          "Javas at PayPal",
+          "https://www.linkedin.com/search/results/people/?keywords=PayPal%20java%20India"
+        ],
+        [
+          "Recruiters at PayPal",
+          "https://www.linkedin.com/search/results/people/?keywords=PayPal%20recruiter%20India"
         ]
       ]
     }
