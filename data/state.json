@@ -1408,7 +1408,11 @@
       "354711": 1797573720,
       "354508": 1797573720,
       "354507": 1797573720,
-      "354590": 1797573720
+      "354590": 1797573720,
+      "345434": 1797577319,
+      "345435": 1797577319,
+      "353682": 1797577319,
+      "353681": 1797577319
     },
     "amazon": {
       "10628172": 1797285549,
@@ -1864,7 +1868,12 @@
       "10632946": 1797573724,
       "10632942": 1797573724,
       "10626521": 1797573724,
-      "10630663": 1797573724
+      "10630663": 1797573724,
+      "10631691": 1797577321,
+      "10632951": 1797577321,
+      "10629187": 1797577321,
+      "10630664": 1797577321,
+      "10632953": 1797577321
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -3346,7 +3355,8 @@
       "/job/United-Arab-Emirates---Dubai/FDE--Specialist-Builder--SWAT_JR368499": 1797555727,
       "/job/Australia---Sydney/Account-Executive---Commerce-Cloud_JR364094": 1797559367,
       "/job/California---San-Francisco/Manager--Office-of-the-Chief-Information-Security-Officer--CISO-_JR369422": 1797562931,
-      "/job/Japan---Tokyo/Operations-Manager_JR368726": 1797570169
+      "/job/Japan---Tokyo/Operations-Manager_JR368726": 1797570169,
+      "/job/Washington---Seattle/Analyst--Media-Analytics_JR347968": 1797577350
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -7929,7 +7939,8 @@
       "8497754": 1797505479,
       "8497753": 1797505479,
       "8494221": 1797519804,
-      "8497388": 1797563012
+      "8497388": 1797563012,
+      "8476137": 1797577421
     },
     "greenhouse:coinbase": {
       "8173991": 1797288263,
@@ -9569,7 +9580,8 @@
       "35183d20-b929-4d86-a7d5-0ae283171da4": 1797498285,
       "5c6aa139-326a-4bc4-9990-76786a2a202a": 1797501797,
       "2dc58a94-343a-4938-859a-3b7c81863e58": 1797501797,
-      "20ff5ed8-7186-430f-a56f-8f1fac83b0c3": 1797501797
+      "20ff5ed8-7186-430f-a56f-8f1fac83b0c3": 1797501797,
+      "7fb37860-3138-4ea7-9a16-06ab8aabd498": 1797577425
     },
     "lever:meesho": {
       "7d9af9b5-c1c7-48ec-bbb5-9b25e49f6596": 1797288267,
@@ -9638,7 +9650,8 @@
       "3b8f325c-fbb1-450e-9d77-7164707965ba": 1797314658,
       "50cc1796-0481-4067-a569-239298e67907": 1797408272,
       "53005159-4003-4df0-b8ae-9b4455eaf41f": 1797491134,
-      "e184b67a-5aad-4a55-b27d-9d9c1ee4f83b": 1797491134
+      "e184b67a-5aad-4a55-b27d-9d9c1ee4f83b": 1797491134,
+      "304e4b71-20d4-4dc1-ada3-42704198be95": 1797577426
     },
     "lever:paytm": {
       "33107df9-3a98-4aef-b5b1-a99185fe1358": 1797288270,
@@ -11677,7 +11690,8 @@
       "8642437002": 1797288273,
       "8047928002": 1797288273,
       "4426715002": 1797288273,
-      "8713069002": 1797332595
+      "8713069002": 1797332595,
+      "7954134002": 1797577432
     },
     "greenhouse:nasdaq": {
       "4536525009": 1797288273,
@@ -12349,7 +12363,8 @@
       "8420240": 1797336289,
       "8420234": 1797336289,
       "8475843": 1797363388,
-      "8487009": 1797501803
+      "8487009": 1797501803,
+      "8497747": 1797577432
     },
     "greenhouse:fastly": {
       "8105433": 1797288273,
@@ -15889,7 +15904,8 @@
       "744000167800229": 1797566690,
       "744000167805199": 1797570344,
       "744000167804979": 1797570344,
-      "744000167806159": 1797571791
+      "744000167806159": 1797571791,
+      "744000167810409": 1797577442
     },
     "smartrecruiters:experian": {
       "744000167032789": 1797288283,
@@ -17813,7 +17829,20 @@
       "744000167808616": 1797573938,
       "744000167807859": 1797573938,
       "744000167807799": 1797573938,
-      "744000167807024": 1797573938
+      "744000167807024": 1797573938,
+      "744000167812364": 1797577447,
+      "744000167812185": 1797577447,
+      "744000167812445": 1797577447,
+      "744000167812730": 1797577447,
+      "744000167812889": 1797577447,
+      "744000167812699": 1797577447,
+      "744000167812659": 1797577447,
+      "744000167811560": 1797577447,
+      "744000167812259": 1797577447,
+      "744000167811419": 1797577447,
+      "744000167811369": 1797577447,
+      "744000167811349": 1797577447,
+      "744000167810699": 1797577447
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -18489,7 +18518,8 @@
       "744000167714251": 1797527051,
       "744000167716040": 1797527051,
       "744000167753209": 1797539816,
-      "744000167749969": 1797539816
+      "744000167749969": 1797539816,
+      "744000167811949": 1797577449
     },
     "smartrecruiters:valuelabs": {
       "111917501": 1797288286
@@ -19890,7 +19920,8 @@
       "5471539008": 1797539819,
       "5513317008": 1797548609,
       "5513121008": 1797552383,
-      "5491596008": 1797559559
+      "5491596008": 1797559559,
+      "5412724008": 1797577452
     },
     "workday:zelis/ZelisCareers": {
       "/job/Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797288293,
@@ -20068,7 +20099,8 @@
       "/job/Washington---Seattle-Campus/Senior-Sales-Planning-Manager--Advertising_R-111992": 1797545144,
       "/job/Washington---Seattle-Campus/Senior-Manager---Planning---Product-Operations_R-112048": 1797545144,
       "/job/Washington---Seattle-Campus/Account-Segmentation---Resouce-Planning-Manager--Advertising_R-111994": 1797548629,
-      "/job/Austin-Domain-11---HomeAway/Senior-Manager--Strategy---Vrbo_R-111140": 1797552403
+      "/job/Austin-Domain-11---HomeAway/Senior-Manager--Strategy---Vrbo_R-111140": 1797552403,
+      "/job/India---Gurgaon/Operations-Specialist_R-111937": 1797577473
     },
     "workday:postman/careers": {
       "/job/NYC-NY-US/Frontier-AI-Engineer_JR1000136": 1797288308,
@@ -21949,7 +21981,8 @@
       "/job/Bangalore-Karnataka/Principal-Architect_2135220-2": 1797537753,
       "/job/Bangalore-Karnataka/Systems-Engineer_2138260-1": 1797537753,
       "/job/Westlake-TX/Principal-Database-Administrator--Db2-z-OS-_2139261": 1797541317,
-      "/job/Boston-MA/Real-Estate-Senior-Systems-Analyst_2139682": 1797544938
+      "/job/Boston-MA/Real-Estate-Senior-Systems-Analyst_2139682": 1797544938,
+      "/job/Chennai-Tamil-Nadu/Senior-Database-Administrator---Snowflake--SQL--AWS_2138400": 1797577330
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
@@ -24847,6 +24880,34 @@
         [
           "Recruiters at Druva",
           "https://www.linkedin.com/search/results/people/?keywords=Druva%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Amazon",
+      "when": "18 Dec, 07:02 AM",
+      "job": {
+        "id": "10632951",
+        "title": "Software Development Engineer II, Tax Services",
+        "location": "Hyderabad, Telangana, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10632951/software-development-engineer-ii-tax-services",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": 2
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20java%20India"
+        ],
+        [
+          "Recruiters at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20recruiter%20India"
         ]
       ]
     }
