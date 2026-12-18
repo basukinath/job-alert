@@ -1455,7 +1455,24 @@
       "354720": 1797609729,
       "351326": 1797613320,
       "351327": 1797613320,
-      "351364": 1797613320
+      "351364": 1797613320,
+      "343500": 1797616908,
+      "353263": 1797616908,
+      "353617": 1797616908,
+      "354714": 1797616908,
+      "354715": 1797616908,
+      "354722": 1797616908,
+      "354724": 1797616908,
+      "354469": 1797616908,
+      "354628": 1797616908,
+      "354180": 1797616908,
+      "354203": 1797616908,
+      "354257": 1797616908,
+      "354263": 1797616908,
+      "354266": 1797616908,
+      "354313": 1797616908,
+      "354342": 1797616908,
+      "354341": 1797616908
     },
     "amazon": {
       "10628172": 1797285549,
@@ -1930,7 +1947,11 @@
       "10633308": 1797606121,
       "10633296": 1797606121,
       "10633311": 1797609735,
-      "10633418": 1797613326
+      "10633418": 1797613326,
+      "10633437": 1797616910,
+      "10633438": 1797616910,
+      "10633439": 1797616910,
+      "10633440": 1797616910
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -2108,7 +2129,8 @@
       "5466987008": 1797329055,
       "5497796008": 1797363351,
       "5506207008": 1797501789,
-      "5505866008": 1797523395
+      "5505866008": 1797523395,
+      "5513890008": 1797616999
     },
     "greenhouse:globalhealthcareexchangeinc": {
       "4730895005": 1797285550,
@@ -3440,7 +3462,10 @@
       "/job/Virginia---Mclean/RVP--Sales---Service-Cloud_JR370035": 1797613351,
       "/job/Sweden---Stockholm/Enterprise-Service-Cloud-Account-Executive---Public-Sector--ITSM---HR-_JR370040": 1797613351,
       "/job/California---San-Francisco/Senior-Manager--Software-Engineering---Telemetry-Platform_JR350150": 1797613351,
-      "/job/Netherlands---Amsterdam/Enterprise-Service-Cloud-Account-Executive---Public-Sector--ITSM---HR-_JR370047": 1797613351
+      "/job/Netherlands---Amsterdam/Enterprise-Service-Cloud-Account-Executive---Public-Sector--ITSM---HR-_JR370047": 1797613351,
+      "/job/California---San-Francisco/Director-Product-Management--Salesforce-Core-CRM-Platform_JR372497": 1797616932,
+      "/job/United-Kingdom---London/Senior-Director--User-Interface-User-Experience_JR373241-1": 1797616932,
+      "/job/Netherlands---Amsterdam/Regrello-Account-Executive_JR373250": 1797616932
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -5973,7 +5998,9 @@
       "8495000": 1797609904,
       "8412778": 1797609904,
       "8337432": 1797613410,
-      "8431899": 1797613410
+      "8431899": 1797613410,
+      "8468001": 1797617011,
+      "8429856": 1797617011
     },
     "greenhouse:elastic": {
       "7768040": 1797288262,
@@ -6345,7 +6372,8 @@
       "8495395": 1797602680,
       "8500541": 1797602680,
       "8498666": 1797606223,
-      "8496979": 1797606223
+      "8496979": 1797606223,
+      "8464121": 1797617012
     },
     "greenhouse:datadog": {
       "7194969": 1797288262,
@@ -7036,7 +7064,8 @@
       "8980011002": 1797606223,
       "8992489002": 1797613410,
       "8992239002": 1797613410,
-      "8992233002": 1797613410
+      "8992233002": 1797613410,
+      "8992216002": 1797617012
     },
     "greenhouse:zscaler": {
       "5280084007": 1797288263,
@@ -9380,7 +9409,9 @@
       "8477560": 1797545091,
       "8102597": 1797606224,
       "8498667": 1797609907,
-      "8487886": 1797613412
+      "8487886": 1797613412,
+      "8299649": 1797617013,
+      "8501360": 1797617013
     },
     "lever:palantir": {
       "6ed76ce8-4156-4b60-b120-403538bd66cd": 1797288266,
@@ -11770,7 +11801,10 @@
       "8498326": 1797563024,
       "8496460": 1797584681,
       "8367604": 1797606235,
-      "8367440": 1797606235
+      "8367440": 1797606235,
+      "8495898": 1797617046,
+      "8501288": 1797617046,
+      "8501301": 1797617046
     },
     "greenhouse:glance": {
       "7528890": 1797288273,
@@ -15489,7 +15523,9 @@
       "60b4b0f0-c5f1-48af-ad9b-716f2b5ce040": 1797609952,
       "2b03dcd0-e75e-4212-ab2e-f00e024049af": 1797609952,
       "97295baa-ca7e-4650-bffb-cf18bd74b9a8": 1797609952,
-      "9bd42fb4-5017-410e-bb3f-7b1e4636cdfb": 1797609952
+      "9bd42fb4-5017-410e-bb3f-7b1e4636cdfb": 1797609952,
+      "9745f423-9048-48c0-8c57-639611b04abc": 1797617091,
+      "cfcc95dd-5d4b-4564-999f-5e51e09a24ff": 1797617091
     },
     "ashby:redis": {
       "d6bbd442-7068-478b-9621-2d7d6cc1e7f7": 1797288280,
@@ -16627,7 +16663,11 @@
       "744000167893649": 1797606251,
       "744000167888491": 1797606251,
       "744000167912738": 1797609955,
-      "744000167910369": 1797609955
+      "744000167910369": 1797609955,
+      "744000167942279": 1797617095,
+      "744000167941491": 1797617095,
+      "744000167940389": 1797617095,
+      "744000167940279": 1797617095
     },
     "smartrecruiters:boschgroup": {
       "744000167039714": 1797288285,
@@ -18186,7 +18226,14 @@
       "744000167890871": 1797606256,
       "744000167917949": 1797609961,
       "744000167923789": 1797613433,
-      "744000167923629": 1797613433
+      "744000167923629": 1797613433,
+      "744000167943319": 1797617098,
+      "744000167942734": 1797617098,
+      "744000167941950": 1797617098,
+      "744000167942458": 1797617098,
+      "744000167942018": 1797617098,
+      "744000167941488": 1797617098,
+      "744000167939749": 1797617098
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -20293,7 +20340,8 @@
       "5491596008": 1797559559,
       "5412724008": 1797577452,
       "5510545008": 1797606263,
-      "5510700008": 1797606263
+      "5510700008": 1797606263,
+      "5446014008": 1797617103
     },
     "workday:zelis/ZelisCareers": {
       "/job/Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797288293,
@@ -23452,7 +23500,12 @@
       "/job/US---Massachusetts---Cambridge/Engineer--Mathematical-Modeling-and-Simulation_R-264735": 1797609860,
       "/job/Portugal---Lisbon/Sr-Associate--Workday-Reporting-Analyst_R-263025": 1797609860,
       "/job/India---Hyderabad/Director-Marketing---Repatha_R-259848": 1797609860,
-      "/job/US---Massachusetts---Cambridge/Planning-Transformation---Digital-Capabilities-Lead_R-264340": 1797609860
+      "/job/US---Massachusetts---Cambridge/Planning-Transformation---Digital-Capabilities-Lead_R-264340": 1797609860,
+      "/job/Portugal---Lisbon/Learning-and-Performance-Manager--Eastern-Europe--Russia-and-Turkey--EERT-_R-263910": 1797616984,
+      "/job/United-Kingdom---Cardif/Haematology-Regional-Account-Manager---South-West-England_R-263237": 1797616984,
+      "/job/US---California---Thousand-Oaks/Sr-Manager--Value-and-Access---Global-Biosimilars_R-264517-1": 1797616984,
+      "/job/US---Nevada---Las-Vegas/Key-Account-Manager---Bone-Health---Las-Vegas_R-259609-1": 1797616984,
+      "/job/United-States---Remote/Quality-Assurance-Senior-Manager_R-258810": 1797616984
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
@@ -26002,6 +26055,90 @@
         [
           "Recruiters at HPE",
           "https://www.linkedin.com/search/results/people/?keywords=HPE%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Amazon",
+      "when": "18 Dec, 06:01 PM",
+      "job": {
+        "id": "10633437",
+        "title": "Software Dev Engineer II, Amazon Freight",
+        "location": "Hyderabad, Telangana, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10633437/software-dev-engineer-ii-amazon-freight",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": 2
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20java%20India"
+        ],
+        [
+          "Recruiters at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Amazon",
+      "when": "18 Dec, 06:01 PM",
+      "job": {
+        "id": "10633438",
+        "title": "Software Dev Engineer II, Amazon Freight",
+        "location": "Hyderabad, Telangana, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10633438/software-dev-engineer-ii-amazon-freight",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": 2
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20java%20India"
+        ],
+        [
+          "Recruiters at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Amazon",
+      "when": "18 Dec, 06:01 PM",
+      "job": {
+        "id": "10633439",
+        "title": "Software Dev Engineer II, Amazon Freight",
+        "location": "Hyderabad, Telangana, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10633439/software-dev-engineer-ii-amazon-freight",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": 2
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20java%20India"
+        ],
+        [
+          "Recruiters at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20recruiter%20India"
         ]
       ]
     }
