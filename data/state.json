@@ -3754,7 +3754,8 @@
       "/job/California---San-Francisco/Agentic-Customer-Success-Manager-Senior-Manager_JR373330-1": 1797638573,
       "/job/California---San-Francisco/Systems-Engineering-Engineer_JR373283": 1797638573,
       "/job/California---San-Francisco/Software-Engineering-LMTS_JR373317": 1797638573,
-      "/job/California---San-Francisco-Metro---Remote/Program-Manager_JR371683": 1797642126
+      "/job/California---San-Francisco-Metro---Remote/Program-Manager_JR371683": 1797642126,
+      "/job/California---San-Francisco/Director--AI-Labs-Scouts_JR364780": 1797670926
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -5448,7 +5449,8 @@
       "8208337": 1797620597,
       "8494651": 1797626061,
       "8494647": 1797626061,
-      "8484656": 1797631422
+      "8484656": 1797631422,
+      "8003041": 1797671008
     },
     "greenhouse:okta": {
       "7992071": 1797288262,
@@ -7387,7 +7389,8 @@
       "8992216002": 1797617012,
       "8976375002": 1797626062,
       "8974434002": 1797626062,
-      "8974387002": 1797626062
+      "8974387002": 1797626062,
+      "8478405002": 1797671009
     },
     "greenhouse:zscaler": {
       "5280084007": 1797288263,
@@ -10685,7 +10688,8 @@
       "1000000000008916": 1797584679,
       "1000000000008905": 1797584679,
       "1000000000008945": 1797591868,
-      "1000000000008922": 1797591868
+      "1000000000008922": 1797591868,
+      "1000000000008968": 1797671015
     },
     "smartrecruiters:swiggy": {
       "6000000001649254": 1797288272,
@@ -26987,6 +26991,33 @@
         [
           "Recruiters at JPMorgan Chase",
           "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Twilio",
+      "when": "19 Dec, 09:03 AM",
+      "job": {
+        "id": "8003041",
+        "title": "Software Engineer (L2), Applied Search",
+        "location": "Remote - India",
+        "url": "https://job-boards.greenhouse.io/twilio/jobs/8003041",
+        "age_h": 213.04774767666666,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Twilio%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Twilio",
+          "https://www.linkedin.com/search/results/people/?keywords=Twilio%20java%20India"
+        ],
+        [
+          "Recruiters at Twilio",
+          "https://www.linkedin.com/search/results/people/?keywords=Twilio%20recruiter%20India"
         ]
       ]
     }
