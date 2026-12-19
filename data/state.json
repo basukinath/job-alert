@@ -3755,7 +3755,8 @@
       "/job/California---San-Francisco/Systems-Engineering-Engineer_JR373283": 1797638573,
       "/job/California---San-Francisco/Software-Engineering-LMTS_JR373317": 1797638573,
       "/job/California---San-Francisco-Metro---Remote/Program-Manager_JR371683": 1797642126,
-      "/job/California---San-Francisco/Director--AI-Labs-Scouts_JR364780": 1797670926
+      "/job/California---San-Francisco/Director--AI-Labs-Scouts_JR364780": 1797670926,
+      "/job/United-Kingdom---London/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732": 1797674538
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -5825,7 +5826,8 @@
       "8499496": 1797609904,
       "8404661": 1797626061,
       "8501519": 1797626061,
-      "8501352": 1797631422
+      "8501352": 1797631422,
+      "8242449": 1797674621
     },
     "greenhouse:mongodb": {
       "8462940": 1797288262,
@@ -23001,7 +23003,9 @@
       "/job/BEAVERTON-OR/Branch-Operations-Coordinator-185TH-SUNSET-HIGHWAY_R-588972-1": 1797649313,
       "/job/LYNNWOOD-WA/Teller-Part-Time-West-Lynnwood-WA_R-579200": 1797649313,
       "/job/ANCHORAGE-AK/Branch-Operations-Coordinator-5th-Avenue-Mall_R-593483-1": 1797649313,
-      "/job/NEW-YORK-NY/Branch-Manager-Bilingual-English-Chinese-Chinatown-DeNovo_R-589603": 1797660127
+      "/job/NEW-YORK-NY/Branch-Manager-Bilingual-English-Chinese-Chinatown-DeNovo_R-589603": 1797660127,
+      "/job/ASTORIA-OR/Relationship-Banker-Astoria_R-586502-1": 1797674504,
+      "/job/BOULDER-CO/Bilingual-Personal-Banker-Boulder-CO_R-591736": 1797674504
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -23871,7 +23875,8 @@
       "/job/Richardson-TX/Principal-Engineer--Memory-CAD-Engineering_JR113546": 1797638636,
       "/job/Boise-ID---Main-Site/Intern---Micron-Legal_JR120505": 1797638636,
       "/job/Boise-ID---ID1/Process-Integration-Program-Engineer_JR121230": 1797638636,
-      "/job/Boise-ID---Main-Site/Principal-AI-Platform-Architect_JR119816": 1797638636
+      "/job/Boise-ID---Main-Site/Principal-AI-Platform-Architect_JR119816": 1797638636,
+      "/job/Fab-10A-Singapore/Intern---Data-Scientist_JR118296": 1797674574
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
