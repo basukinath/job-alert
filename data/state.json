@@ -18681,7 +18681,12 @@
       "744000167960469": 1797626112,
       "744000167957069": 1797626112,
       "744000167956679": 1797626112,
-      "744000168030299": 1797735870
+      "744000168030299": 1797735870,
+      "744000168043448": 1797782599,
+      "744000168043328": 1797782599,
+      "744000168043178": 1797782599,
+      "744000168043038": 1797782599,
+      "744000168042998": 1797782599
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -20919,7 +20924,8 @@
       "/job/USA-NJ-VINELAND-03339-WM-SUPERCENTER/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex_R-2742669-1": 1797663876,
       "/job/CAN-NB-WOODSTOCK-01043-WAL-MART/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2743580": 1797707029,
       "/job/CAN-ON-FORT-FRANCES-05806-WAL-MART/XMLNAME--CAN--Overnight-Associate_R-2743560": 1797707029,
-      "/job/Saint-Charles-MO/XMLNAME--USA--Personal-Shopper---Sam-s-FT--4AM---1230PM-_R-2743771": 1797775415
+      "/job/Saint-Charles-MO/XMLNAME--USA--Personal-Shopper---Sam-s-FT--4AM---1230PM-_R-2743771": 1797775415,
+      "/job/Baie-Comeau-QC/Associ--marchandise-gnrale_R-2743820": 1797782619
     },
     "workday:expedia/search": {
       "/job/Washington---Seattle-Campus/Software-Development-Engineer-II---Marketplace-Technology_R-111891": 1797288304,
@@ -23057,7 +23063,9 @@
       "/job/LAS-VEGAS-NV/Premier-Banker-Southwest-Vegas-Valley_R-593993": 1797703318,
       "/job/CHANDLER-AZ/Fraud---Claims-Operation-Representative_R-593981": 1797709869,
       "/job/Hyderabad-India/Associate-Operations-Processor_R-592533": 1797757286,
-      "/job/GREEN-BAY-WI/Roving-Personal-Banker-Green-Bay-and-Appleton-Area_R-594020-1": 1797757286
+      "/job/GREEN-BAY-WI/Roving-Personal-Banker-Green-Bay-and-Appleton-Area_R-594020-1": 1797757286,
+      "/job/Hyderabad-India/Software-Engineering-Senior-Manager---Java--Kafka--Mongo-DB--Payments_R-593678-1": 1797782484,
+      "/job/Bengaluru-India/Software-Engineering-Senior-Manager_R-593677": 1797782484
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -27109,6 +27117,33 @@
         [
           "Recruiters at JPMorgan Chase",
           "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Wells Fargo",
+      "when": "20 Dec, 04:01 PM",
+      "job": {
+        "id": "/job/Hyderabad-India/Software-Engineering-Senior-Manager---Java--Kafka--Mongo-DB--Payments_R-593678-1",
+        "title": "Software Engineering Senior Manager - Java, Kafka, Mongo DB, Payments",
+        "location": "Hyderabad, India",
+        "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Software-Engineering-Senior-Manager---Java--Kafka--Mongo-DB--Payments_R-593678-1",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Wells Fargo",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20java%20India"
+        ],
+        [
+          "Recruiters at Wells Fargo",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20recruiter%20India"
         ]
       ]
     }
