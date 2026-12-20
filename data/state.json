@@ -9776,7 +9776,8 @@
       "8477061": 1797620599,
       "8465988": 1797620599,
       "8432336": 1797620599,
-      "8178563": 1797626062
+      "8178563": 1797626062,
+      "8502393": 1797793365
     },
     "lever:palantir": {
       "6ed76ce8-4156-4b60-b120-403538bd66cd": 1797288266,
@@ -21406,7 +21407,8 @@
       "/job/London-England/Senior-Business-Analyst---Account---Reference-Data-Management--Vice-President_R-799397-1": 1797638548,
       "/job/Boston-Massachusetts/Global-Head-of-FX-Sales---Trading-Technology--MD_R-802516": 1797638548,
       "/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658": 1797656554,
-      "/job/Boston-Massachusetts/XMLNAME--Alpha-Professional-Development-Program-2027_R-799663": 1797656554
+      "/job/Boston-Massachusetts/XMLNAME--Alpha-Professional-Development-Program-2027_R-799663": 1797656554,
+      "/job/Bangalore-India/Quality-Assurance-Lead---Assistant-Manager_R-802273": 1797793295
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -22137,7 +22139,13 @@
       "/job/Cairo-Cairo-Egypt/Channel-Sales---Operations-Specialist_1219834-3": 1797764548,
       "/job/Cairo-Cairo-Egypt/Channel-Sales---Operations-Specialist_1219830": 1797764548,
       "/job/Cairo-Cairo-Egypt/Channel-Sales---Operations-Specialist_1219835": 1797764548,
-      "/job/Cairo-Cairo-Egypt/Channel-Sales---Operations-Specialist_1219837": 1797764548
+      "/job/Cairo-Cairo-Egypt/Channel-Sales---Operations-Specialist_1219837": 1797764548,
+      "/job/San-Jose-California-United-States-of-America/Corporate-Development---Investments-Associate_1219094-1": 1797793351,
+      "/job/All-Texas-United-States-of-America/Data-Protection-Product-Solutions-Marketing---Activation-Lead_1219969": 1797793351,
+      "/job/Spring-Texas-United-States-of-America/Manager--Program-Management_1219932": 1797793351,
+      "/job/Chippewa-Falls-Wisconsin-United-States-of-America/B6-Warehouse-Kitting-distribution_1216480": 1797793351,
+      "/job/Spring-Texas-United-States-of-America/L2C-Program-Manager--Services-Sales---Delivery_1215981": 1797793351,
+      "/job/All-Minnesota-United-States-of-America/Presales-Systems-Engineer---Minnesota_1211968-3": 1797793351
     },
     "workday:wf/WellsFargoJobs": {
       "/job/LAS-VEGAS-NV/North-Vegas-Valley-Branch-Manager_R-592732": 1797292928,
@@ -23080,7 +23088,8 @@
       "/job/Hyderabad-India/Associate-Operations-Processor_R-592533": 1797757286,
       "/job/GREEN-BAY-WI/Roving-Personal-Banker-Green-Bay-and-Appleton-Area_R-594020-1": 1797757286,
       "/job/Hyderabad-India/Software-Engineering-Senior-Manager---Java--Kafka--Mongo-DB--Payments_R-593678-1": 1797782484,
-      "/job/Bengaluru-India/Software-Engineering-Senior-Manager_R-593677": 1797782484
+      "/job/Bengaluru-India/Software-Engineering-Senior-Manager_R-593677": 1797782484,
+      "/job/ISELIN-NJ/Software-Engineering-Senior-Manager_R-591588": 1797793289
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -23252,7 +23261,8 @@
       "/job/Salt-Lake-City-UT/Hospitality---Amenities-Manager_2138618": 1797631326,
       "/job/Westlake-TX/Director--Client-Service-Management_2139088-1": 1797631326,
       "/job/Durham-NC/Financial-Consultant---Durham--NC_2139799": 1797631326,
-      "/job/Virginia-Beach-VA/Financial-Consultant---Virginia-Beach--VA_2139796": 1797631326
+      "/job/Virginia-Beach-VA/Financial-Consultant---Virginia-Beach--VA_2139796": 1797631326,
+      "/job/Bangalore-Karnataka/Product-Manager---Senior-Manager-Product-Support_2133900": 1797793299
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
@@ -23953,7 +23963,9 @@
       "/job/Boise-ID---Main-Site/Intern---Micron-Legal_JR120505": 1797638636,
       "/job/Boise-ID---ID1/Process-Integration-Program-Engineer_JR121230": 1797638636,
       "/job/Boise-ID---Main-Site/Principal-AI-Platform-Architect_JR119816": 1797638636,
-      "/job/Fab-10A-Singapore/Intern---Data-Scientist_JR118296": 1797674574
+      "/job/Fab-10A-Singapore/Intern---Data-Scientist_JR118296": 1797674574,
+      "/job/Bengaluru-India/SENIOR-MANAGER--SOFTWARE-QA_JR118159": 1797793318,
+      "/job/Hyderabad---Phoenix-Aquila-India/Senior-Engineer--TD-ESD-Design_JR120873": 1797793318
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
