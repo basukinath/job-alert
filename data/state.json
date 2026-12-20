@@ -3779,7 +3779,8 @@
       "/job/California---San-Francisco/Software-Engineering-LMTS_JR373317": 1797638573,
       "/job/California---San-Francisco-Metro---Remote/Program-Manager_JR371683": 1797642126,
       "/job/California---San-Francisco/Director--AI-Labs-Scouts_JR364780": 1797670926,
-      "/job/United-Kingdom---London/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732": 1797674538
+      "/job/United-Kingdom---London/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732": 1797674538,
+      "/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Public-Sector--Nonprofit---Education_JR373344": 1797804096
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -20938,7 +20939,8 @@
       "/job/CAN-NB-WOODSTOCK-01043-WAL-MART/XMLNAME--CAN--OMNI-Customer-Fulfillment-Associate_R-2743580": 1797707029,
       "/job/CAN-ON-FORT-FRANCES-05806-WAL-MART/XMLNAME--CAN--Overnight-Associate_R-2743560": 1797707029,
       "/job/Saint-Charles-MO/XMLNAME--USA--Personal-Shopper---Sam-s-FT--4AM---1230PM-_R-2743771": 1797775415,
-      "/job/Baie-Comeau-QC/Associ--marchandise-gnrale_R-2743820": 1797782619
+      "/job/Baie-Comeau-QC/Associ--marchandise-gnrale_R-2743820": 1797782619,
+      "/job/USA-NM-LAS-VEGAS-01380-WM-SUPERCENTER/XMLNAME--USA--Associate-Optometrist---Walmart_R-2741415": 1797804186
     },
     "workday:expedia/search": {
       "/job/Washington---Seattle-Campus/Software-Development-Engineer-II---Marketplace-Technology_R-111891": 1797288304,
@@ -23094,7 +23096,10 @@
       "/job/Hyderabad-India/Software-Engineering-Senior-Manager---Java--Kafka--Mongo-DB--Payments_R-593678-1": 1797782484,
       "/job/Bengaluru-India/Software-Engineering-Senior-Manager_R-593677": 1797782484,
       "/job/ISELIN-NJ/Software-Engineering-Senior-Manager_R-591588": 1797793289,
-      "/job/ISELIN-NJ/Principal-Engineer---Mortgage---Asset-Backed-Securities-Technology_R-593412": 1797796890
+      "/job/ISELIN-NJ/Principal-Engineer---Mortgage---Asset-Backed-Securities-Technology_R-593412": 1797796890,
+      "/job/READING-PA/Branch-Manager-North-Central-PA-District_R-584588": 1797804083,
+      "/job/PINELLAS-PARK-FL/Senior-Branch-Network-Management-Trainee---Clearwater-District_R-586208": 1797804083,
+      "/job/GREENSBORO-NC/Branch-Manager-Piedmont-North_R-588502": 1797804083
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
