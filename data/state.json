@@ -1047,7 +1047,8 @@
       "210818970": 1797775283,
       "210818972": 1797777214,
       "210818973": 1797778889,
-      "210818126": 1797800503
+      "210818126": 1797800503,
+      "210814531": 1797807691
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -1745,7 +1746,8 @@
       "354778": 1797771689,
       "352950": 1797796892,
       "352986": 1797796892,
-      "353019": 1797796892
+      "353019": 1797796892,
+      "349108": 1797807695
     },
     "amazon": {
       "10628172": 1797285549,
@@ -3780,7 +3782,9 @@
       "/job/California---San-Francisco-Metro---Remote/Program-Manager_JR371683": 1797642126,
       "/job/California---San-Francisco/Director--AI-Labs-Scouts_JR364780": 1797670926,
       "/job/United-Kingdom---London/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732": 1797674538,
-      "/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Public-Sector--Nonprofit---Education_JR373344": 1797804096
+      "/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Public-Sector--Nonprofit---Education_JR373344": 1797804096,
+      "/job/France---Paris/Customer-Success-Manager--Marketing-cloud_JR365359": 1797807707,
+      "/job/France---Paris/Senior-Success-Architect---Marketing-cloud_JR369850": 1797807707
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -3870,7 +3874,8 @@
       "/job/DallasFt-Worth-TX/Threat-Emulation-Specialist_184802-1": 1797631382,
       "/job/Charlotte-NC/Senior-Data-Engineering-Manager---Advice---Wealth-Management_184715": 1797638648,
       "/job/Malvern-PA/Senior-Full-Stack-Engineer_184741-1": 1797638648,
-      "/job/Malvern-PA/Full-Stack-Technical-Lead--AWS-Java-_184744-1": 1797638648
+      "/job/Malvern-PA/Full-Stack-Technical-Lead--AWS-Java-_184744-1": 1797638648,
+      "/job/Melbourne-Australia/Design-Manager_184571": 1797807727
     },
     "greenhouse:arcesiumllc": {
       "5257251007": 1797288262,
@@ -23099,7 +23104,9 @@
       "/job/ISELIN-NJ/Principal-Engineer---Mortgage---Asset-Backed-Securities-Technology_R-593412": 1797796890,
       "/job/READING-PA/Branch-Manager-North-Central-PA-District_R-584588": 1797804083,
       "/job/PINELLAS-PARK-FL/Senior-Branch-Network-Management-Trainee---Clearwater-District_R-586208": 1797804083,
-      "/job/GREENSBORO-NC/Branch-Manager-Piedmont-North_R-588502": 1797804083
+      "/job/GREENSBORO-NC/Branch-Manager-Piedmont-North_R-588502": 1797804083,
+      "/job/KINSTON-NC/Personal-Banker-Vernon-Park_R-594035": 1797807692,
+      "/job/MCLEAN-VA/Senior-Premier-Banker---Mclean_R-593556": 1797807692
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
