@@ -1118,7 +1118,23 @@
       "210817573": 1797861696,
       "210818160": 1797861696,
       "210818313": 1797861696,
-      "210818401": 1797861696
+      "210818401": 1797861696,
+      "210814601": 1797865294,
+      "210814898": 1797865294,
+      "210815203": 1797865294,
+      "210816544": 1797865294,
+      "210816650": 1797865294,
+      "210816665": 1797865294,
+      "210816961": 1797865294,
+      "210817305": 1797865294,
+      "210817326": 1797865294,
+      "210817845": 1797865294,
+      "210817861": 1797865294,
+      "210818077": 1797865294,
+      "210818429": 1797865294,
+      "210818622": 1797865294,
+      "210818654": 1797865294,
+      "210818658": 1797865294
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -1826,7 +1842,10 @@
       "354598": 1797847297,
       "348964": 1797854510,
       "354450": 1797858095,
-      "354304": 1797861713
+      "354304": 1797861713,
+      "348995": 1797865314,
+      "351448": 1797865314,
+      "354748": 1797865314
     },
     "amazon": {
       "10628172": 1797285549,
@@ -2352,7 +2371,8 @@
       "10630984": 1797847300,
       "10630985": 1797847300,
       "10630987": 1797850920,
-      "10627800": 1797861717
+      "10627800": 1797861717,
+      "10634232": 1797865321
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -2416,7 +2436,9 @@
       "114142816031908550": 1797843702,
       "101687548312462022": 1797850921,
       "73122236222841542": 1797850921,
-      "78839696687276742": 1797850921
+      "78839696687276742": 1797850921,
+      "77739497864733382": 1797865322,
+      "97298435333333702": 1797865322
     },
     "greenhouse:highradius": {
       "6542907003": 1797285550,
@@ -4036,7 +4058,8 @@
       "/job/Hyderabad-India/Application-Engineer---II-Web-Core-FAST_182527": 1797854554,
       "/job/Hyderabad-India/Application-Engineer---III-AEP-BPM-Complex-Operations-team-PWTech_182619": 1797854554,
       "/job/Malvern-PA/Investment-Product-Manager--Direct-Indexing_183588": 1797861767,
-      "/job/Hyderabad-India/Talent-Acquisition-Consultant--Specialist_184818": 1797861767
+      "/job/Hyderabad-India/Talent-Acquisition-Consultant--Specialist_184818": 1797861767,
+      "/job/Toronto-Canada/Head-of-Digital-Marketing--Vanguard-Canada_183391": 1797865372
     },
     "greenhouse:arcesiumllc": {
       "5257251007": 1797288262,
@@ -6521,7 +6544,8 @@
       "8464487": 1797840167,
       "8431995": 1797840167,
       "8500534": 1797850986,
-      "8456124": 1797858159
+      "8456124": 1797858159,
+      "8306655": 1797865412
     },
     "greenhouse:elastic": {
       "7768040": 1797288262,
@@ -6902,7 +6926,8 @@
       "8501890": 1797626061,
       "8501891": 1797626061,
       "8493938": 1797626061,
-      "8501889": 1797626061
+      "8501889": 1797626061,
+      "8500543": 1797865412
     },
     "greenhouse:datadog": {
       "7194969": 1797288262,
@@ -7606,7 +7631,10 @@
       "8982684002": 1797847372,
       "8992693002": 1797850987,
       "8987961002": 1797854589,
-      "8988161002": 1797858159
+      "8988161002": 1797858159,
+      "8977372002": 1797865412,
+      "8977328002": 1797865412,
+      "8977395002": 1797865412
     },
     "greenhouse:zscaler": {
       "5280084007": 1797288263,
@@ -8647,7 +8675,8 @@
       "8500348": 1797588264,
       "7995116": 1797735842,
       "8505827": 1797831822,
-      "8413895": 1797854590
+      "8413895": 1797854590,
+      "7179814": 1797865413
     },
     "greenhouse:coinbase": {
       "8173991": 1797288263,
@@ -8895,7 +8924,8 @@
       "8498908": 1797530601,
       "8499597": 1797545091,
       "8485330": 1797548582,
-      "8501912": 1797631423
+      "8501912": 1797631423,
+      "8502459": 1797865413
     },
     "greenhouse:rubrik": {
       "8230703": 1797288263,
@@ -9985,7 +10015,9 @@
       "8502393": 1797793365,
       "8429423": 1797822157,
       "8496836": 1797843768,
-      "8499999": 1797861808
+      "8499999": 1797861808,
+      "8318745": 1797865414,
+      "8488438": 1797865414
     },
     "lever:palantir": {
       "6ed76ce8-4156-4b60-b120-403538bd66cd": 1797288266,
@@ -13974,7 +14006,9 @@
       "8502622": 1797642220,
       "8505663": 1797814968,
       "8505662": 1797814968,
-      "8410699": 1797850994
+      "8410699": 1797850994,
+      "8506233": 1797865437,
+      "8446117": 1797865437
     },
     "greenhouse:chargepoint": {
       "8969193002": 1797288274,
@@ -14501,7 +14535,11 @@
       "4439303101": 1797372198,
       "4868794101": 1797469394,
       "5042007101": 1797476708,
-      "5071816101": 1797836579
+      "5071816101": 1797836579,
+      "5072968101": 1797865438,
+      "4987753101": 1797865438,
+      "5072958101": 1797865438,
+      "5072959101": 1797865438
     },
     "greenhouse:davinciderivatives": {
       "4390169101": 1797288274,
@@ -19054,7 +19092,15 @@
       "744000168228898": 1797861846,
       "744000168226240": 1797861846,
       "744000168226829": 1797861846,
-      "744000168226769": 1797861846
+      "744000168226769": 1797861846,
+      "744000168252865": 1797865454,
+      "744000168253275": 1797865454,
+      "744000168250950": 1797865454,
+      "744000168248998": 1797865454,
+      "744000168246960": 1797865454,
+      "744000168246799": 1797865454,
+      "744000168242414": 1797865454,
+      "744000168238660": 1797865454
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -21821,7 +21867,12 @@
       "/job/Quincy-Massachusetts/Middle-Office-Operations--Officer_R-791675-1": 1797861727,
       "/job/Boston-Massachusetts/Front-Office-Credit-Risk-Analyst--Assistant-Vice-President_R-798924": 1797861727,
       "/job/Mumbai-India/Transfer-Agency-Business-Analysis--Senior-Associate_R-802557": 1797861727,
-      "/job/London-England/Corporate-Action-Operations---Agency-Lending--Officer_R-802556-1": 1797861727
+      "/job/London-England/Corporate-Action-Operations---Agency-Lending--Officer_R-802556-1": 1797861727,
+      "/job/London-England/Prime-Services-Client-Management---Client-Service-Representative--Vice-President_R-802568-1": 1797865327,
+      "/job/Boston-Massachusetts/Portfolio-Solution-Trade-Processing-Officer_R-802569-1": 1797865327,
+      "/job/Luxembourg/Digital-Product-Development-Lead---Custody---Tokenization--Vice-President_R-801572-1": 1797865327,
+      "/job/Coimbatore-India/Middle-Office--Officer_R-796348-1": 1797865327,
+      "/job/Mumbai-India/Equity-Swaps-Corporate-Actions--Prime-Services--Manager_R-797592-1": 1797865327
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -22066,7 +22117,11 @@
       "/job/NO---Oslo-Norway/Client-Consulting-Analyst_REF091272W": 1797861751,
       "/job/US---Ashburn-VA/Sr-Manager-Visa-Consulting-and-Analytics--Community_REF089382W": 1797861751,
       "/job/IN---Bengaluru-India/Sr-Manager--Software-Engineering_REF091932W": 1797861751,
-      "/job/AE---Dubai-United-Arab-Emirates/Sr-Consultant_REF091985W": 1797861751
+      "/job/AE---Dubai-United-Arab-Emirates/Sr-Consultant_REF091985W": 1797861751,
+      "/job/MX---Mexico-City-Mexico/Sr-Manager--Visa-Consulting-and-Analytics--VCA---Risk-Practice_REF091601W": 1797865355,
+      "/job/IN---Bengaluru-India/Staff-Data-Scientist_REF090422W-2": 1797865355,
+      "/job/BR---Remote---Brazil/Director--Site-Reliability-Engineering_REF091221W": 1797865355,
+      "/job/DE---Frankfurt-Germany/Sr-Manager--Sales-Engineering_REF091406W-1": 1797865355
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -22253,7 +22308,8 @@
       "/job/Hyderabad/Enterprise-Technical-Architect---SCPO-Planning---Professional-Services_261199": 1797638692,
       "/job/Bangalore/Technical-Architect---Cloud---Devops-Azure-AKS-Terraform-Helm-Charts_263615": 1797638692,
       "/job/Pune---BYDS/IN-Associate-Executive-Facilities---BYDS_264115": 1797836557,
-      "/job/IND---Coimbatore-708/IN-Technical-Consultant-Int---Consulting_263532": 1797861787
+      "/job/IND---Coimbatore-708/IN-Technical-Consultant-Int---Consulting_263532": 1797861787,
+      "/job/Bangalore/Senior-Instructional-Designer---ADDIE_262687": 1797865391
     },
     "workday:ssctech/ssctechnologies": {
       "/job/Maharashtra-Navi-Mumbai/Hiring-Private-Equity-Accounting-Professionals-_R46445": 1797289379,
@@ -23599,7 +23655,18 @@
       "/job/PHILADELPHIA-PA/Senior-Branch-Premier-Banker---Commerce-Square_R-593754": 1797861709,
       "/job/PARKVILLE-MD/Personal-Banker-Satyr-Hill-Branch_R-593062": 1797861709,
       "/job/WASHINGTON-DC/Teller-Bilingual-Part-Time-Tivoli_R-591826": 1797861709,
-      "/job/Bengaluru-India/Institutional-Investment-Operations-Associate_R-592077": 1797861709
+      "/job/Bengaluru-India/Institutional-Investment-Operations-Associate_R-592077": 1797861709,
+      "/job/CHARLESTON-SC/Teller-Citadel-Mall-Branch_R-584590": 1797865311,
+      "/job/STUART-FL/Teller-Part-Time-Salerno-Village-Square-Branch_R-590383": 1797865311,
+      "/job/ANSONIA-CT/Personal-Banker-Ansonia_R-593174": 1797865311,
+      "/job/PORTLAND-OR/Personal-Banker-Kenton_R-593887": 1797865311,
+      "/job/PRINEVILLE-OR/Personal-Banker-Prineville_R-593902": 1797865311,
+      "/job/NORTH-PLATTE-NE/Personal-Banker-North-Platte_R-591429": 1797865311,
+      "/job/TRUMBULL-CT/Personal-Banker-Trumbull_R-593168-1": 1797865311,
+      "/job/WARRENTON-VA/Personal-Banker---Broadview_R-593928": 1797865311,
+      "/job/WILTON-CT/Personal-Banker-Wilton_R-593405": 1797865311,
+      "/job/MANASSAS-VA/Roving-Personal-Banker---Prince-William-North_R-593557": 1797865311,
+      "/job/DRESHER-PA/Personal-Banking-Dresher_R-593389": 1797865311
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -23778,7 +23845,9 @@
       "/job/MANYATA-TECH-PARK-L5-BUILDING-BANGALORE-India/Software-Engineer----Fullstack--_2138084-2": 1797843706,
       "/job/Block-1-DT-Chennai-India/Principal--Full-Stack-Engineer_2137848-1": 1797843706,
       "/job/Galway-Ireland/Senior-Software-Engineer_2138138-1": 1797854521,
-      "/job/100-New-Millennium-Way-Bldg-2-Durham-NC/Senior-IT-Data-Analyst_2136603-1": 1797861731
+      "/job/100-New-Millennium-Way-Bldg-2-Durham-NC/Senior-IT-Data-Analyst_2136603-1": 1797861731,
+      "/job/402-King-Farm-Blvd-Rockville-MD/Financial-Representative---Rockville--MD_2140179": 1797865331,
+      "/job/Annapolis-MD/Financial-Representative----Annapolis--MD_2139628": 1797865331
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
@@ -23944,7 +24013,8 @@
       "/job/Besiktas-Istanbul-Turkey/Manager--Regional-Commercialization--Digital-Assets--EEMEA-Region-_R-296537": 1797854530,
       "/job/Nairobi-Kenya/Director--Business-Development_R-295202": 1797854530,
       "/job/Pune-India/Lead-Business-Analyst_R-288493-1": 1797854530,
-      "/job/Miami-Florida/Senior-Counsel--Digital-Assets---Product-Commercialization_R-296574-1": 1797861743
+      "/job/Miami-Florida/Senior-Counsel--Digital-Assets---Product-Commercialization_R-296574-1": 1797861743,
+      "/job/OFallon-Missouri/Software-Engineer-II_R-274079-1": 1797865347
     },
     "workday:paypal/jobs": {
       "/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer---Android_R0139799": 1797292981,
@@ -24112,7 +24182,9 @@
       "/job/Dubai-Internet-City-Dubai-United-Arab-Emirates/Sr-Account-Represenatative--Large-Enterprise-Commercial_R0138922": 1797840124,
       "/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139719": 1797854542,
       "/job/Bangalore-Karnataka-India/Sr-Software-Engineer---Java---MuleSoft-Informatica-_R0138489-1": 1797861755,
-      "/job/Berlin-Berlin-Germany/Senior-Manager--Sales-Enablement_R0139760-1": 1797861755
+      "/job/Berlin-Berlin-Germany/Senior-Manager--Sales-Enablement_R0139760-1": 1797861755,
+      "/job/Central-Singapore-Singapore/Sr-Manager--Risk-Management_R0139632-1": 1797865359,
+      "/job/Bangalore-Karnataka-India/Senior-Software-Engineer-FullStack_R0137267": 1797865359
     },
     "workday:micron/External": {
       "/job/Hsinchu-Taiwan/Staff-ASIC-Product-Engineer_JR119958": 1797293000,
@@ -24865,7 +24937,9 @@
       "/job/Brazil---So-Paulo/Medical-Science-Liaison--MSL----Cardiometabolismo_R-263040": 1797854570,
       "/job/US---Texas---Dallas/Account-Manager---Specialty-Account-Manager---UPLIZNA---Neurology--Rare-Disease----Dallas-South_R-265303": 1797861784,
       "/job/US---Texas---Dallas/District-Sales-Manager---TEPEZZA-Endo-Ocular--Dallas--Texas_R-265208-1": 1797861784,
-      "/job/Austria---Vienna/Brand-Lead--f-m-d--Mature-Products_R-265363": 1797861784
+      "/job/Austria---Vienna/Brand-Lead--f-m-d--Mature-Products_R-265363": 1797861784,
+      "/job/India---Hyderabad/Data-Scientist---Computational-Chemistry_R-264150": 1797865387,
+      "/job/India---Hyderabad/Senior-Data-Scientist---Computational-Chemistry_R-264149": 1797865387
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
@@ -28031,6 +28105,115 @@
         [
           "Recruiters at Oracle",
           "https://www.linkedin.com/search/results/people/?keywords=Oracle%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Amazon",
+      "when": "21 Dec, 03:02 PM",
+      "job": {
+        "id": "10634232",
+        "title": "Software Dev Engineer II, Amazon Freight",
+        "location": "Hyderabad, Telangana, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10634232/software-dev-engineer-ii-amazon-freight",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": 2
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20java%20India"
+        ],
+        [
+          "Recruiters at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "GitLab",
+      "when": "21 Dec, 03:03 PM",
+      "job": {
+        "id": "8977395002",
+        "title": "Staff Software Engineer, Security Platform: Dependency Firewall and Build Security",
+        "location": "Remote, Poland",
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977395002",
+        "age_h": 0.02956926277777778,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=GitLab%20NIT%20Calicut"
+        ],
+        [
+          "Javas at GitLab",
+          "https://www.linkedin.com/search/results/people/?keywords=GitLab%20java%20India"
+        ],
+        [
+          "Recruiters at GitLab",
+          "https://www.linkedin.com/search/results/people/?keywords=GitLab%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "GitLab",
+      "when": "21 Dec, 03:03 PM",
+      "job": {
+        "id": "8977372002",
+        "title": "Senior Software Engineer (Go), Security Platform: Secrets Manager",
+        "location": "Remote, Poland",
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977372002",
+        "age_h": 0.5623469411111112,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=GitLab%20NIT%20Calicut"
+        ],
+        [
+          "Javas at GitLab",
+          "https://www.linkedin.com/search/results/people/?keywords=GitLab%20java%20India"
+        ],
+        [
+          "Recruiters at GitLab",
+          "https://www.linkedin.com/search/results/people/?keywords=GitLab%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "GitLab",
+      "when": "21 Dec, 03:03 PM",
+      "job": {
+        "id": "8977328002",
+        "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+        "location": "Remote, Poland",
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977328002",
+        "age_h": 0.7665137016666667,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=GitLab%20NIT%20Calicut"
+        ],
+        [
+          "Javas at GitLab",
+          "https://www.linkedin.com/search/results/people/?keywords=GitLab%20java%20India"
+        ],
+        [
+          "Recruiters at GitLab",
+          "https://www.linkedin.com/search/results/people/?keywords=GitLab%20recruiter%20India"
         ]
       ]
     }
