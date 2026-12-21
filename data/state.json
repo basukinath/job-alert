@@ -1243,7 +1243,20 @@
       "210818292": 1797883298,
       "210818527": 1797883298,
       "210819096": 1797883298,
-      "210819098": 1797883298
+      "210819098": 1797883298,
+      "210797287": 1797886899,
+      "210809147": 1797886899,
+      "210813061": 1797886899,
+      "210816830": 1797886899,
+      "210817583": 1797886899,
+      "210818449": 1797886899,
+      "210818507": 1797886899,
+      "210819170": 1797886899,
+      "210819176": 1797886899,
+      "210819179": 1797886899,
+      "210819185": 1797886899,
+      "210819189": 1797886899,
+      "210819277": 1797886899
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -1978,7 +1991,17 @@
       "343909": 1797879698,
       "345087": 1797879698,
       "347082": 1797879698,
-      "354953": 1797883323
+      "354953": 1797883323,
+      "342769": 1797886921,
+      "346718": 1797886921,
+      "353108": 1797886921,
+      "354903": 1797886921,
+      "354907": 1797886921,
+      "354909": 1797886921,
+      "354972": 1797886921,
+      "354975": 1797886921,
+      "355017": 1797886921,
+      "355028": 1797886921
     },
     "amazon": {
       "10628172": 1797285549,
@@ -2511,7 +2534,8 @@
       "10634067": 1797868899,
       "10634368": 1797872516,
       "10634369": 1797872516,
-      "10627606": 1797879701
+      "10627606": 1797879701,
+      "10634728": 1797886923
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -2702,7 +2726,8 @@
       "5505866008": 1797523395,
       "5513890008": 1797616999,
       "5409871008": 1797620596,
-      "5437654008": 1797868972
+      "5437654008": 1797868972,
+      "5517239008": 1797887036
     },
     "greenhouse:globalhealthcareexchangeinc": {
       "4730895005": 1797285550,
@@ -4109,7 +4134,11 @@
       "/job/California---San-Francisco/SMB-Account-Executive---Agentforce---Data-Cloud_JR277567": 1797875789,
       "/job/Canada---Vancouver/Field-Marketing-Analyst_JR369995": 1797875789,
       "/job/California---San-Francisco/Staff-Software-Engineer--Data-Infrastructure_JR363305-1": 1797879718,
-      "/job/Mexico---Mexico-City/Software-Engineer-Junior---Automation---Reliability_JR364628": 1797879718
+      "/job/Mexico---Mexico-City/Software-Engineer-Junior---Automation---Reliability_JR364628": 1797879718,
+      "/job/Washington---Bellevue/Senior-Member-of-Technical-Staff--Autonomous-AI-Security_JR369641": 1797886951,
+      "/job/California---San-Francisco/Influencer-Marketing-Manager_JR366525": 1797886951,
+      "/job/New-York---New-York/SMB-Account-Executive---Agentforce---Data-Cloud_JR277567": 1797886951,
+      "/job/California---San-Francisco/Enterprise-Account-Executive--Apromore-Specialist_JR344578": 1797886951
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -7112,7 +7141,8 @@
       "8501891": 1797626061,
       "8493938": 1797626061,
       "8501889": 1797626061,
-      "8500543": 1797865412
+      "8500543": 1797865412,
+      "8486320": 1797887039
     },
     "greenhouse:datadog": {
       "7194969": 1797288262,
@@ -9385,7 +9415,8 @@
       "8394140": 1797631423,
       "8500149": 1797771771,
       "8402920": 1797858160,
-      "8501230": 1797875840
+      "8501230": 1797875840,
+      "8506566": 1797887041
     },
     "greenhouse:druva": {
       "7727374002": 1797288263,
@@ -10209,7 +10240,8 @@
       "8496836": 1797843768,
       "8499999": 1797861808,
       "8318745": 1797865414,
-      "8488438": 1797865414
+      "8488438": 1797865414,
+      "8474043": 1797887041
     },
     "lever:palantir": {
       "6ed76ce8-4156-4b60-b120-403538bd66cd": 1797288266,
@@ -10818,7 +10850,8 @@
       "d472ed24-43e2-4ca5-99b4-bbe919f006e8": 1797486965,
       "e3c540e6-83f6-442e-a8ad-4943d0e49aba": 1797584677,
       "a1579930-8f2d-4046-bc7c-067a97ca8d11": 1797588272,
-      "b5603813-c0a1-443a-8905-580b81b74afc": 1797831825
+      "b5603813-c0a1-443a-8905-580b81b74afc": 1797831825,
+      "ad86b3f8-98f6-4bbe-b36e-46bd33308f0a": 1797887045
     },
     "smartrecruiters:freshworks": {
       "744000167045390": 1797288270,
@@ -12668,7 +12701,8 @@
       "8499353": 1797869014,
       "8499345": 1797869014,
       "8506861": 1797879803,
-      "7998356": 1797883453
+      "7998356": 1797883453,
+      "8506464": 1797887049
     },
     "greenhouse:glance": {
       "7528890": 1797288273,
@@ -13836,7 +13870,8 @@
       "5024594101": 1797595431,
       "5082917101": 1797858173,
       "5085002101": 1797875847,
-      "5086374101": 1797883454
+      "5086374101": 1797883454,
+      "5082228101": 1797887051
     },
     "greenhouse:toast": {
       "8031372": 1797288274,
@@ -15138,7 +15173,8 @@
       "1382c77a-8f62-4c13-b905-4a0fcf4ed39c": 1797573928,
       "25954990-4d94-4844-afc7-3625c26e61bc": 1797591876,
       "7bf25542-dc8e-4714-80d3-1151fbe72a11": 1797591876,
-      "b68184ae-b806-486f-a3a3-d16247ba6df4": 1797635021
+      "b68184ae-b806-486f-a3a3-d16247ba6df4": 1797635021,
+      "434b64c5-33a1-4062-baf1-31e72cbe7a77": 1797887072
     },
     "lever:crypto": {
       "0293d15f-836c-4489-8def-f0946c19ba0d": 1797288280,
@@ -15490,7 +15526,8 @@
       "c2dbf320-838c-4740-8744-54393fc6f823": 1797555796,
       "18af969b-f135-4609-a932-1383cdc75774": 1797620606,
       "9c657032-41df-4799-99e6-28c8da06d5cb": 1797879812,
-      "9a406802-a19e-4b0f-b1e5-340b3a7af6fd": 1797879812
+      "9a406802-a19e-4b0f-b1e5-340b3a7af6fd": 1797879812,
+      "52fd9d0c-053f-4944-9a0d-edb699c58555": 1797887074
     },
     "ashby:openai": {
       "8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3": 1797288280,
@@ -19343,7 +19380,8 @@
       "744000168293749": 1797879818,
       "744000168301679": 1797883463,
       "744000168300280": 1797883463,
-      "744000168299399": 1797883463
+      "744000168299399": 1797883463,
+      "744000168305209": 1797887081
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -21510,7 +21548,8 @@
       "5511175008": 1797851010,
       "5515594008": 1797879823,
       "5515221008": 1797879823,
-      "5515236008": 1797883469
+      "5515236008": 1797883469,
+      "5468890008": 1797887085
     },
     "workday:zelis/ZelisCareers": {
       "/job/Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797288293,
@@ -21539,7 +21578,8 @@
       "/job/US-GA-Remote/Itemized-Bill-and-Clinical-Chart-Dispute-Reviewer_JR112060": 1797440650,
       "/job/US-FL-St-Petersburg/Provider-Enrollment-Advisor_JR112059-1": 1797447840,
       "/job/US-GA-Atlanta/Director--Infrastructure---Security-Delivery_JR111529": 1797539823,
-      "/job/US-FL-Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797829441
+      "/job/US-FL-Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797829441,
+      "/job/US-MA-Boston/VP--Product-Marketing--Payments_JR112160": 1797887090
     },
     "workday:walmart/WalmartExternal": {
       "/job/USA-MO-KANSAS-CITY-06247-SAMS-CLUB/Tire---Battery-Technician---Automotive_R-2738808": 1797288298,
@@ -21720,7 +21760,8 @@
       "/job/Canada---Quebec---Montreal/Dveloppeur--euse--de-logiciels-snior-e---gnraliste---Contenu----Senior-Software-Development-Engineer--Full-Stack---Content-_R-111423": 1797635057,
       "/job/India---Gurgaon/Software-Development-Engineer-III_R-111636": 1797840222,
       "/job/India---Gurgaon/Data-Engineer-III_R-111696": 1797840222,
-      "/job/Canada---British-Columbia---Vancouver/Director--Sales-Programs_R-112004": 1797879835
+      "/job/Canada---British-Columbia---Vancouver/Director--Sales-Programs_R-112004": 1797879835,
+      "/job/Washington---Seattle-Campus/People-Systems---Programs-Specialist--Employee-Relations_R-110832": 1797887098
     },
     "workday:postman/careers": {
       "/job/NYC-NY-US/Frontier-AI-Engineer_JR1000136": 1797288308,
@@ -22955,7 +22996,9 @@
       "/job/Netherlands-Netherlands/Hybrid-Cloud-Solution-Sales-NWE-Leader-_1219202": 1797883431,
       "/job/Raanana-Center-District-Israel/OEM-IT-Compute-Pre-Sale_1215243": 1797883431,
       "/job/Amsterdam-Netherlands/Principal-Presales-Systems-Engineer_1215911-1": 1797883431,
-      "/job/Bengaluru-Karntaka-India/Networking-Software-Engineer---Data-Plane_1219753-3": 1797883431
+      "/job/Bengaluru-Karntaka-India/Networking-Software-Engineer---Data-Plane_1219753-3": 1797883431,
+      "/job/Heredia-Heredia-Costa-Rica/Trusted-AI-Systems-Designer_1216221": 1797887035,
+      "/job/San-Juan-Puerto-Rico-Puerto-Rico/Strategic-Procurement-Mgr---GCM-BRCM-Wireless_1214421": 1797887035
     },
     "workday:wf/WellsFargoJobs": {
       "/job/LAS-VEGAS-NV/North-Vegas-Valley-Branch-Manager_R-592732": 1797292928,
@@ -24043,7 +24086,28 @@
       "/job/NEW-YORK-NY/Associate--Investment-Banking---Fund-Solutions_R-581205": 1797883318,
       "/job/NEW-YORK-NY/Lead-Java-Software-Engineer--Fixed-Income-Spread-Technology_R-593365": 1797883318,
       "/job/CHARLOTTE-NC/Lead-Payments-Software-Engineer_R-580608": 1797883318,
-      "/job/FOUNTAIN-VALLEY-CA/Senior-Premier-Banker-Fountain-Valley--CA_R-593549": 1797883318
+      "/job/FOUNTAIN-VALLEY-CA/Senior-Premier-Banker-Fountain-Valley--CA_R-593549": 1797883318,
+      "/job/NAPLES-FL/Senior-Branch-Premier-Banker-Naples_R-580465-1": 1797886916,
+      "/job/DENVER-CO/Relationship-Banker-17th-Street_R-593908": 1797886916,
+      "/job/SAN-FRANCISCO-CA/Executive-Director--ESOP-Advisory-Senior-Lead-Relationship-Manager---Western-US_R-571204-1": 1797886916,
+      "/job/CHARLOTTE-NC/Corporate-Banking-Associate---Capital-Optimization---Returns_R-591121": 1797886916,
+      "/job/OMAHA-NE/Personal-Banker-Omaha-Main_R-594095": 1797886916,
+      "/job/IRVING-TX/Initiative-Lead---Product-Group_R-586383": 1797886916,
+      "/job/TAMPA-FL/Relationship-Banker-New-Tampa_R-589308": 1797886916,
+      "/job/KENMORE-WA/Personal-Banker-Kenmore_R-594078": 1797886916,
+      "/job/CLIFTON-NJ/Personal-Banker-Bilingual-Spanish-Clifton-Main-Branch_R-592566": 1797886916,
+      "/job/WEST-ALLIS-WI/Teller-Part-Time-West-Allis_R-589740": 1797886916,
+      "/job/MIAMI-FL/Teller-Northside_R-593854": 1797886916,
+      "/job/LOS-ANGELES-CA/Teller-Part-Time-Los-Angeles-Beverly-Fairfax_R-583849": 1797886916,
+      "/job/NORCROSS-GA/Teller-Part-Time-Indian-Trail_R-593748": 1797886916,
+      "/job/CHARLOTTE-NC/Lead-Branch-Experience-Design-Strategist_R-591218": 1797886916,
+      "/job/BOSTON-MA/Lead-AI-Engineer_R-589994": 1797886916,
+      "/job/PORT-CHARLOTTE-FL/Relationship-Banker-Murdock_R-593508-1": 1797886916,
+      "/job/LOS-GATOS-CA/Teller-Los-Gatos-California-Blossom-Hill_R-591122": 1797886916,
+      "/job/WALNUT-CREEK-CA/Senior-Premier-Banker-Walnut-Creek-East-Bay-Ridge-District_R-594181": 1797886916,
+      "/job/AUSTIN-TX/Personal-Banker-Bilingual-Spanish-Barbara-Jordan_R-591730": 1797886916,
+      "/job/MARSHALL-MN/Teller-Part-Time-Marshall_R-593812": 1797886916,
+      "/job/STAMFORD-CT/Teller-Part-Time-Stamford-High-Ridge_R-588337": 1797886916
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -24413,7 +24477,9 @@
       "/job/Arlington-Virginia/Director--AI---Data-Operations_R-296875": 1797883355,
       "/job/Dublin-Ireland-Two-South-CountyInactive/Technical-Program-Manager-II_R-294508-1": 1797883355,
       "/job/San-Juan-Puerto-Rico/Director--Services-Business-Development---MAIP_R-296844": 1797883355,
-      "/job/OFallon-Missouri/Lead-Software-Engineer--Architect-_R-293394-1": 1797883355
+      "/job/OFallon-Missouri/Lead-Software-Engineer--Architect-_R-293394-1": 1797883355,
+      "/job/Mexico-City-Mexico/Vice-President--Government-Affairs-and-Policy--North-LAC_R-296935": 1797886960,
+      "/job/Toronto-Canada/Vice-President---Senior-Managing-Counsel--Commercial-Transactions---Canada_R-295334-1": 1797886960
     },
     "workday:paypal/jobs": {
       "/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer---Android_R0139799": 1797292981,
@@ -24587,7 +24653,9 @@
       "/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139726-1": 1797883371,
       "/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138431": 1797883371,
       "/job/San-Jose-California-United-States-of-America/Lead-Product-Manager_R0138377-1": 1797883371,
-      "/job/Bangalore-Karnataka-India/Sr-Machine-Learning-Engineer_R0139222": 1797883371
+      "/job/Bangalore-Karnataka-India/Sr-Machine-Learning-Engineer_R0139222": 1797883371,
+      "/job/Scottsdale-Arizona-United-States-of-America/Collections-Representative_R0139901-1": 1797886976,
+      "/job/San-Jose-California-United-States-of-America/Sr-Product-Manager_R0139409": 1797886976
     },
     "workday:micron/External": {
       "/job/Hsinchu-Taiwan/Staff-ASIC-Product-Engineer_JR119958": 1797293000,
@@ -25377,7 +25445,10 @@
       "/job/US---Massachusetts---Boston/Senior-Specialty-Representative---Respiratory-Biologic---Gastroenterology--GI----Cleveland--OH_R-262594": 1797883411,
       "/job/US---Indiana---Indianapolis/Patient-Access-Liaison---TEPEZZA---Indianapolis--IN_R-264697-1": 1797883411,
       "/job/US---Rhode-Island---West-Greenwich/Grad-Co-op---Operations-OGP-MIT-LGO_R-265101": 1797883411,
-      "/job/US---California---Thousand-Oaks/Downstream-System-Owner_R-260136": 1797883411
+      "/job/US---California---Thousand-Oaks/Downstream-System-Owner_R-260136": 1797883411,
+      "/job/United-States---Remote/Director-MSL--NMO-gMG---Rare-Disease-East_R-265307": 1797887016,
+      "/job/US---North-Carolina---Raleigh/Specialty-Senior-Specialty-Representative---Dermatology---Raleigh--NC_R-265412": 1797887016,
+      "/job/US---California---Thousand-Oaks/Undergrad-Intern---Manufacturing-and-Clinical-Supply---Process-Development--Summer-2027-_R-259434": 1797887016
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
@@ -25528,6 +25599,11 @@
       "y": 10,
       "loc": "California - San Francisco | Georgia - Atlanta | Washington - Seattle | Washington - Bellevue",
       "t": 1797879718
+    },
+    "workday:salesforce/External_Career_Site|/job/Washington---Bellevue/Senior-Member-of-Technical-Staff--Autonomous-AI-Security_JR369641": {
+      "y": 5,
+      "loc": "Washington - Bellevue | California - San Francisco",
+      "t": 1797886951
     }
   },
   "alerts": [
