@@ -1747,7 +1747,8 @@
       "352950": 1797796892,
       "352986": 1797796892,
       "353019": 1797796892,
-      "349108": 1797807695
+      "349108": 1797807695,
+      "354346": 1797818492
     },
     "amazon": {
       "10628172": 1797285549,
@@ -3784,7 +3785,8 @@
       "/job/United-Kingdom---London/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732": 1797674538,
       "/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Public-Sector--Nonprofit---Education_JR373344": 1797804096,
       "/job/France---Paris/Customer-Success-Manager--Marketing-cloud_JR365359": 1797807707,
-      "/job/France---Paris/Senior-Success-Architect---Marketing-cloud_JR369850": 1797807707
+      "/job/France---Paris/Senior-Success-Architect---Marketing-cloud_JR369850": 1797807707,
+      "/job/Taiwan---Remote/Account-Executive--Agentforce-Marketing_JR372873": 1797818503
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -5353,7 +5355,9 @@
       "8349301": 1797613409,
       "8502417": 1797642192,
       "8502397": 1797642192,
-      "8499944": 1797642192
+      "8499944": 1797642192,
+      "8497404": 1797818562,
+      "8497397": 1797818562
     },
     "greenhouse:twilio": {
       "8316035": 1797288262,
@@ -18708,7 +18712,8 @@
       "744000168044668": 1797786197,
       "744000168044628": 1797786197,
       "744000168044794": 1797789811,
-      "744000168044878": 1797789811
+      "744000168044878": 1797789811,
+      "744000168058164": 1797818598
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -20070,7 +20075,10 @@
       "744000167956770": 1797626116,
       "744000167950861": 1797626116,
       "744000168050689": 1797815012,
-      "744000168050599": 1797815012
+      "744000168050599": 1797815012,
+      "744000168086695": 1797818604,
+      "744000168057205": 1797818604,
+      "744000168057833": 1797818604
     },
     "greenhouse:anthropic": {
       "5456619008": 1797288288,
@@ -22162,7 +22170,8 @@
       "/job/Spring-Texas-United-States-of-America/Manager--Program-Management_1219932": 1797793351,
       "/job/Chippewa-Falls-Wisconsin-United-States-of-America/B6-Warehouse-Kitting-distribution_1216480": 1797793351,
       "/job/Spring-Texas-United-States-of-America/L2C-Program-Manager--Services-Sales---Delivery_1215981": 1797793351,
-      "/job/All-Minnesota-United-States-of-America/Presales-Systems-Engineer---Minnesota_1211968-3": 1797793351
+      "/job/All-Minnesota-United-States-of-America/Presales-Systems-Engineer---Minnesota_1211968-3": 1797793351,
+      "/job/Sunnyvale-California-United-States-of-America/Inside-Sales-Account-Manager-II_1219292": 1797818552
     },
     "workday:wf/WellsFargoJobs": {
       "/job/LAS-VEGAS-NV/North-Vegas-Valley-Branch-Manager_R-592732": 1797292928,
@@ -23118,7 +23127,8 @@
       "/job/LAKE-JACKSON-TX/Relationship-Banker-Lake-Jackson_R-591766": 1797811300,
       "/job/CORPUS-CHRISTI-TX/Relationship-Banker-Coastal-Bend-District_R-588207": 1797811300,
       "/job/VICTORIA-TX/Senior-Premier-Banker-Victoria-North_R-580998": 1797814890,
-      "/job/LAURINBURG-NC/Personal-Banker-Laurinburg_R-591952": 1797814890
+      "/job/LAURINBURG-NC/Personal-Banker-Laurinburg_R-591952": 1797814890,
+      "/job/HARRISBURG-PA/Relationship-Banker-Harrisburg-PA_R-584801": 1797818490
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -23291,7 +23301,8 @@
       "/job/Westlake-TX/Director--Client-Service-Management_2139088-1": 1797631326,
       "/job/Durham-NC/Financial-Consultant---Durham--NC_2139799": 1797631326,
       "/job/Virginia-Beach-VA/Financial-Consultant---Virginia-Beach--VA_2139796": 1797631326,
-      "/job/Bangalore-Karnataka/Product-Manager---Senior-Manager-Product-Support_2133900": 1797793299
+      "/job/Bangalore-Karnataka/Product-Manager---Senior-Manager-Product-Support_2133900": 1797793299,
+      "/job/Salt-Lake-City-UT/Client-Service-Manager-II_2131397-2": 1797818499
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
@@ -23994,7 +24005,9 @@
       "/job/Boise-ID---Main-Site/Principal-AI-Platform-Architect_JR119816": 1797638636,
       "/job/Fab-10A-Singapore/Intern---Data-Scientist_JR118296": 1797674574,
       "/job/Bengaluru-India/SENIOR-MANAGER--SOFTWARE-QA_JR118159": 1797793318,
-      "/job/Hyderabad---Phoenix-Aquila-India/Senior-Engineer--TD-ESD-Design_JR120873": 1797793318
+      "/job/Hyderabad---Phoenix-Aquila-India/Senior-Engineer--TD-ESD-Design_JR120873": 1797793318,
+      "/job/MSB-Singapore/Staff-Senior-Engineer--NVM-QRA_JR119762": 1797818519,
+      "/job/Hashimoto-Japan/LPDDR-PE-PKG-Engineer_JR120491": 1797818519
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
