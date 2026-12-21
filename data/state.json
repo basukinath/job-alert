@@ -1176,7 +1176,22 @@
       "210818519": 1797872493,
       "210818702": 1797872493,
       "210818758": 1797872493,
-      "210819020": 1797872493
+      "210819020": 1797872493,
+      "210755507": 1797875772,
+      "210771548": 1797875772,
+      "210776626": 1797875772,
+      "210782948": 1797875772,
+      "210784644": 1797875772,
+      "210801691": 1797875772,
+      "210805116": 1797875772,
+      "210813027": 1797875772,
+      "210813076": 1797875772,
+      "210813733": 1797875772,
+      "210814033": 1797875772,
+      "210816322": 1797875772,
+      "210817562": 1797875772,
+      "210818151": 1797875772,
+      "210818789": 1797875772
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -1903,7 +1918,10 @@
       "354935": 1797872513,
       "354951": 1797872513,
       "354955": 1797872513,
-      "354954": 1797872513
+      "354954": 1797872513,
+      "346775": 1797875775,
+      "354943": 1797875775,
+      "354964": 1797875775
     },
     "amazon": {
       "10628172": 1797285549,
@@ -4027,7 +4045,11 @@
       "/job/Mexico---Mexico-City/Senior-Technical-Architect_JR366697": 1797868912,
       "/job/Indiana---Indianapolis/Technical-Operations-Senior-Analyst_JR366146": 1797872529,
       "/job/Indiana---Indianapolis/Technical-Operations-Analyst_JR373393-2": 1797872529,
-      "/job/Ireland---Dublin/ES-Operations---Program-Specialist---Polish-speaking_JR366761": 1797872529
+      "/job/Ireland---Dublin/ES-Operations---Program-Specialist---Polish-speaking_JR366761": 1797872529,
+      "/job/California---San-Francisco/SMB-Account-Executive-Data-Foundations--Informatica---MuleSoft-_JR347125": 1797875789,
+      "/job/New-York---New-York/SMB-Account-Executive-Data-Foundations--Informatica---MuleSoft-_JR347097": 1797875789,
+      "/job/California---San-Francisco/SMB-Account-Executive---Agentforce---Data-Cloud_JR277567": 1797875789,
+      "/job/Canada---Vancouver/Field-Marketing-Analyst_JR369995": 1797875789
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -5752,7 +5774,9 @@
       "8494651": 1797626061,
       "8494647": 1797626061,
       "8484656": 1797631422,
-      "8003041": 1797671008
+      "8003041": 1797671008,
+      "8348199": 1797875838,
+      "8256114": 1797875838
     },
     "greenhouse:okta": {
       "7992071": 1797288262,
@@ -6135,7 +6159,8 @@
       "8505863": 1797843766,
       "8505874": 1797847372,
       "8505853": 1797858159,
-      "8501357": 1797868976
+      "8501357": 1797868976,
+      "8502571": 1797875838
     },
     "greenhouse:mongodb": {
       "8462940": 1797288262,
@@ -6628,7 +6653,8 @@
       "8500534": 1797850986,
       "8456124": 1797858159,
       "8306655": 1797865412,
-      "8484154": 1797872592
+      "8484154": 1797872592,
+      "8415811": 1797875838
     },
     "greenhouse:elastic": {
       "7768040": 1797288262,
@@ -8111,7 +8137,8 @@
       "5324868007": 1797620598,
       "5324866007": 1797620598,
       "5327782007": 1797831821,
-      "5295952007": 1797840167
+      "5295952007": 1797840167,
+      "5253921007": 1797875839
     },
     "greenhouse:harnessinc": {
       "5088981007": 1797288263,
@@ -9277,7 +9304,8 @@
       "8490061": 1797626062,
       "8394140": 1797631423,
       "8500149": 1797771771,
-      "8402920": 1797858160
+      "8402920": 1797858160,
+      "8501230": 1797875840
     },
     "greenhouse:druva": {
       "7727374002": 1797288263,
@@ -13721,7 +13749,8 @@
       "5058874101": 1797591871,
       "5074035101": 1797595431,
       "5024594101": 1797595431,
-      "5082917101": 1797858173
+      "5082917101": 1797858173,
+      "5085002101": 1797875847
     },
     "greenhouse:toast": {
       "8031372": 1797288274,
@@ -14105,7 +14134,11 @@
       "8506266": 1797869015,
       "8505670": 1797869015,
       "8506261": 1797869015,
-      "8506262": 1797869015
+      "8506262": 1797869015,
+      "8506657": 1797875847,
+      "8506668": 1797875847,
+      "8506659": 1797875847,
+      "8506644": 1797875847
     },
     "greenhouse:chargepoint": {
       "8969193002": 1797288274,
@@ -14636,7 +14669,8 @@
       "5072968101": 1797865438,
       "4987753101": 1797865438,
       "5072958101": 1797865438,
-      "5072959101": 1797865438
+      "5072959101": 1797865438,
+      "4987748101": 1797875847
     },
     "greenhouse:davinciderivatives": {
       "4390169101": 1797288274,
@@ -16359,7 +16393,8 @@
       "042f6744-51b0-49fa-b24f-c3c796f54dee": 1797642226,
       "f50a8575-731e-4ce2-94c8-e28fb82adfb0": 1797822179,
       "efd1ae4b-baf8-4956-8e1b-3d4157371b98": 1797840183,
-      "0caa7bd9-94f8-4d42-bc63-16b3059ad306": 1797840183
+      "0caa7bd9-94f8-4d42-bc63-16b3059ad306": 1797840183,
+      "c819f25d-cba3-4568-bfbf-570cf4ed5256": 1797875850
     },
     "ashby:redis": {
       "d6bbd442-7068-478b-9621-2d7d6cc1e7f7": 1797288280,
@@ -19206,7 +19241,9 @@
       "744000168268623": 1797872646,
       "744000168271039": 1797872646,
       "744000168268966": 1797872646,
-      "744000168268419": 1797872646
+      "744000168268419": 1797872646,
+      "744000168287279": 1797875857,
+      "744000168285060": 1797875857
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -24767,7 +24804,9 @@
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Software-Engineer_165202": 1797491042,
       "/job/Hyderabad-Knowledge-Park-Tower-2/Power-Platform-Developer_167442-1": 1797505432,
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Quality-Engineer_165637": 1797602628,
-      "/job/Hyderabad-Knowledge-Park-Tower-2/Data-Analyst_168492": 1797836541
+      "/job/Hyderabad-Knowledge-Park-Tower-2/Data-Analyst_168492": 1797836541,
+      "/job/Hyderabad-Knowledge-Park-Tower-2/Software-Engineer-IV_168553": 1797875814,
+      "/job/Hyderabad-Knowledge-Park-Tower-2/DevOps-Engineer_164608-1": 1797875814
     },
     "workday:amgen/Careers": {
       "/job/US---Rhode-Island---West-Greenwich/Associate-Manufacturing---Nights--D-shift-_R-264524": 1797293025,
@@ -28336,6 +28375,33 @@
         [
           "Recruiters at GitLab",
           "https://www.linkedin.com/search/results/people/?keywords=GitLab%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Lloyds Technology Centre",
+      "when": "21 Dec, 05:56 PM",
+      "job": {
+        "id": "/job/Hyderabad-Knowledge-Park-Tower-2/Software-Engineer-IV_168553",
+        "title": "Software Engineer IV",
+        "location": "Hyderabad Knowledge Park Tower 2",
+        "url": "https://lbg.wd3.myworkdayjobs.com/Lloyds_Technology_Centre/job/Hyderabad-Knowledge-Park-Tower-2/Software-Engineer-IV_168553",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Lloyds%20Technology%20Centre%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Lloyds Technology Centre",
+          "https://www.linkedin.com/search/results/people/?keywords=Lloyds%20Technology%20Centre%20java%20India"
+        ],
+        [
+          "Recruiters at Lloyds Technology Centre",
+          "https://www.linkedin.com/search/results/people/?keywords=Lloyds%20Technology%20Centre%20recruiter%20India"
         ]
       ]
     }
