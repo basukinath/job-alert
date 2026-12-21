@@ -1048,7 +1048,10 @@
       "210818972": 1797777214,
       "210818973": 1797778889,
       "210818126": 1797800503,
-      "210814531": 1797807691
+      "210814531": 1797807691,
+      "210817759": 1797822086,
+      "210817833": 1797822086,
+      "210818242": 1797822086
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -1748,7 +1751,9 @@
       "352986": 1797796892,
       "353019": 1797796892,
       "349108": 1797807695,
-      "354346": 1797818492
+      "354346": 1797818492,
+      "354902": 1797822094,
+      "354816": 1797822094
     },
     "amazon": {
       "10628172": 1797285549,
@@ -3786,7 +3791,8 @@
       "/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Public-Sector--Nonprofit---Education_JR373344": 1797804096,
       "/job/France---Paris/Customer-Success-Manager--Marketing-cloud_JR365359": 1797807707,
       "/job/France---Paris/Senior-Success-Architect---Marketing-cloud_JR369850": 1797807707,
-      "/job/Taiwan---Remote/Account-Executive--Agentforce-Marketing_JR372873": 1797818503
+      "/job/Taiwan---Remote/Account-Executive--Agentforce-Marketing_JR372873": 1797818503,
+      "/job/Australia---Sydney/SMB---Growth-Account-Executive_JR360034": 1797822105
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -9791,7 +9797,8 @@
       "8465988": 1797620599,
       "8432336": 1797620599,
       "8178563": 1797626062,
-      "8502393": 1797793365
+      "8502393": 1797793365,
+      "8429423": 1797822157
     },
     "lever:palantir": {
       "6ed76ce8-4156-4b60-b120-403538bd66cd": 1797288266,
@@ -15976,7 +15983,8 @@
       "0c3aa73b-88a5-4d1d-bdab-aea49e214b95": 1797631436,
       "ef8f230d-8d8a-4899-870e-4b5675311d4e": 1797635022,
       "7f34040e-6963-42bc-be3b-c022e6e205b5": 1797638744,
-      "042f6744-51b0-49fa-b24f-c3c796f54dee": 1797642226
+      "042f6744-51b0-49fa-b24f-c3c796f54dee": 1797642226,
+      "f50a8575-731e-4ce2-94c8-e28fb82adfb0": 1797822179
     },
     "ashby:redis": {
       "d6bbd442-7068-478b-9621-2d7d6cc1e7f7": 1797288280,
@@ -16602,7 +16610,10 @@
       "744000167847719": 1797591879,
       "744000167846979": 1797591879,
       "744000168036539": 1797750207,
-      "744000168039009": 1797764602
+      "744000168039009": 1797764602,
+      "744000168134922": 1797822182,
+      "744000168116878": 1797822182,
+      "744000168116309": 1797822182
     },
     "smartrecruiters:experian": {
       "744000167032789": 1797288283,
@@ -18713,7 +18724,9 @@
       "744000168044628": 1797786197,
       "744000168044794": 1797789811,
       "744000168044878": 1797789811,
-      "744000168058164": 1797818598
+      "744000168058164": 1797818598,
+      "744000168134419": 1797822191,
+      "744000168100480": 1797822191
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -23128,7 +23141,8 @@
       "/job/CORPUS-CHRISTI-TX/Relationship-Banker-Coastal-Bend-District_R-588207": 1797811300,
       "/job/VICTORIA-TX/Senior-Premier-Banker-Victoria-North_R-580998": 1797814890,
       "/job/LAURINBURG-NC/Personal-Banker-Laurinburg_R-591952": 1797814890,
-      "/job/HARRISBURG-PA/Relationship-Banker-Harrisburg-PA_R-584801": 1797818490
+      "/job/HARRISBURG-PA/Relationship-Banker-Harrisburg-PA_R-584801": 1797818490,
+      "/job/FLORESVILLE-TX/Relationship-Banker-Floresville_R-591590": 1797822091
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -24007,7 +24021,12 @@
       "/job/Bengaluru-India/SENIOR-MANAGER--SOFTWARE-QA_JR118159": 1797793318,
       "/job/Hyderabad---Phoenix-Aquila-India/Senior-Engineer--TD-ESD-Design_JR120873": 1797793318,
       "/job/MSB-Singapore/Staff-Senior-Engineer--NVM-QRA_JR119762": 1797818519,
-      "/job/Hashimoto-Japan/LPDDR-PE-PKG-Engineer_JR120491": 1797818519
+      "/job/Hashimoto-Japan/LPDDR-PE-PKG-Engineer_JR120491": 1797818519,
+      "/job/Taichung---Fab-16-Taiwan/FY27-Semester-Intern--ENGINEER--F16-ME-DIR-DF_JR115804": 1797822121,
+      "/job/Fab-10A-Singapore/Intern---Industrial-Engineer_JR111008": 1797822121,
+      "/job/Fab-10NX-Singapore/Senior-Engineer--Photomask-Coordinator_JR117271": 1797822121,
+      "/job/Fab-10NX-Singapore/Principal-Staff-Engineer--NAND--cell-Integration_JR120604": 1797822121,
+      "/job/Miaoli---Tongluo-Taiwan/PI3-Cell-Engineer_JR114805": 1797822121
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
