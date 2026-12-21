@@ -1056,7 +1056,9 @@
       "210818198": 1797825686,
       "210818207": 1797825686,
       "210818235": 1797825686,
-      "210818241": 1797825686
+      "210818241": 1797825686,
+      "210810326": 1797829288,
+      "210818649": 1797829288
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2243,7 +2245,15 @@
       "10633581": 1797625973,
       "10633971": 1797732104,
       "10634015": 1797825695,
-      "10630373": 1797825695
+      "10630373": 1797825695,
+      "10634033": 1797829299,
+      "10634022": 1797829299,
+      "10634023": 1797829299,
+      "10634024": 1797829299,
+      "10634025": 1797829299,
+      "10634021": 1797829299,
+      "10634030": 1797829299,
+      "10634035": 1797829299
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -10912,7 +10922,8 @@
       "6000000001662731": 1797595428,
       "6000000001662744": 1797599017,
       "6000000001663041": 1797692651,
-      "6000000001663205": 1797777290
+      "6000000001663205": 1797777290,
+      "6000000001664689": 1797829370
     },
     "ashby:snowflake": {
       "57131f28-cdf8-4776-aa87-8f9339e494ab": 1797288272,
@@ -12893,7 +12904,8 @@
       "5059048101": 1797581000,
       "5075910101": 1797591870,
       "5082735101": 1797595430,
-      "5072103101": 1797595430
+      "5072103101": 1797595430,
+      "5079321101": 1797829373
     },
     "greenhouse:jfrog": {
       "7480202": 1797288273,
@@ -13808,7 +13820,8 @@
       "8649191002": 1797318269,
       "8986414002": 1797606237,
       "8992686002": 1797609922,
-      "8994078002": 1797635012
+      "8994078002": 1797635012,
+      "8959757002": 1797829375
     },
     "greenhouse:towerresearchcapital": {
       "7583213": 1797288274,
@@ -14412,7 +14425,12 @@
       "a3f7a5d1-54fe-4908-99c0-48a9f0c16cd7": 1797537943,
       "78822ede-1164-41bb-a030-4ab63a89427d": 1797563028,
       "a6229478-7055-45f2-a0c8-807b59e46856": 1797563028,
-      "48af4698-7658-4f2c-8ba2-929253ba12e8": 1797573926
+      "48af4698-7658-4f2c-8ba2-929253ba12e8": 1797573926,
+      "31c6b714-8bf8-4063-93b6-7943ff51d433": 1797829377,
+      "48a09b56-9352-44ae-ae49-937b6af75def": 1797829377,
+      "0145c259-eeed-4fde-ba34-ce73d4f9718f": 1797829377,
+      "70fdd96b-3af5-4a84-b752-a522e98cb3a3": 1797829377,
+      "8a5d20a3-5c3f-4090-a545-db1ba8c88604": 1797829377
     },
     "lever:linkedin": {
       "5a4596c4-11c4-4852-821d-33dc3b529012": 1797288277,
@@ -20911,7 +20929,8 @@
       "/job/India-Hyderabad/Payee-Services-Representative-4_JR111852": 1797408304,
       "/job/US-GA-Remote/Itemized-Bill-and-Clinical-Chart-Dispute-Reviewer_JR112060": 1797440650,
       "/job/US-FL-St-Petersburg/Provider-Enrollment-Advisor_JR112059-1": 1797447840,
-      "/job/US-GA-Atlanta/Director--Infrastructure---Security-Delivery_JR111529": 1797539823
+      "/job/US-GA-Atlanta/Director--Infrastructure---Security-Delivery_JR111529": 1797539823,
+      "/job/US-FL-Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797829441
     },
     "workday:walmart/WalmartExternal": {
       "/job/USA-MO-KANSAS-CITY-06247-SAMS-CLUB/Tire---Battery-Technician---Automotive_R-2738808": 1797288298,
@@ -21463,7 +21482,9 @@
       "/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658": 1797656554,
       "/job/Boston-Massachusetts/XMLNAME--Alpha-Professional-Development-Program-2027_R-799663": 1797656554,
       "/job/Bangalore-India/Quality-Assurance-Lead---Assistant-Manager_R-802273": 1797793295,
-      "/job/Singapore-Singapore/Cyber-Defense-Centre-Analyst--Officer-3_R-798101-1": 1797825697
+      "/job/Singapore-Singapore/Cyber-Defense-Centre-Analyst--Officer-3_R-798101-1": 1797825697,
+      "/job/Kilkenny-Ireland/Transfer-Agency---Registration-Services--Associate-2_R-801910": 1797829300,
+      "/job/Kilkenny-Ireland/Transfer-Agency--Associate-1_R-801907": 1797829300
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -21723,7 +21744,8 @@
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Sr-Engineer--Software-Quality-Engineer_101880-1": 1797595379,
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Data-Engineer---India_101929-1": 1797602632,
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Sr-Engineer--Software-Quality-Engineer---India_101882": 1797602632,
-      "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Sr-Engineer--Software-Quality-Engineer---India_101881": 1797602632
+      "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Sr-Engineer--Software-Quality-Engineer---India_101881": 1797602632,
+      "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Engineer--Java-Full-Stack_100937": 1797829337
     },
     "workday:thehartford/Careers_External": {
       "/job/United-States---Remote/Consultant-Performance-Analytics---General-Liability_R2627627": 1797289367,
@@ -23160,7 +23182,8 @@
       "/job/LAURINBURG-NC/Personal-Banker-Laurinburg_R-591952": 1797814890,
       "/job/HARRISBURG-PA/Relationship-Banker-Harrisburg-PA_R-584801": 1797818490,
       "/job/FLORESVILLE-TX/Relationship-Banker-Floresville_R-591590": 1797822091,
-      "/job/LEAGUE-CITY-TX/Relationship-Banker-Southeast-Gulf-Coast_R-583361": 1797825691
+      "/job/LEAGUE-CITY-TX/Relationship-Banker-Southeast-Gulf-Coast_R-583361": 1797825691,
+      "/job/FLEMINGTON-NJ/Personal-Banker-Flemington-Branch_R-593089": 1797829292
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -24046,7 +24069,8 @@
       "/job/Fab-10NX-Singapore/Senior-Engineer--Photomask-Coordinator_JR117271": 1797822121,
       "/job/Fab-10NX-Singapore/Principal-Staff-Engineer--NAND--cell-Integration_JR120604": 1797822121,
       "/job/Miaoli---Tongluo-Taiwan/PI3-Cell-Engineer_JR114805": 1797822121,
-      "/job/MSB-Singapore/Engineer-Senior-Engineer--Product-Engineering--NAND-Validation-Characterization_JR114806": 1797825720
+      "/job/MSB-Singapore/Engineer-Senior-Engineer--Product-Engineering--NAND-Validation-Characterization_JR114806": 1797825720,
+      "/job/Hyderabad---Phoenix-Aquila-India/ATSM-NETWORK-SUPPLY-MGR_JR120781": 1797829324
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -27252,6 +27276,33 @@
         [
           "Recruiters at Wells Fargo",
           "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Nationwide",
+      "when": "21 Dec, 05:02 AM",
+      "job": {
+        "id": "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Engineer--Java-Full-Stack_100937",
+        "title": "Senior Engineer, Java Full Stack",
+        "location": "",
+        "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career_India/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Engineer--Java-Full-Stack_100937",
+        "age_h": null,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Nationwide",
+          "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20java%20India"
+        ],
+        [
+          "Recruiters at Nationwide",
+          "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20recruiter%20India"
         ]
       ]
     }
