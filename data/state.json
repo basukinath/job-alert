@@ -1065,7 +1065,11 @@
       "210817343": 1797831750,
       "210814052": 1797832889,
       "210817322": 1797832889,
-      "210818116": 1797832889
+      "210818116": 1797832889,
+      "210809529": 1797836499,
+      "210814458": 1797836499,
+      "210817832": 1797836499,
+      "210818258": 1797836499
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2264,7 +2268,9 @@
       "10634042": 1797831760,
       "10634049": 1797831760,
       "10634045": 1797831760,
-      "10634047": 1797831760
+      "10634047": 1797831760,
+      "10634054": 1797836508,
+      "10625638": 1797836508
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -2479,7 +2485,8 @@
       "4762102005": 1797332577,
       "4753993005": 1797336270,
       "4762407005": 1797429878,
-      "4765039005": 1797516293
+      "4765039005": 1797516293,
+      "4764844005": 1797836566
     },
     "greenhouse:singlestore": {
       "8336682": 1797285550,
@@ -3820,7 +3827,9 @@
       "/job/France---Paris/Customer-Success-Manager--Marketing-cloud_JR365359": 1797807707,
       "/job/France---Paris/Senior-Success-Architect---Marketing-cloud_JR369850": 1797807707,
       "/job/Taiwan---Remote/Account-Executive--Agentforce-Marketing_JR372873": 1797818503,
-      "/job/Australia---Sydney/SMB---Growth-Account-Executive_JR360034": 1797822105
+      "/job/Australia---Sydney/SMB---Growth-Account-Executive_JR360034": 1797822105,
+      "/job/India---Gurgaon/Named-Account-Executive---Realestate---Healthcare_JR371841-1": 1797836517,
+      "/job/India---Mumbai/Named-Account-Executive---Healthcare---Realestate_JR371842": 1797836517
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -5392,7 +5401,8 @@
       "8502397": 1797642192,
       "8499944": 1797642192,
       "8497404": 1797818562,
-      "8497397": 1797818562
+      "8497397": 1797818562,
+      "8497560": 1797836569
     },
     "greenhouse:twilio": {
       "8316035": 1797288262,
@@ -7196,7 +7206,9 @@
       "8442251": 1797571779,
       "8500618": 1797606223,
       "8096400": 1797613410,
-      "8501791": 1797626061
+      "8501791": 1797626061,
+      "8505699": 1797836569,
+      "8505709": 1797836569
     },
     "greenhouse:gitlab": {
       "8955474002": 1797288263,
@@ -10942,7 +10954,9 @@
       "6000000001662744": 1797599017,
       "6000000001663041": 1797692651,
       "6000000001663205": 1797777290,
-      "6000000001664689": 1797829370
+      "6000000001664689": 1797829370,
+      "6000000001664906": 1797836577,
+      "6000000001664882": 1797836577
     },
     "ashby:snowflake": {
       "57131f28-cdf8-4776-aa87-8f9339e494ab": 1797288272,
@@ -14318,7 +14332,8 @@
       "4685421101": 1797288274,
       "4439303101": 1797372198,
       "4868794101": 1797469394,
-      "5042007101": 1797476708
+      "5042007101": 1797476708,
+      "5071816101": 1797836579
     },
     "greenhouse:davinciderivatives": {
       "4390169101": 1797288274,
@@ -16664,7 +16679,8 @@
       "744000168116878": 1797822182,
       "744000168116309": 1797822182,
       "744000168158915": 1797825811,
-      "744000168137832": 1797825811
+      "744000168137832": 1797825811,
+      "744000168168609": 1797836592
     },
     "smartrecruiters:experian": {
       "744000167032789": 1797288283,
@@ -17192,7 +17208,9 @@
       "744000167952280": 1797626109,
       "744000167964729": 1797631440,
       "744000167976599": 1797638747,
-      "744000168156387": 1797825813
+      "744000168156387": 1797825813,
+      "744000168168460": 1797836596,
+      "744000168167249": 1797836596
     },
     "smartrecruiters:boschgroup": {
       "744000167039714": 1797288285,
@@ -18783,7 +18801,12 @@
       "744000168148035": 1797825824,
       "744000168163559": 1797831846,
       "744000168161939": 1797831846,
-      "744000168165199": 1797833019
+      "744000168165199": 1797833019,
+      "744000168168629": 1797836607,
+      "744000168168129": 1797836607,
+      "744000168167929": 1797836607,
+      "744000168166785": 1797836607,
+      "744000168166269": 1797836607
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -20149,7 +20172,9 @@
       "744000168086695": 1797818604,
       "744000168057205": 1797818604,
       "744000168057833": 1797818604,
-      "744000168162669": 1797831852
+      "744000168162669": 1797831852,
+      "744000168168479": 1797836618,
+      "744000168164665": 1797836618
     },
     "greenhouse:anthropic": {
       "5456619008": 1797288288,
@@ -21508,7 +21533,12 @@
       "/job/Bangalore-India/Quality-Assurance-Lead---Assistant-Manager_R-802273": 1797793295,
       "/job/Singapore-Singapore/Cyber-Defense-Centre-Analyst--Officer-3_R-798101-1": 1797825697,
       "/job/Kilkenny-Ireland/Transfer-Agency---Registration-Services--Associate-2_R-801910": 1797829300,
-      "/job/Kilkenny-Ireland/Transfer-Agency--Associate-1_R-801907": 1797829300
+      "/job/Kilkenny-Ireland/Transfer-Agency--Associate-1_R-801907": 1797829300,
+      "/job/Bangalore-India/Investments-Support-Analyst---SME-IC_R-802549": 1797836509,
+      "/job/Hyderabad-India/Senior-Lead-Developer---Manager_R-802537": 1797836509,
+      "/job/Bangalore-India/Gen-AI-Quality-Engineer---Senior-Manager_R-802546": 1797836509,
+      "/job/Boston-Massachusetts/Talent-Specialist---Talent-Development--Vice-President_R-797936": 1797836509,
+      "/job/Hong-Kong-China/APAC-Senior-Business-Strategy-Analyst--Officer_R-802545": 1797836509
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -21730,7 +21760,8 @@
       "/job/CD---Kinshasa-Democratic-Republic-of-Congo/Marketing-Services-Manager_REF091772W": 1797786127,
       "/job/ZA---Johannesburg-South-Africa/Senior-Manager---Marketing-Services_REF091987W": 1797786127,
       "/job/IN---Bengaluru-India/Sr-Systems-Analyst--Semantic-Data-Modeling--Databricks---dbt--Data-Governance--Financial-Analysis---6-9-years-_REF091617W": 1797831777,
-      "/job/IN---Bengaluru-India/Finance-Systems-Manager--Data-Product-Management--Databricks-Lakehouse--Finance-Data-Platform---8-12-years-_REF091607W": 1797831777
+      "/job/IN---Bengaluru-India/Finance-Systems-Manager--Data-Product-Management--Databricks-Lakehouse--Finance-Data-Platform---8-12-years-_REF091607W": 1797831777,
+      "/job/IN---Bengaluru-India/Sr-SW-Engineer_REF091202W": 1797836525
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -21826,7 +21857,8 @@
       "/job/Alpharetta-GA/Paralegal-Insurance-Defense_R2628141": 1797609844,
       "/job/Hartford-CT/Director--Early-Career-Programs--Technology--Data---AI_R2628163": 1797620580,
       "/job/Hartford-CT/Pricing-Delivery-Analyst--Personal-Insurance_R2627488": 1797631394,
-      "/job/India-GCC-Puppalaguda-Village/IND-Staff-Associate--Engineer-GCP-API--Solution-Architect_R2626666": 1797832941
+      "/job/India-GCC-Puppalaguda-Village/IND-Staff-Associate--Engineer-GCP-API--Solution-Architect_R2626666": 1797832941,
+      "/job/India-GCC-Puppalaguda-Village/IND-Lead-Software-Engineer_R2627217": 1797836549
     },
     "workday:jda/JDA_Careers": {
       "/job/Monterrey/Sr-Support-Engineer-1---WMS_263138": 1797289375,
@@ -21912,7 +21944,8 @@
       "/job/IND---Coimbatore-708/IN-Sr-Technical-Architect---WMS-JAVA-SQL_263499": 1797638692,
       "/job/Bangalore/Sr-Technical-Architect--Java--PLSQL--WMS_261864": 1797638692,
       "/job/Hyderabad/Enterprise-Technical-Architect---SCPO-Planning---Professional-Services_261199": 1797638692,
-      "/job/Bangalore/Technical-Architect---Cloud---Devops-Azure-AKS-Terraform-Helm-Charts_263615": 1797638692
+      "/job/Bangalore/Technical-Architect---Cloud---Devops-Azure-AKS-Terraform-Helm-Charts_263615": 1797638692,
+      "/job/Pune---BYDS/IN-Associate-Executive-Facilities---BYDS_264115": 1797836557
     },
     "workday:ssctech/ssctechnologies": {
       "/job/Maharashtra-Navi-Mumbai/Hiring-Private-Equity-Accounting-Professionals-_R46445": 1797289379,
@@ -23539,7 +23572,10 @@
       "/job/Dublin-Ireland-Mountain-View/Director---Consumer-Credit-Analytics---Global-Product-Manager_R-288651": 1797634950,
       "/job/Budapest-Hungary/Director--Blockchain-and-Digital-Assets-Consulting-Product_R-296852-1": 1797634950,
       "/job/Mexico-City-Mexico/Manager-Solutions-Architect--Agent-Suite_R-294707": 1797768109,
-      "/job/St-Leonards-Australia/Vice-President--Technology-Account-Management---Australasia_R-296183": 1797775301
+      "/job/St-Leonards-Australia/Vice-President--Technology-Account-Management---Australasia_R-296183": 1797775301,
+      "/job/Pune-India/Lead-Product-Manager--AI--1_R-292456": 1797836521,
+      "/job/Hyderabad-India/Senior-Principal--AI-Platform-Engineering_R-296878": 1797836521,
+      "/job/Pune-India/Manager--Software-Engineering--Golang--gRPC--R-276612_R-295933": 1797836521
     },
     "workday:paypal/jobs": {
       "/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer---Android_R0139799": 1797292981,
@@ -24105,7 +24141,10 @@
       "/job/Hyderabad---Phoenix-Aquila-India/ATSM-NETWORK-SUPPLY-MGR_JR120781": 1797829324,
       "/job/Hashimoto-Japan/PE-Analytics_JR109619-21": 1797831784,
       "/job/Hashimoto-Japan/PE-Analytics_JR105960": 1797831784,
-      "/job/Sanand---303A---ATSSDMOD-India/Engineer--Manufacturing_JR120488": 1797831784
+      "/job/Sanand---303A---ATSSDMOD-India/Engineer--Manufacturing_JR120488": 1797831784,
+      "/job/Taoyuan---Fab-11-Taiwan/Sr-Data-Scientist_JR119107": 1797836533,
+      "/job/Taichung---Fab-16-Taiwan/FY27-Semester-Intern---HVM-EE_JR115505": 1797836533,
+      "/job/Fab-10A-Singapore/GFAC-Central-Engineer---Water_JR110516": 1797836533
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -24143,7 +24182,8 @@
       "/job/Hyderabad-Knowledge-Park-Tower-2/Product-Owner_165595": 1797491042,
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Software-Engineer_165202": 1797491042,
       "/job/Hyderabad-Knowledge-Park-Tower-2/Power-Platform-Developer_167442-1": 1797505432,
-      "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Quality-Engineer_165637": 1797602628
+      "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Quality-Engineer_165637": 1797602628,
+      "/job/Hyderabad-Knowledge-Park-Tower-2/Data-Analyst_168492": 1797836541
     },
     "workday:amgen/Careers": {
       "/job/US---Rhode-Island---West-Greenwich/Associate-Manufacturing---Nights--D-shift-_R-264524": 1797293025,
@@ -27349,6 +27389,62 @@
         "title": "Software Engineer III - ServiceNow, Custom Scoped App Development",
         "location": "Hyderabad, Telangana, India",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782490",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20NIT%20Calicut"
+        ],
+        [
+          "Javas at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20java%20India"
+        ],
+        [
+          "Recruiters at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "JPMorgan Chase",
+      "when": "21 Dec, 07:01 AM",
+      "job": {
+        "id": "210809529",
+        "title": "Director of Software Engineering",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809529",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20NIT%20Calicut"
+        ],
+        [
+          "Javas at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20java%20India"
+        ],
+        [
+          "Recruiters at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "JPMorgan Chase",
+      "when": "21 Dec, 07:01 AM",
+      "job": {
+        "id": "210818258",
+        "title": "Senior Lead Software Engineer - Salesforce",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818258",
         "age_h": 0.0,
         "precision": "day",
         "text": null,
