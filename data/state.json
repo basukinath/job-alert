@@ -1256,7 +1256,20 @@
       "210819179": 1797886899,
       "210819185": 1797886899,
       "210819189": 1797886899,
-      "210819277": 1797886899
+      "210819277": 1797886899,
+      "210804747": 1797890491,
+      "210805113": 1797890491,
+      "210812207": 1797890491,
+      "210814709": 1797890491,
+      "210816041": 1797890491,
+      "210816884": 1797890491,
+      "210817253": 1797890491,
+      "210817275": 1797890491,
+      "210817418": 1797890491,
+      "210817753": 1797890491,
+      "210818139": 1797890491,
+      "210818336": 1797890491,
+      "210818911": 1797890491
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2001,7 +2014,8 @@
       "354972": 1797886921,
       "354975": 1797886921,
       "355017": 1797886921,
-      "355028": 1797886921
+      "355028": 1797886921,
+      "354960": 1797890513
     },
     "amazon": {
       "10628172": 1797285549,
@@ -3743,7 +3757,10 @@
       "a65d722c-6202-45a9-821f-7e3b214eb3e2": 1797519799,
       "218d7689-396d-4254-acbd-2de4d8ab8ffc": 1797609889,
       "47fef7c0-a70f-42d4-af60-2c6af1e588b3": 1797609889,
-      "b0151ba8-dcf8-4d8d-a396-53386f2eac31": 1797609889
+      "b0151ba8-dcf8-4d8d-a396-53386f2eac31": 1797609889,
+      "1bf64173-4961-4ab9-a422-c6f14f9bddac": 1797890631,
+      "6e71a019-b214-4b74-abe4-2774300a674d": 1797890631,
+      "a7085c38-f206-4380-b68c-e91783f0c0cb": 1797890631
     },
     "lever:modeln": {
       "7b6c36f9-69e2-43b4-aed0-0dd1de81847c": 1797285552,
@@ -4138,7 +4155,8 @@
       "/job/Washington---Bellevue/Senior-Member-of-Technical-Staff--Autonomous-AI-Security_JR369641": 1797886951,
       "/job/California---San-Francisco/Influencer-Marketing-Manager_JR366525": 1797886951,
       "/job/New-York---New-York/SMB-Account-Executive---Agentforce---Data-Cloud_JR277567": 1797886951,
-      "/job/California---San-Francisco/Enterprise-Account-Executive--Apromore-Specialist_JR344578": 1797886951
+      "/job/California---San-Francisco/Enterprise-Account-Executive--Apromore-Specialist_JR344578": 1797886951,
+      "/job/Canada---Vancouver/Analytics-Specialist-SE--Commercial-FINS---Canada----Senior-Lead-Solution-Engineer_JR365736": 1797890540
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -4262,7 +4280,9 @@
       "/job/Malvern-PA/Senior-Manager--Communication-Consultant_184767-1": 1797883391,
       "/job/Malvern-PA/Communication-Consultant--Senior-Specialist_184766-1": 1797883391,
       "/job/Malvern-PA/Communication-Consultant--Specialist_184763-1": 1797883391,
-      "/job/Malvern-PA/Communication-Consultant--Journey-Lead_184768-1": 1797883391
+      "/job/Malvern-PA/Communication-Consultant--Journey-Lead_184768-1": 1797883391,
+      "/job/Malvern-PA/AI-Security-Discovery---Detection-Manager_184805": 1797890589,
+      "/job/Malvern-PA/Senior-AI-Engineer_184427": 1797890589
     },
     "greenhouse:arcesiumllc": {
       "5257251007": 1797288262,
@@ -5880,7 +5900,8 @@
       "8348199": 1797875838,
       "8256114": 1797875838,
       "8507111": 1797883435,
-      "8501531": 1797883435
+      "8501531": 1797883435,
+      "8430759": 1797890632
     },
     "greenhouse:okta": {
       "7992071": 1797288262,
@@ -6265,7 +6286,8 @@
       "8505853": 1797858159,
       "8501357": 1797868976,
       "8502571": 1797875838,
-      "8498051": 1797879777
+      "8498051": 1797879777,
+      "8474229": 1797890632
     },
     "greenhouse:mongodb": {
       "8462940": 1797288262,
@@ -7142,7 +7164,9 @@
       "8493938": 1797626061,
       "8501889": 1797626061,
       "8500543": 1797865412,
-      "8486320": 1797887039
+      "8486320": 1797887039,
+      "8507421": 1797890632,
+      "8494462": 1797890632
     },
     "greenhouse:datadog": {
       "7194969": 1797288262,
@@ -7578,7 +7602,9 @@
       "8505699": 1797836569,
       "8505709": 1797836569,
       "8500950": 1797861806,
-      "8498418": 1797883435
+      "8498418": 1797883435,
+      "8498663": 1797890632,
+      "8487889": 1797890632
     },
     "greenhouse:gitlab": {
       "8955474002": 1797288263,
@@ -8311,7 +8337,8 @@
       "5318745007": 1797288263,
       "5328232007": 1797401030,
       "5330604007": 1797609905,
-      "5324184007": 1797858159
+      "5324184007": 1797858159,
+      "5333985007": 1797890633
     },
     "greenhouse:gleanwork": {
       "4759914005": 1797288263,
@@ -9416,7 +9443,8 @@
       "8500149": 1797771771,
       "8402920": 1797858160,
       "8501230": 1797875840,
-      "8506566": 1797887041
+      "8506566": 1797887041,
+      "8499028": 1797890633
     },
     "greenhouse:druva": {
       "7727374002": 1797288263,
@@ -10241,7 +10269,8 @@
       "8499999": 1797861808,
       "8318745": 1797865414,
       "8488438": 1797865414,
-      "8474043": 1797887041
+      "8474043": 1797887041,
+      "8498670": 1797890633
     },
     "lever:palantir": {
       "6ed76ce8-4156-4b60-b120-403538bd66cd": 1797288266,
@@ -12702,7 +12731,8 @@
       "8499345": 1797869014,
       "8506861": 1797879803,
       "7998356": 1797883453,
-      "8506464": 1797887049
+      "8506464": 1797887049,
+      "8502470": 1797890644
     },
     "greenhouse:glance": {
       "7528890": 1797288273,
@@ -20088,7 +20118,8 @@
       "744000168257929": 1797869042,
       "744000168257799": 1797869042,
       "744000168272159": 1797872648,
-      "744000168302909": 1797883465
+      "744000168302909": 1797883465,
+      "744000168316099": 1797890665
     },
     "smartrecruiters:valuelabs": {
       "111917501": 1797288286
@@ -20767,7 +20798,9 @@
       "744000168168479": 1797836618,
       "744000168164665": 1797836618,
       "744000168182319": 1797843841,
-      "744000168201039": 1797851010
+      "744000168201039": 1797851010,
+      "744000168319469": 1797890667,
+      "744000168314144": 1797890667
     },
     "greenhouse:anthropic": {
       "5456619008": 1797288288,
@@ -21549,7 +21582,8 @@
       "5515594008": 1797879823,
       "5515221008": 1797879823,
       "5515236008": 1797883469,
-      "5468890008": 1797887085
+      "5468890008": 1797887085,
+      "5345085008": 1797890667
     },
     "workday:zelis/ZelisCareers": {
       "/job/Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797288293,
@@ -22176,7 +22210,8 @@
       "/job/Quincy-Massachusetts/Middle-Office-Solutions-Lead--Vice-President--VP_R-801923": 1797883335,
       "/job/Quincy-Massachusetts/Transfer-Agency-Shareholder-Services--Senior-Associate_R-800998": 1797883335,
       "/job/Burlington-Massachusetts/Automation-Engineer--Officer_R-791745": 1797883335,
-      "/job/Boston-Massachusetts/Front-Office-Credit-Risk-Analyst--Officer--Onsite-_R-795291": 1797883335
+      "/job/Boston-Massachusetts/Front-Office-Credit-Risk-Analyst--Officer--Onsite-_R-795291": 1797883335,
+      "/job/Boston-Massachusetts/Wealth-Strategy-Analyst---Product-Management--Officer--Wealth-Custody-and-Clearing-_R-800235": 1797890524
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -22436,7 +22471,9 @@
       "/job/IN---Bengaluru-India/Technical-Project-Manager---Workplace-Technology---6---12-years-Experience_REF082988W": 1797883367,
       "/job/US---Austin-TX/Lead-Technical-Program-Manager_REF089119W": 1797883367,
       "/job/US---San-Francisco-CA/Sr-Finance-Manager_REF092009W": 1797883367,
-      "/job/US---Atlanta-GA/Senior-Manager--Strategy---Product-Experience--Design---Digital_REF091345W": 1797883367
+      "/job/US---Atlanta-GA/Senior-Manager--Strategy---Product-Experience--Design---Digital_REF091345W": 1797883367,
+      "/job/GB---London-United-Kingdom/Client-Consulting-Manager_REF088737W-2": 1797890561,
+      "/job/PL---Warsaw-Poland/Client-Success-Manager--Acquiring-_REF091766W-1": 1797890561
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -24107,7 +24144,25 @@
       "/job/WALNUT-CREEK-CA/Senior-Premier-Banker-Walnut-Creek-East-Bay-Ridge-District_R-594181": 1797886916,
       "/job/AUSTIN-TX/Personal-Banker-Bilingual-Spanish-Barbara-Jordan_R-591730": 1797886916,
       "/job/MARSHALL-MN/Teller-Part-Time-Marshall_R-593812": 1797886916,
-      "/job/STAMFORD-CT/Teller-Part-Time-Stamford-High-Ridge_R-588337": 1797886916
+      "/job/STAMFORD-CT/Teller-Part-Time-Stamford-High-Ridge_R-588337": 1797886916,
+      "/job/GAINESVILLE-FL/Senior-Premier-Banker-Millhopper_R-583069": 1797890510,
+      "/job/WEST-CHESTER-PA/Associate-Bank-Financial-Advisor_R-589574": 1797890510,
+      "/job/HEWLETT-NY/Associate-Personal-Banker---Hewlett-Branch_R-586069": 1797890510,
+      "/job/JACKSONVILLE-FL/Senior-Premier-Banker-Windsor-Commons_R-591802-1": 1797890510,
+      "/job/SAN-DIEGO-CA/Teller-Part-Time-Mira-Mesa_R-593864": 1797890510,
+      "/job/PLACENTIA-CA/Relationship-Banker-North-Orange-County-District_R-594220": 1797890510,
+      "/job/FORT-WORTH-TX/Teller-Bilingual-Fort-Worth-Medical-Center-and-MB_R-583519-1": 1797890510,
+      "/job/BURNSVILLE-NC/Teller-Part-Time-Burnsville_R-593961": 1797890510,
+      "/job/LYNNWOOD-WA/Personal-Banker---North-Puget-Sound_R-586182": 1797890510,
+      "/job/MIAMI-BEACH-FL/Personal-Banker-Bilingual-Spanish---Arthur-Godfrey-Miami-Beach--FL_R-593519-1": 1797890510,
+      "/job/CHARLOTTE-NC/Teller-Part-Time-Charlotte-Steele-Creek_R-594073": 1797890510,
+      "/job/LAS-VEGAS-NM/Branch-Manager-Las-Vegas-Mills-New-Mexico_R-594207": 1797890510,
+      "/job/SAINT-LOUIS-MO/Retail-Fixed-Income-Trader_R-593832": 1797890510,
+      "/job/OCALA-FL/Branch-Manager-Gainesville-Ocala_R-586150": 1797890510,
+      "/job/ANCHORAGE-AK/Personal-Banker-Russian-Jack_R-593447": 1797890510,
+      "/job/ARVADA-CO/Teller-Arvada_R-593921": 1797890510,
+      "/job/HENDERSON-NV/Teller-Part-Time-Bicentennial-And-Anthem_R-593497-1": 1797890510,
+      "/job/LITTLETON-CO/Teller-Part-Time-Southwest-Plaza_R-593128": 1797890510
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -24305,7 +24360,8 @@
       "/job/Merrimack-NH/Manager--Fund-of-Funds-Trading-and-Support_2127978": 1797879706,
       "/job/6363-TOPANGA-CANYON-BOULEVARD-WOODLAND-HILLS-CA/Branch-Leader---Woodland-Hills--CA_2140218": 1797879706,
       "/job/Merrimack-NH/Client-Support-Specialist-Merrimack_2138203": 1797883339,
-      "/job/Boston-MA/Director--Derivatives-and-Liquid-Alternative-Investments-Product-Manager_2138436-1": 1797883339
+      "/job/Boston-MA/Director--Derivatives-and-Liquid-Alternative-Investments-Product-Manager_2138436-1": 1797883339,
+      "/job/Westlake-TX/Financial-Reporting-Analyst---Stock-Plan-Services_2139011": 1797890529
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
@@ -25102,7 +25158,9 @@
       "/job/Fab-10A-Singapore/Engineer---Industrial-Engineering--Heterogeneous-Integration--HBM-_JR120777-1": 1797883383,
       "/job/Fab-10NX-Singapore/SR-ENGINEER---PD-SG-regE_JR120568": 1797883383,
       "/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---VMEC_JR116573": 1797883383,
-      "/job/Richardson-TX/Senior-Digital-Design-Engineer--HBM_JR119970": 1797883383
+      "/job/Richardson-TX/Senior-Digital-Design-Engineer--HBM_JR119970": 1797883383,
+      "/job/Manassas-VA----Fab-6/Fab-Process-Technician_JR120831": 1797890580,
+      "/job/Boise-ID---Main-Site/Senior-Engineer-HBM-System-Engineering_JR120705": 1797890580
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -25448,7 +25506,10 @@
       "/job/US---California---Thousand-Oaks/Downstream-System-Owner_R-260136": 1797883411,
       "/job/United-States---Remote/Director-MSL--NMO-gMG---Rare-Disease-East_R-265307": 1797887016,
       "/job/US---North-Carolina---Raleigh/Specialty-Senior-Specialty-Representative---Dermatology---Raleigh--NC_R-265412": 1797887016,
-      "/job/US---California---Thousand-Oaks/Undergrad-Intern---Manufacturing-and-Clinical-Supply---Process-Development--Summer-2027-_R-259434": 1797887016
+      "/job/US---California---Thousand-Oaks/Undergrad-Intern---Manufacturing-and-Clinical-Supply---Process-Development--Summer-2027-_R-259434": 1797887016,
+      "/job/US---Texas---Houston/Account-Manager-Specialty-Account-Manager---TEPEZZA--Rare-Disease----Houston--TX_R-265389": 1797890608,
+      "/job/US---Wisconsin---Milwaukee/District-Sales-Manager---Bone-Health---Milwaukee--WI_R-265395": 1797890608,
+      "/job/US---Ohio---New-Albany/Manager-Manufacturing-Programs---Digital-Manufacturing_R-261993": 1797890608
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
@@ -28949,6 +29010,61 @@
         [
           "Recruiters at Wells Fargo",
           "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "JPMorgan Chase",
+      "when": "21 Dec, 10:01 PM",
+      "job": {
+        "id": "210814709",
+        "title": "Senior Lead Software Engineer- Data Engineer",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814709",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20NIT%20Calicut"
+        ],
+        [
+          "Javas at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20java%20India"
+        ],
+        [
+          "Recruiters at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Airbnb",
+      "when": "21 Dec, 10:04 PM",
+      "job": {
+        "id": "8502470",
+        "title": "Senior Backend Engineer, GraphQL",
+        "location": "United States - Remote",
+        "url": "https://careers.airbnb.com/positions/8502470?gh_jid=8502470",
+        "age_h": 0.05396147527777778,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Airbnb%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Airbnb",
+          "https://www.linkedin.com/search/results/people/?keywords=Airbnb%20java%20India"
+        ],
+        [
+          "Recruiters at Airbnb",
+          "https://www.linkedin.com/search/results/people/?keywords=Airbnb%20recruiter%20India"
         ]
       ]
     }
