@@ -13740,7 +13740,9 @@
       "8500932": 1797635012,
       "8502453": 1797635012,
       "8500936": 1797635012,
-      "8502622": 1797642220
+      "8502622": 1797642220,
+      "8505663": 1797814968,
+      "8505662": 1797814968
     },
     "greenhouse:chargepoint": {
       "8969193002": 1797288274,
@@ -20066,7 +20068,9 @@
       "744000167918105": 1797609968,
       "744000167945329": 1797620620,
       "744000167956770": 1797626116,
-      "744000167950861": 1797626116
+      "744000167950861": 1797626116,
+      "744000168050689": 1797815012,
+      "744000168050599": 1797815012
     },
     "greenhouse:anthropic": {
       "5456619008": 1797288288,
@@ -20946,7 +20950,8 @@
       "/job/CAN-ON-FORT-FRANCES-05806-WAL-MART/XMLNAME--CAN--Overnight-Associate_R-2743560": 1797707029,
       "/job/Saint-Charles-MO/XMLNAME--USA--Personal-Shopper---Sam-s-FT--4AM---1230PM-_R-2743771": 1797775415,
       "/job/Baie-Comeau-QC/Associ--marchandise-gnrale_R-2743820": 1797782619,
-      "/job/USA-NM-LAS-VEGAS-01380-WM-SUPERCENTER/XMLNAME--USA--Associate-Optometrist---Walmart_R-2741415": 1797804186
+      "/job/USA-NM-LAS-VEGAS-01380-WM-SUPERCENTER/XMLNAME--USA--Associate-Optometrist---Walmart_R-2741415": 1797804186,
+      "/job/USA-IL-ADDISON-06487-SAMS-CLUB/XMLNAME--USA--Personal-Shopper---Sam-s_R-2744030": 1797815022
     },
     "workday:expedia/search": {
       "/job/Washington---Seattle-Campus/Software-Development-Engineer-II---Marketplace-Technology_R-111891": 1797288304,
@@ -23111,7 +23116,9 @@
       "/job/MOUNT-OLIVE-NC/Personal-Banker-Bilingual-Mt-Olive_R-593798": 1797809736,
       "/job/LUMBERTON-NC/Personal-Banker-Lumberton_R-591955-1": 1797809736,
       "/job/LAKE-JACKSON-TX/Relationship-Banker-Lake-Jackson_R-591766": 1797811300,
-      "/job/CORPUS-CHRISTI-TX/Relationship-Banker-Coastal-Bend-District_R-588207": 1797811300
+      "/job/CORPUS-CHRISTI-TX/Relationship-Banker-Coastal-Bend-District_R-588207": 1797811300,
+      "/job/VICTORIA-TX/Senior-Premier-Banker-Victoria-North_R-580998": 1797814890,
+      "/job/LAURINBURG-NC/Personal-Banker-Laurinburg_R-591952": 1797814890
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
