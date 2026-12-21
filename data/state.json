@@ -1058,7 +1058,11 @@
       "210818235": 1797825686,
       "210818241": 1797825686,
       "210810326": 1797829288,
-      "210818649": 1797829288
+      "210818649": 1797829288,
+      "210782490": 1797831750,
+      "210814687": 1797831750,
+      "210814688": 1797831750,
+      "210817343": 1797831750
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2253,7 +2257,11 @@
       "10634025": 1797829299,
       "10634021": 1797829299,
       "10634030": 1797829299,
-      "10634035": 1797829299
+      "10634035": 1797829299,
+      "10634042": 1797831760,
+      "10634049": 1797831760,
+      "10634045": 1797831760,
+      "10634047": 1797831760
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -5884,7 +5892,8 @@
       "8404661": 1797626061,
       "8501519": 1797626061,
       "8501352": 1797631422,
-      "8242449": 1797674621
+      "8242449": 1797674621,
+      "8501105": 1797831820
     },
     "greenhouse:mongodb": {
       "8462940": 1797288262,
@@ -7840,7 +7849,8 @@
       "5324890007": 1797609905,
       "5324888007": 1797613410,
       "5324868007": 1797620598,
-      "5324866007": 1797620598
+      "5324866007": 1797620598,
+      "5327782007": 1797831821
     },
     "greenhouse:harnessinc": {
       "5088981007": 1797288263,
@@ -8024,7 +8034,8 @@
       "4765704005": 1797570322,
       "4765706005": 1797570322,
       "4765721005": 1797595421,
-      "4761944005": 1797613411
+      "4761944005": 1797613411,
+      "4765734005": 1797831821
     },
     "greenhouse:razorpaysoftwareprivatelimited": {
       "4753012005": 1797288263,
@@ -8482,7 +8493,8 @@
       "8497537": 1797588264,
       "8497553": 1797588264,
       "8500348": 1797588264,
-      "7995116": 1797735842
+      "7995116": 1797735842,
+      "8505827": 1797831822
     },
     "greenhouse:coinbase": {
       "8173991": 1797288263,
@@ -10153,7 +10165,9 @@
       "5c6aa139-326a-4bc4-9990-76786a2a202a": 1797501797,
       "2dc58a94-343a-4938-859a-3b7c81863e58": 1797501797,
       "20ff5ed8-7186-430f-a56f-8f1fac83b0c3": 1797501797,
-      "7fb37860-3138-4ea7-9a16-06ab8aabd498": 1797577425
+      "7fb37860-3138-4ea7-9a16-06ab8aabd498": 1797577425,
+      "d2c9fa0b-b0c2-455c-97fe-36b7c1918716": 1797831824,
+      "f00e9977-9605-434e-952e-2d08377191d9": 1797831824
     },
     "lever:meesho": {
       "7d9af9b5-c1c7-48ec-bbb5-9b25e49f6596": 1797288267,
@@ -10422,7 +10436,8 @@
       "572e7bf8-6a5b-4393-b550-f66fa409fb02": 1797404734,
       "d472ed24-43e2-4ca5-99b4-bbe919f006e8": 1797486965,
       "e3c540e6-83f6-442e-a8ad-4943d0e49aba": 1797584677,
-      "a1579930-8f2d-4046-bc7c-067a97ca8d11": 1797588272
+      "a1579930-8f2d-4046-bc7c-067a97ca8d11": 1797588272,
+      "b5603813-c0a1-443a-8905-580b81b74afc": 1797831825
     },
     "smartrecruiters:freshworks": {
       "744000167045390": 1797288270,
@@ -10551,7 +10566,8 @@
       "744000167698079": 1797520141,
       "744000167697728": 1797520141,
       "744000167702679": 1797523411,
-      "744000167947439": 1797620601
+      "744000167947439": 1797620601,
+      "744000168162185": 1797831826
     },
     "smartrecruiters:phonepelimited": {
       "1000000000008622": 1797288272,
@@ -11709,7 +11725,8 @@
       "8458731": 1797379509,
       "8444002": 1797379509,
       "8382629": 1797415478,
-      "8437563": 1797757363
+      "8437563": 1797757363,
+      "8505833": 1797831829
     },
     "greenhouse:yugabyte": {
       "4727959006": 1797288273,
@@ -18760,7 +18777,9 @@
       "744000168134419": 1797822191,
       "744000168100480": 1797822191,
       "744000168156246": 1797825824,
-      "744000168148035": 1797825824
+      "744000168148035": 1797825824,
+      "744000168163559": 1797831846,
+      "744000168161939": 1797831846
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -20125,7 +20144,8 @@
       "744000168050599": 1797815012,
       "744000168086695": 1797818604,
       "744000168057205": 1797818604,
-      "744000168057833": 1797818604
+      "744000168057833": 1797818604,
+      "744000168162669": 1797831852
     },
     "greenhouse:anthropic": {
       "5456619008": 1797288288,
@@ -21704,7 +21724,9 @@
       "/job/ET---Addis-Ababa-Ethiopia/Marketing-Services-Manager_REF091771W": 1797786127,
       "/job/ZA---Johannesburg-South-Africa/Marketing-Services-Director_REF091764W": 1797786127,
       "/job/CD---Kinshasa-Democratic-Republic-of-Congo/Marketing-Services-Manager_REF091772W": 1797786127,
-      "/job/ZA---Johannesburg-South-Africa/Senior-Manager---Marketing-Services_REF091987W": 1797786127
+      "/job/ZA---Johannesburg-South-Africa/Senior-Manager---Marketing-Services_REF091987W": 1797786127,
+      "/job/IN---Bengaluru-India/Sr-Systems-Analyst--Semantic-Data-Modeling--Databricks---dbt--Data-Governance--Financial-Analysis---6-9-years-_REF091617W": 1797831777,
+      "/job/IN---Bengaluru-India/Finance-Systems-Manager--Data-Product-Management--Databricks-Lakehouse--Finance-Data-Platform---8-12-years-_REF091607W": 1797831777
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -23183,7 +23205,9 @@
       "/job/HARRISBURG-PA/Relationship-Banker-Harrisburg-PA_R-584801": 1797818490,
       "/job/FLORESVILLE-TX/Relationship-Banker-Floresville_R-591590": 1797822091,
       "/job/LEAGUE-CITY-TX/Relationship-Banker-Southeast-Gulf-Coast_R-583361": 1797825691,
-      "/job/FLEMINGTON-NJ/Personal-Banker-Flemington-Branch_R-593089": 1797829292
+      "/job/FLEMINGTON-NJ/Personal-Banker-Flemington-Branch_R-593089": 1797829292,
+      "/job/Hyderabad-India/Securities-Research-Analyst---Corporate-Banking-Underwriting_R-585868": 1797831755,
+      "/job/Bengaluru-India/Senior-Securities-Research-Specialist---Wells-Fargo-Investment-Banking_R-590252": 1797831755
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -23670,7 +23694,9 @@
       "/job/New-York-City-New-York-United-States-of-America/Manager--Sanctions_R0139556": 1797638616,
       "/job/New-York-City-New-York-United-States-of-America/Senior-Product-Manager_R0139671-1": 1797656618,
       "/job/Central-Singapore-Singapore/Staff-Software-Engineer_R0138949-1": 1797660214,
-      "/job/Tokyo-Tokyo-Prefecture-Japan/Sr-Software-Engineer_R0139578": 1797825717
+      "/job/Tokyo-Tokyo-Prefecture-Japan/Sr-Software-Engineer_R0139578": 1797825717,
+      "/job/Chennai-Tamil-Nadu-India/Senior-Staff-Software-Engineer_R0139724": 1797831781,
+      "/job/Bangalore-Karnataka-India/Sr-Data-Scientist_R0139358": 1797831781
     },
     "workday:micron/External": {
       "/job/Hsinchu-Taiwan/Staff-ASIC-Product-Engineer_JR119958": 1797293000,
@@ -24070,7 +24096,10 @@
       "/job/Fab-10NX-Singapore/Principal-Staff-Engineer--NAND--cell-Integration_JR120604": 1797822121,
       "/job/Miaoli---Tongluo-Taiwan/PI3-Cell-Engineer_JR114805": 1797822121,
       "/job/MSB-Singapore/Engineer-Senior-Engineer--Product-Engineering--NAND-Validation-Characterization_JR114806": 1797825720,
-      "/job/Hyderabad---Phoenix-Aquila-India/ATSM-NETWORK-SUPPLY-MGR_JR120781": 1797829324
+      "/job/Hyderabad---Phoenix-Aquila-India/ATSM-NETWORK-SUPPLY-MGR_JR120781": 1797829324,
+      "/job/Hashimoto-Japan/PE-Analytics_JR109619-21": 1797831784,
+      "/job/Hashimoto-Japan/PE-Analytics_JR105960": 1797831784,
+      "/job/Sanand---303A---ATSSDMOD-India/Engineer--Manufacturing_JR120488": 1797831784
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -27303,6 +27332,34 @@
         [
           "Recruiters at Nationwide",
           "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "JPMorgan Chase",
+      "when": "21 Dec, 05:42 AM",
+      "job": {
+        "id": "210782490",
+        "title": "Software Engineer III - ServiceNow, Custom Scoped App Development",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782490",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20NIT%20Calicut"
+        ],
+        [
+          "Javas at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20java%20India"
+        ],
+        [
+          "Recruiters at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
         ]
       ]
     }
