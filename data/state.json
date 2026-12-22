@@ -1408,7 +1408,22 @@
       "210818865": 1797955297,
       "210819068": 1797955297,
       "210819121": 1797955297,
-      "210819181": 1797955297
+      "210819181": 1797955297,
+      "210780829": 1797958911,
+      "210797370": 1797958911,
+      "210805890": 1797958911,
+      "210809098": 1797958911,
+      "210812361": 1797958911,
+      "210812369": 1797958911,
+      "210812928": 1797958911,
+      "210816067": 1797958911,
+      "210818039": 1797958911,
+      "210818131": 1797958911,
+      "210818776": 1797958911,
+      "210818868": 1797958911,
+      "210818994": 1797958911,
+      "210819437": 1797958911,
+      "210819486": 1797958911
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2756,7 +2771,9 @@
       "10635220": 1797948112,
       "10635219": 1797948112,
       "10635221": 1797948112,
-      "10635269": 1797951725
+      "10635269": 1797951725,
+      "10635355": 1797958923,
+      "10635347": 1797958923
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -4389,7 +4406,9 @@
       "/job/Singapore---Singapore/Named-Account-Executive--Malaysia_JR373427": 1797944515,
       "/job/Israel---Tel-Aviv/Senior-Software-Engineer---Recover-Team--Platform-Security_JR372898": 1797944515,
       "/job/Texas---Austin/Strategic-Account-Executive_JR367484-1": 1797948141,
-      "/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2": 1797955419
+      "/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2": 1797955419,
+      "/job/California---San-Francisco/Qualified-Success-Architect--University_JR352007": 1797958940,
+      "/job/California---San-Francisco/Small--Medium-and-Growth-Business---Account-Executive---San-Francisco_JR364157": 1797958940
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -5414,7 +5433,9 @@
       "8569531002": 1797850986,
       "8980584002": 1797930240,
       "8982611002": 1797948248,
-      "8995208002": 1797951823
+      "8995208002": 1797951823,
+      "8997347002": 1797958994,
+      "8996166002": 1797958994
     },
     "greenhouse:cloudflare": {
       "8419243": 1797288262,
@@ -6019,7 +6040,9 @@
       "8456893": 1797897828,
       "8476153": 1797897828,
       "8497756": 1797948248,
-      "8502280": 1797951823
+      "8502280": 1797951823,
+      "8506859": 1797958994,
+      "8506881": 1797958994
     },
     "greenhouse:twilio": {
       "8316035": 1797288262,
@@ -6155,7 +6178,8 @@
       "8400397": 1797894203,
       "8400404": 1797894203,
       "8494658": 1797944573,
-      "8383479": 1797951823
+      "8383479": 1797951823,
+      "8508409": 1797958994
     },
     "greenhouse:okta": {
       "7992071": 1797288262,
@@ -6542,7 +6566,8 @@
       "8502571": 1797875838,
       "8498051": 1797879777,
       "8474229": 1797890632,
-      "8204938": 1797901411
+      "8204938": 1797901411,
+      "8209281": 1797958994
     },
     "greenhouse:mongodb": {
       "8462940": 1797288262,
@@ -7877,7 +7902,8 @@
       "8444707": 1797894203,
       "8496703": 1797894203,
       "8508709": 1797933792,
-      "8500889": 1797951824
+      "8500889": 1797951824,
+      "8443104": 1797958995
     },
     "greenhouse:gitlab": {
       "8955474002": 1797288263,
@@ -8155,7 +8181,9 @@
       "8995056002": 1797941059,
       "8995512002": 1797951824,
       "8995507002": 1797951824,
-      "8993011002": 1797951824
+      "8993011002": 1797951824,
+      "8994171002": 1797958995,
+      "8994161002": 1797958995
     },
     "greenhouse:zscaler": {
       "5280084007": 1797288263,
@@ -8554,7 +8582,8 @@
       "5324878007": 1797883436,
       "5307231007": 1797883436,
       "5330420007": 1797933792,
-      "5283841007": 1797939712
+      "5283841007": 1797939712,
+      "5320738007": 1797958995
     },
     "greenhouse:harnessinc": {
       "5088981007": 1797288263,
@@ -9465,7 +9494,8 @@
       "8502459": 1797865413,
       "8508296": 1797897830,
       "8507347": 1797951825,
-      "8507335": 1797955496
+      "8507335": 1797955496,
+      "8509053": 1797958996
     },
     "greenhouse:rubrik": {
       "8230703": 1797288263,
@@ -12154,7 +12184,8 @@
       "0ded6dad-82a0-4c4e-a618-e442fd02ec63": 1797919446,
       "37486eb0-a34a-4778-a8b4-5290c1c29675": 1797948300,
       "8eb38b99-b01d-48df-9b74-e550619bd5d5": 1797951832,
-      "ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce": 1797951832
+      "ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce": 1797951832,
+      "a8d42eba-34cf-4188-a5fb-0d73ea1df2cf": 1797959007
     },
     "ashby:atlan": {
       "58b2c634-febb-40fa-9ccf-bfd67aabfd63": 1797288272,
@@ -12325,7 +12356,9 @@
       "5511430008": 1797537937,
       "5514724008": 1797631430,
       "5513703008": 1797879802,
-      "5515731008": 1797955543
+      "5515731008": 1797955543,
+      "5517250008": 1797959008,
+      "5515884008": 1797959008
     },
     "greenhouse:netskope": {
       "8078752": 1797288273,
@@ -14060,7 +14093,8 @@
       "6300095004": 1797595431,
       "6300145004": 1797599019,
       "6301929004": 1797642219,
-      "6304071004": 1797937476
+      "6304071004": 1797937476,
+      "6304453004": 1797959010
     },
     "greenhouse:nice": {
       "5040488101": 1797288273,
@@ -14252,7 +14286,9 @@
       "5082228101": 1797887051,
       "5086964101": 1797944611,
       "5082619101": 1797951834,
-      "5082872101": 1797951834
+      "5082872101": 1797951834,
+      "4935617101": 1797959010,
+      "4935623101": 1797959010
     },
     "greenhouse:toast": {
       "8031372": 1797288274,
@@ -14644,7 +14680,8 @@
       "8406780": 1797879804,
       "8233154": 1797897839,
       "8447674": 1797901448,
-      "8358223": 1797919448
+      "8358223": 1797919448,
+      "8383535": 1797959010
     },
     "greenhouse:chargepoint": {
       "8969193002": 1797288274,
@@ -19907,7 +19944,9 @@
       "744000168563575": 1797955592,
       "744000168559353": 1797955592,
       "744000168555689": 1797955592,
-      "744000168552344": 1797955592
+      "744000168552344": 1797955592,
+      "744000168576375": 1797959028,
+      "744000168572069": 1797959028
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -20631,7 +20670,8 @@
       "744000168521815": 1797948345,
       "744000168523218": 1797948345,
       "744000168565805": 1797955595,
-      "744000168557553": 1797955595
+      "744000168557553": 1797955595,
+      "744000168574089": 1797959031
     },
     "smartrecruiters:valuelabs": {
       "111917501": 1797288286
@@ -20895,7 +20935,8 @@
       "744000168563206": 1797955596,
       "744000168566850": 1797955596,
       "744000168568008": 1797955596,
-      "744000168559195": 1797955596
+      "744000168559195": 1797955596,
+      "744000168569666": 1797959033
     },
     "smartrecruiters:westerndigital": {
       "744000167043889": 1797288288,
@@ -22146,7 +22187,8 @@
       "/job/US-GA-Atlanta/Director--Infrastructure---Security-Delivery_JR111529": 1797539823,
       "/job/US-FL-Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797829441,
       "/job/US-MA-Boston/VP--Product-Marketing--Payments_JR112160": 1797887090,
-      "/job/India-Hyderabad/UAT-Analyst_JR112166": 1797915882
+      "/job/India-Hyderabad/UAT-Analyst_JR112166": 1797915882,
+      "/job/US-MA-Boston/Senior-Director--Payment-Integrity-Concept---Ideation_JR112162": 1797959039
     },
     "workday:walmart/WalmartExternal": {
       "/job/USA-MO-KANSAS-CITY-06247-SAMS-CLUB/Tire---Battery-Technician---Automotive_R-2738808": 1797288298,
@@ -22225,7 +22267,8 @@
       "/job/USA-NM-LAS-VEGAS-01380-WM-SUPERCENTER/XMLNAME--USA--Associate-Optometrist---Walmart_R-2741415": 1797804186,
       "/job/USA-IL-ADDISON-06487-SAMS-CLUB/XMLNAME--USA--Personal-Shopper---Sam-s_R-2744030": 1797815022,
       "/job/Dumas-TX/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex--Management_R-2744242": 1797879833,
-      "/job/USA-MO-MONETT-00048-WM-SUPERCENTER/Pharmacy-Manager_R-2571780": 1797883479
+      "/job/USA-MO-MONETT-00048-WM-SUPERCENTER/Pharmacy-Manager_R-2571780": 1797883479,
+      "/job/Saint-Charles-MO/XMLNAME--USA--Personal-Shopper-Lead---Sam-s_R-2745171": 1797959044
     },
     "workday:expedia/search": {
       "/job/Washington---Seattle-Campus/Software-Development-Engineer-II---Marketplace-Technology_R-111891": 1797288304,
@@ -23159,7 +23202,9 @@
       "/job/Hartford-CT/Captives-Senior-Underwriter_R2627971": 1797872574,
       "/job/India-GCC-Puppalaguda-Village/Data-Architect_R2627235": 1797905007,
       "/job/India-GCC-Puppalaguda-Village/Staff-Engineer-Data-Engineering_R2625672": 1797915798,
-      "/job/India-GCC-Puppalaguda-Village/Staff-Engineer---Infrastructure_R2628223": 1797930204
+      "/job/India-GCC-Puppalaguda-Village/Staff-Engineer---Infrastructure_R2628223": 1797930204,
+      "/job/Hartford-CT/Assistant-Director-TPA-Claim-Oversight--Quality-Audit-and-Compliance--for-all-lines-except-WC-_R2628149": 1797958972,
+      "/job/Hartford-CT/Captives-Senior-Executive-Underwriter_R2627972": 1797958972
     },
     "workday:jda/JDA_Careers": {
       "/job/Monterrey/Sr-Support-Engineer-1---WMS_263138": 1797289375,
@@ -30028,6 +30073,33 @@
         [
           "Recruiters at JPMorgan Chase",
           "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Coinbase",
+      "when": "22 Dec, 05:03 PM",
+      "job": {
+        "id": "8509053",
+        "title": "Senior Software Engineer, Native Mobile",
+        "location": "Remote - Brazil",
+        "url": "https://www.coinbase.com/careers/positions/8509053?gh_jid=8509053",
+        "age_h": 0.9467001822222222,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Coinbase%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Coinbase",
+          "https://www.linkedin.com/search/results/people/?keywords=Coinbase%20java%20India"
+        ],
+        [
+          "Recruiters at Coinbase",
+          "https://www.linkedin.com/search/results/people/?keywords=Coinbase%20recruiter%20India"
         ]
       ]
     }
