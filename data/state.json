@@ -1473,7 +1473,32 @@
       "210819113": 1797969691,
       "210819431": 1797969691,
       "210819522": 1797969691,
-      "210819524": 1797969691
+      "210819524": 1797969691,
+      "210782823": 1797973295,
+      "210810007": 1797973295,
+      "210815234": 1797973295,
+      "210815292": 1797973295,
+      "210817074": 1797973295,
+      "210817457": 1797973295,
+      "210817730": 1797973295,
+      "210817754": 1797973295,
+      "210818416": 1797973295,
+      "210818432": 1797973295,
+      "210818560": 1797973295,
+      "210818563": 1797973295,
+      "210818562": 1797973295,
+      "210818607": 1797973295,
+      "210818612": 1797973295,
+      "210818617": 1797973295,
+      "210818618": 1797973295,
+      "210818810": 1797973295,
+      "210818856": 1797973295,
+      "210819278": 1797973295,
+      "210819370": 1797973295,
+      "210819445": 1797973295,
+      "210819447": 1797973295,
+      "210819552": 1797973295,
+      "210819556": 1797973295
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2248,7 +2273,15 @@
       "336777": 1797966100,
       "351455": 1797966100,
       "354184": 1797966100,
-      "354942": 1797967293
+      "354942": 1797967293,
+      "355154": 1797973305,
+      "352542": 1797973305,
+      "352541": 1797973305,
+      "352543": 1797973305,
+      "355161": 1797973305,
+      "355168": 1797973305,
+      "355173": 1797973305,
+      "354934": 1797973305
     },
     "amazon": {
       "10628172": 1797285549,
@@ -3161,7 +3194,8 @@
       "7820887003": 1797462182,
       "8207947003": 1797486956,
       "8236942003": 1797570302,
-      "8225341003": 1797912235
+      "8225341003": 1797912235,
+      "8235853003": 1797973404
     },
     "lever:veeva": {
       "9ac55b31-df46-4acb-b305-2c0b7ed56027": 1797285551,
@@ -4467,7 +4501,9 @@
       "/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2": 1797955419,
       "/job/California---San-Francisco/Qualified-Success-Architect--University_JR352007": 1797958940,
       "/job/California---San-Francisco/Small--Medium-and-Growth-Business---Account-Executive---San-Francisco_JR364157": 1797958940,
-      "/job/Argentina---Buenos-Aires/Senior-Software-Engineering---Industry---Emerging-Solutions_JR368821": 1797962589
+      "/job/Argentina---Buenos-Aires/Senior-Software-Engineering---Industry---Emerging-Solutions_JR368821": 1797962589,
+      "/job/Washington---Bellevue/Industry-Security-Executive--Healthcare---Life-Sciences--Office-of-the-CISO_JR372565-1": 1797973325,
+      "/job/California---Irvine/Small--Medium-and-Growth-Business---Account-Executive---Irvine_JR364153": 1797973325
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -9574,7 +9610,8 @@
       "8508296": 1797897830,
       "8507347": 1797951825,
       "8507335": 1797955496,
-      "8509053": 1797958996
+      "8509053": 1797958996,
+      "8496999": 1797973407
     },
     "greenhouse:rubrik": {
       "8230703": 1797288263,
@@ -9849,7 +9886,8 @@
       "8488852": 1797901413,
       "8242376": 1797905038,
       "8494817": 1797939713,
-      "8382779": 1797951825
+      "8382779": 1797951825,
+      "8382781": 1797973407
     },
     "greenhouse:druva": {
       "7727374002": 1797288263,
@@ -14035,7 +14073,8 @@
       "8499644": 1797620604,
       "8499580": 1797626071,
       "8505979": 1797948302,
-      "8509154": 1797962752
+      "8509154": 1797962752,
+      "8509640": 1797973418
     },
     "greenhouse:vonage": {
       "8963584002": 1797288273,
@@ -14384,7 +14423,8 @@
       "4935623101": 1797959010,
       "5076535101": 1797962752,
       "5087304101": 1797966206,
-      "5085966101": 1797969889
+      "5085966101": 1797969889,
+      "4981651101": 1797973418
     },
     "greenhouse:toast": {
       "8031372": 1797288274,
@@ -15313,7 +15353,8 @@
       "5072958101": 1797865438,
       "5072959101": 1797865438,
       "4987748101": 1797875847,
-      "5086029101": 1797955545
+      "5086029101": 1797955545,
+      "5087345101": 1797973419
     },
     "greenhouse:davinciderivatives": {
       "4390169101": 1797288274,
@@ -17056,7 +17097,9 @@
       "8c528169-a243-4145-9611-b1455fa269ac": 1797923071,
       "e168a834-152f-4e02-a028-7d153685e782": 1797926693,
       "d283d659-3317-4e8a-9042-19ec4c9fe126": 1797951858,
-      "44bea54b-dcf0-4176-85c6-29e739c711f3": 1797962763
+      "44bea54b-dcf0-4176-85c6-29e739c711f3": 1797962763,
+      "e790b9d0-4ce3-4d99-9070-a93a40a8cd72": 1797973435,
+      "0c82062e-e8d5-44dd-9a32-926b05e437d3": 1797973435
     },
     "ashby:redis": {
       "d6bbd442-7068-478b-9621-2d7d6cc1e7f7": 1797288280,
@@ -20780,7 +20823,10 @@
       "744000168574089": 1797959031,
       "744000168589514": 1797962773,
       "744000168588769": 1797962773,
-      "744000168582740": 1797962773
+      "744000168582740": 1797962773,
+      "744000168613899": 1797973443,
+      "744000168611160": 1797973443,
+      "744000168611309": 1797973443
     },
     "smartrecruiters:valuelabs": {
       "111917501": 1797288286
@@ -21046,7 +21092,8 @@
       "744000168568008": 1797955596,
       "744000168559195": 1797955596,
       "744000168569666": 1797959033,
-      "744000168605885": 1797969912
+      "744000168605885": 1797969912,
+      "744000168610169": 1797973444
     },
     "smartrecruiters:westerndigital": {
       "744000167043889": 1797288288,
@@ -22269,7 +22316,8 @@
       "5514581008": 1797919471,
       "5516268008": 1797962776,
       "5472099008": 1797966226,
-      "5508454008": 1797966226
+      "5508454008": 1797966226,
+      "5517542008": 1797973446
     },
     "workday:zelis/ZelisCareers": {
       "/job/Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797288293,
@@ -22301,7 +22349,8 @@
       "/job/US-FL-Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797829441,
       "/job/US-MA-Boston/VP--Product-Marketing--Payments_JR112160": 1797887090,
       "/job/India-Hyderabad/UAT-Analyst_JR112166": 1797915882,
-      "/job/US-MA-Boston/Senior-Director--Payment-Integrity-Concept---Ideation_JR112162": 1797959039
+      "/job/US-MA-Boston/Senior-Director--Payment-Integrity-Concept---Ideation_JR112162": 1797959039,
+      "/job/US-CA-Remote/Software-Engineer_JR112147": 1797973450
     },
     "workday:walmart/WalmartExternal": {
       "/job/USA-MO-KANSAS-CITY-06247-SAMS-CLUB/Tire---Battery-Technician---Automotive_R-2738808": 1797288298,
@@ -23232,7 +23281,8 @@
       "/job/SG---Singapore/Digital-Sales-Representative_REF088330W": 1797962617,
       "/job/US---San-Francisco-CA/Finance-Manager--Acceptance-Solutions_REF091981W": 1797962617,
       "/job/US---Ashburn-VA/Sr-Safety-Security-Manager_REF088055W": 1797962617,
-      "/job/US---New-York-NY/Director--Account-Executive--Insurance_REF092006W": 1797969775
+      "/job/US---New-York-NY/Director--Account-Executive--Insurance_REF092006W": 1797969775,
+      "/job/MX---Mexico-City-Mexico/Consultant--Client-Success_REF092048W": 1797973345
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -26636,7 +26686,10 @@
       "/job/US---Ohio---New-Albany/Incoming-Quality-Manager_R-264891": 1797969844,
       "/job/US---Ohio---New-Albany/Manufacturing-Process-Technician--AM-_R-265491": 1797969844,
       "/job/US---Florida---Cape-Coral/Account-Manager-Specialty-Account-Manager---UPLIZNA----Rare-Disease---Neurology-Cape-Coral--FL_R-260334": 1797969844,
-      "/job/United-States---Remote/Marketing-Media--Senior-Manager--Obesity---Related-Conditions-_R-265304": 1797969844
+      "/job/United-States---Remote/Marketing-Media--Senior-Manager--Obesity---Related-Conditions-_R-265304": 1797969844,
+      "/job/US---California---Thousand-Oaks/Senior-Manager--Coverage---Pricing-Inflammation_R-265099": 1797973393,
+      "/job/US---Pennsylvania---Pittsburgh/Strategic-Account-Manager---Pittsburgh--PA_R-264880": 1797973393,
+      "/job/US---California---Thousand-Oaks/Senior-Manager--US-Forecasting_R-262867": 1797973393
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
@@ -30447,6 +30500,33 @@
         [
           "Recruiters at Amazon",
           "https://www.linkedin.com/search/results/people/?keywords=Amazon%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Zelis",
+      "when": "22 Dec, 09:04 PM",
+      "job": {
+        "id": "/job/US-CA-Remote/Software-Engineer_JR112147",
+        "title": "Software Engineer",
+        "location": "US CA Remote",
+        "url": "https://zelis.wd115.myworkdayjobs.com/ZelisCareers/job/US-CA-Remote/Software-Engineer_JR112147",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Zelis%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Zelis",
+          "https://www.linkedin.com/search/results/people/?keywords=Zelis%20java%20India"
+        ],
+        [
+          "Recruiters at Zelis",
+          "https://www.linkedin.com/search/results/people/?keywords=Zelis%20recruiter%20India"
         ]
       ]
     }
