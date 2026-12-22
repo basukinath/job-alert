@@ -1393,7 +1393,22 @@
       "210819326": 1797951696,
       "210819378": 1797951696,
       "210819421": 1797951696,
-      "210819443": 1797951696
+      "210819443": 1797951696,
+      "210711352": 1797955297,
+      "210782862": 1797955297,
+      "210787270": 1797955297,
+      "210798115": 1797955297,
+      "210799641": 1797955297,
+      "210803085": 1797955297,
+      "210803247": 1797955297,
+      "210817335": 1797955297,
+      "210817662": 1797955297,
+      "210818533": 1797955297,
+      "210818840": 1797955297,
+      "210818865": 1797955297,
+      "210819068": 1797955297,
+      "210819121": 1797955297,
+      "210819181": 1797955297
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -4373,7 +4388,8 @@
       "/job/Switzerland---Lausanne/Named-Account-Executive_JR363330": 1797939603,
       "/job/Singapore---Singapore/Named-Account-Executive--Malaysia_JR373427": 1797944515,
       "/job/Israel---Tel-Aviv/Senior-Software-Engineer---Recover-Team--Platform-Security_JR372898": 1797944515,
-      "/job/Texas---Austin/Strategic-Account-Executive_JR367484-1": 1797948141
+      "/job/Texas---Austin/Strategic-Account-Executive_JR367484-1": 1797948141,
+      "/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2": 1797955419
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -4503,7 +4519,10 @@
       "/job/Malvern-PA/Senior-Wealth-Management-Researcher_184016": 1797897794,
       "/job/Hyderabad-India/Talent-Acquisition-Consultant--Specialist_184829": 1797919391,
       "/job/Malvern-PA/Application-Security--Specialist_182582-1": 1797919391,
-      "/job/Hyderabad-India/Learning---Development--Senior-Specialist_182766": 1797930192
+      "/job/Hyderabad-India/Learning---Development--Senior-Specialist_182766": 1797930192,
+      "/job/Hyderabad-India/Cloud-Security-Engineer--Specialist_183733": 1797955443,
+      "/job/London-United-Kingdom/Regulatory-Change-Senior-Analyst_184636": 1797955443,
+      "/job/Malvern-PA/Category-Analyst_184732": 1797955443
     },
     "greenhouse:arcesiumllc": {
       "5257251007": 1797288262,
@@ -9445,7 +9464,8 @@
       "8501912": 1797631423,
       "8502459": 1797865413,
       "8508296": 1797897830,
-      "8507347": 1797951825
+      "8507347": 1797951825,
+      "8507335": 1797955496
     },
     "greenhouse:rubrik": {
       "8230703": 1797288263,
@@ -12304,7 +12324,8 @@
       "5507733008": 1797530610,
       "5511430008": 1797537937,
       "5514724008": 1797631430,
-      "5513703008": 1797879802
+      "5513703008": 1797879802,
+      "5515731008": 1797955543
     },
     "greenhouse:netskope": {
       "8078752": 1797288273,
@@ -13285,7 +13306,9 @@
       "4536441009": 1797843779,
       "4536426009": 1797847380,
       "4555855009": 1797919447,
-      "4558935009": 1797933803
+      "4558935009": 1797933803,
+      "4536263009": 1797955543,
+      "4558928009": 1797955543
     },
     "greenhouse:figma": {
       "6280374004": 1797288273,
@@ -15154,7 +15177,8 @@
       "4987753101": 1797865438,
       "5072958101": 1797865438,
       "5072959101": 1797865438,
-      "4987748101": 1797875847
+      "4987748101": 1797875847,
+      "5086029101": 1797955545
     },
     "greenhouse:davinciderivatives": {
       "4390169101": 1797288274,
@@ -17032,7 +17056,8 @@
       "9d13a6ac-6dfc-4bd1-bd81-d341b576c44e": 1797534296,
       "ce3d5a59-fb8c-482b-bc3f-60e44576c5e0": 1797606246,
       "e4e0450f-d139-4f8e-b210-2f326a680d90": 1797606246,
-      "cfcb55a7-17ce-43b5-ad4e-2111adff393a": 1797876210
+      "cfcb55a7-17ce-43b5-ad4e-2111adff393a": 1797876210,
+      "0c982eaf-9284-4328-beae-e71eb830deb1": 1797955586
     },
     "ashby:spotdraft": {
       "62a79224-efa6-4a0d-8cfc-29ab3fc48f7d": 1797288280,
@@ -19878,7 +19903,11 @@
       "744000168532944": 1797951867,
       "744000168535099": 1797951867,
       "744000168534959": 1797951867,
-      "744000168534231": 1797951867
+      "744000168534231": 1797951867,
+      "744000168563575": 1797955592,
+      "744000168559353": 1797955592,
+      "744000168555689": 1797955592,
+      "744000168552344": 1797955592
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -20600,7 +20629,9 @@
       "744000168469749": 1797930272,
       "744000168469679": 1797930272,
       "744000168521815": 1797948345,
-      "744000168523218": 1797948345
+      "744000168523218": 1797948345,
+      "744000168565805": 1797955595,
+      "744000168557553": 1797955595
     },
     "smartrecruiters:valuelabs": {
       "111917501": 1797288286
@@ -20860,7 +20891,11 @@
       "744000168296159": 1797879821,
       "744000168299429": 1797883467,
       "744000168502639": 1797939741,
-      "744000168531748": 1797948347
+      "744000168531748": 1797948347,
+      "744000168563206": 1797955596,
+      "744000168566850": 1797955596,
+      "744000168568008": 1797955596,
+      "744000168559195": 1797955596
     },
     "smartrecruiters:westerndigital": {
       "744000167043889": 1797288288,
@@ -22296,7 +22331,9 @@
       "/job/Washington---Seattle-Campus/People-Systems---Programs-Specialist--Employee-Relations_R-110832": 1797887098,
       "/job/Czech-Republic---Prague/PGA-Account-Manager_R-112237": 1797930286,
       "/job/Czech-Republic---Prague/Pricing-Analyst-II_R-111982": 1797937506,
-      "/job/Czech-Republic---Prague/Pricing-Engineer-II_R-111980-1": 1797937506
+      "/job/Czech-Republic---Prague/Pricing-Engineer-II_R-111980-1": 1797937506,
+      "/job/Washington---Seattle-Campus/Senior-Software-Development-Engineer_R-111084-1": 1797955609,
+      "/job/Canada---Quebec---Montreal/IT-Technical-Support-Tech_R-111217-1": 1797955609
     },
     "workday:postman/careers": {
       "/job/NYC-NY-US/Frontier-AI-Engineer_JR1000136": 1797288308,
