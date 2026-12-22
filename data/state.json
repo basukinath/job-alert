@@ -1327,7 +1327,10 @@
       "210818674": 1797926506,
       "210819389": 1797926506,
       "210783920": 1797930094,
-      "210816536": 1797930094
+      "210816536": 1797930094,
+      "210731460": 1797933701,
+      "210815578": 1797933701,
+      "210818986": 1797933701
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2087,7 +2090,9 @@
       "355086": 1797926526,
       "348923": 1797926526,
       "349531": 1797926526,
-      "355093": 1797930113
+      "355093": 1797930113,
+      "352227": 1797933704,
+      "354472": 1797933704
     },
     "amazon": {
       "10628172": 1797285549,
@@ -2638,7 +2643,20 @@
       "10634048": 1797922923,
       "10631906": 1797926527,
       "10635015": 1797926527,
-      "10635026": 1797926527
+      "10635026": 1797926527,
+      "10635061": 1797933706,
+      "10635052": 1797933706,
+      "10634027": 1797933706,
+      "10634102": 1797933706,
+      "10634121": 1797933706,
+      "10634125": 1797933706,
+      "10634124": 1797933706,
+      "10634123": 1797933706,
+      "10634101": 1797933706,
+      "10634100": 1797933706,
+      "10634099": 1797933706,
+      "10634098": 1797933706,
+      "10635036": 1797933706
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -4255,7 +4273,13 @@
       "/job/Australia---Sydney/Account-Executive---Commercial_JR242535": 1797915734,
       "/job/India---Hyderabad/Salesforce-Project-Manager_JR373440-1": 1797926552,
       "/job/India---Hyderabad/Senior-Salesforce-Project-Manager--Salesforce-Implementation-Experience-Mandatory-_JR355896": 1797926552,
-      "/job/India---Bangalore/Principal-Member-of-Technical-Staff--PMTS----Core-Metadata-Platform--Informatica-CDGC-_JR339999": 1797930140
+      "/job/India---Bangalore/Principal-Member-of-Technical-Staff--PMTS----Core-Metadata-Platform--Informatica-CDGC-_JR339999": 1797930140,
+      "/job/France---Paris/Forward-Deployed-Engineer_JR353428": 1797933723,
+      "/job/France---Paris/Deployment-Strategist_JR353446": 1797933723,
+      "/job/France---Paris/Forward-Deployed-Engineer_JR363024": 1797933723,
+      "/job/France---Paris/Lead-Deployment-Strategist_JR362936": 1797933723,
+      "/job/France---Paris/Forward-Deployed-Engineer_JR353330": 1797933723,
+      "/job/France---Paris/Senior-Forward-Deployed-Engineer_JR360467": 1797933723
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -4430,7 +4454,8 @@
       "4802437007": 1797321774,
       "5326999007": 1797325453,
       "5326014007": 1797539789,
-      "5332945007": 1797850986
+      "5332945007": 1797850986,
+      "5319947007": 1797933791
     },
     "greenhouse:databricks": {
       "8805655002": 1797288262,
@@ -7727,7 +7752,8 @@
       "8498663": 1797890632,
       "8487889": 1797890632,
       "8444707": 1797894203,
-      "8496703": 1797894203
+      "8496703": 1797894203,
+      "8508709": 1797933792
     },
     "greenhouse:gitlab": {
       "8955474002": 1797288263,
@@ -8398,7 +8424,8 @@
       "5253921007": 1797875839,
       "5291918007": 1797879778,
       "5324878007": 1797883436,
-      "5307231007": 1797883436
+      "5307231007": 1797883436,
+      "5330420007": 1797933792
     },
     "greenhouse:harnessinc": {
       "5088981007": 1797288263,
@@ -8624,7 +8651,8 @@
       "4764687005": 1797588264,
       "4765710005": 1797850987,
       "4694507005": 1797923057,
-      "4757185005": 1797930241
+      "4757185005": 1797930241,
+      "4755657005": 1797933792
     },
     "greenhouse:groww": {
       "4970739101": 1797288263,
@@ -9051,7 +9079,9 @@
       "8505827": 1797831822,
       "8413895": 1797854590,
       "7179814": 1797865413,
-      "7767925": 1797919439
+      "7767925": 1797919439,
+      "7491347": 1797933792,
+      "8508444": 1797933792
     },
     "greenhouse:coinbase": {
       "8173991": 1797288263,
@@ -11351,7 +11381,8 @@
       "1000000000009008": 1797847378,
       "1000000000009003": 1797847378,
       "1000000000009013": 1797854598,
-      "1000000000009027": 1797861825
+      "1000000000009027": 1797861825,
+      "1000000000009040": 1797933801
     },
     "smartrecruiters:swiggy": {
       "6000000001649254": 1797288272,
@@ -13124,7 +13155,8 @@
       "4556043009": 1797613418,
       "4536441009": 1797843779,
       "4536426009": 1797847380,
-      "4555855009": 1797919447
+      "4555855009": 1797919447,
+      "4558935009": 1797933803
     },
     "greenhouse:figma": {
       "6280374004": 1797288273,
@@ -17372,7 +17404,9 @@
       "744000168459479": 1797923073,
       "744000168457709": 1797923073,
       "744000168461139": 1797926695,
-      "744000168470594": 1797930265
+      "744000168470594": 1797930265,
+      "744000168476864": 1797933828,
+      "744000168476689": 1797933828
     },
     "smartrecruiters:experian": {
       "744000167032789": 1797288283,
@@ -19643,7 +19677,17 @@
       "744000168470923": 1797930270,
       "744000168471169": 1797930270,
       "744000168469689": 1797930270,
-      "744000168466718": 1797930270
+      "744000168466718": 1797930270,
+      "744000168486590": 1797933832,
+      "744000168486342": 1797933832,
+      "744000168480765": 1797933832,
+      "744000168483349": 1797933832,
+      "744000168482075": 1797933832,
+      "744000168481572": 1797933832,
+      "744000168481149": 1797933832,
+      "744000168479372": 1797933832,
+      "744000168477936": 1797933832,
+      "744000168477589": 1797933832
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -21047,7 +21091,8 @@
       "744000168314144": 1797890667,
       "744000168325689": 1797897860,
       "744000168328019": 1797901467,
-      "744000168455425": 1797923083
+      "744000168455425": 1797923083,
+      "744000168475572": 1797933837
     },
     "greenhouse:anthropic": {
       "5456619008": 1797288288,
@@ -24718,7 +24763,8 @@
       "/job/Merrimack-NH/Senior-Manager--Wealth---Brokerage-External-Communications_2139378-2": 1797897734,
       "/job/1125-NW-63RD-STREET-SUITE-A-NICHOLS-HILLS-OK/Relationship-Manager---Oklahoma-City--OK_2137546": 1797897734,
       "/job/Block-1-DT-Chennai-India/Lead-Quality-Engineering_2138025-1": 1797922936,
-      "/job/Bangalore-Karnataka/Data-Engineer_2138607-2": 1797930128
+      "/job/Bangalore-Karnataka/Data-Engineer_2138607-2": 1797930128,
+      "/job/Block-1-DT-Chennai-India/PROCESS-SPECIALIST---DB-OPERATIONS_2138741-1": 1797933711
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
@@ -29524,6 +29570,34 @@
         [
           "Recruiters at Toast",
           "https://www.linkedin.com/search/results/people/?keywords=Toast%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "JPMorgan Chase",
+      "when": "22 Dec, 10:01 AM",
+      "job": {
+        "id": "210818986",
+        "title": "Software Engineer III - Fullstack, Insurance",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818986",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20NIT%20Calicut"
+        ],
+        [
+          "Javas at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20java%20India"
+        ],
+        [
+          "Recruiters at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
         ]
       ]
     }
