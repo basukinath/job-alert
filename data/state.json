@@ -1352,7 +1352,18 @@
       "210818049": 1797944491,
       "210818192": 1797944491,
       "210818193": 1797944491,
-      "210819166": 1797944491
+      "210819166": 1797944491,
+      "210781310": 1797948090,
+      "210781318": 1797948090,
+      "210784790": 1797948090,
+      "210812728": 1797948090,
+      "210815101": 1797948090,
+      "210818218": 1797948090,
+      "210818765": 1797948090,
+      "210818781": 1797948090,
+      "210819259": 1797948090,
+      "210819312": 1797948090,
+      "210819432": 1797948090
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2117,7 +2128,8 @@
       "354472": 1797933704,
       "332169": 1797937319,
       "346396": 1797939571,
-      "349631": 1797940920
+      "349631": 1797940920,
+      "346325": 1797948110
     },
     "amazon": {
       "10628172": 1797285549,
@@ -2690,7 +2702,10 @@
       "10635113": 1797939574,
       "10635115": 1797939574,
       "10635116": 1797939574,
-      "10635114": 1797939574
+      "10635114": 1797939574,
+      "10635220": 1797948112,
+      "10635219": 1797948112,
+      "10635221": 1797948112
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -2762,7 +2777,8 @@
       "118302093231432390": 1797872517,
       "113411228482577094": 1797939574,
       "95748673693983430": 1797939574,
-      "74246624301195974": 1797939574
+      "74246624301195974": 1797939574,
+      "139491644293423814": 1797948112
     },
     "greenhouse:highradius": {
       "6542907003": 1797285550,
@@ -4320,7 +4336,8 @@
       "/job/France---Paris/Senior-Forward-Deployed-Engineer_JR360467": 1797933723,
       "/job/Switzerland---Lausanne/Named-Account-Executive_JR363330": 1797939603,
       "/job/Singapore---Singapore/Named-Account-Executive--Malaysia_JR373427": 1797944515,
-      "/job/Israel---Tel-Aviv/Senior-Software-Engineer---Recover-Team--Platform-Security_JR372898": 1797944515
+      "/job/Israel---Tel-Aviv/Senior-Software-Engineer---Recover-Team--Platform-Security_JR372898": 1797944515,
+      "/job/Texas---Austin/Strategic-Account-Executive_JR367484-1": 1797948141
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -4497,7 +4514,8 @@
       "5326014007": 1797539789,
       "5332945007": 1797850986,
       "5319947007": 1797933791,
-      "5265328007": 1797941058
+      "5265328007": 1797941058,
+      "5334364007": 1797948248
     },
     "greenhouse:databricks": {
       "8805655002": 1797288262,
@@ -5339,7 +5357,8 @@
       "8980148002": 1797634999,
       "8994844002": 1797825761,
       "8569531002": 1797850986,
-      "8980584002": 1797930240
+      "8980584002": 1797930240,
+      "8982611002": 1797948248
     },
     "greenhouse:cloudflare": {
       "8419243": 1797288262,
@@ -5942,7 +5961,8 @@
       "8495252": 1797868975,
       "8494821": 1797868975,
       "8456893": 1797897828,
-      "8476153": 1797897828
+      "8476153": 1797897828,
+      "8497756": 1797948248
     },
     "greenhouse:twilio": {
       "8316035": 1797288262,
@@ -10485,7 +10505,8 @@
       "8209633": 1797905039,
       "8505825": 1797919439,
       "8462861": 1797930241,
-      "8486944": 1797939713
+      "8486944": 1797939713,
+      "8301256": 1797948250
     },
     "lever:palantir": {
       "6ed76ce8-4156-4b60-b120-403538bd66cd": 1797288266,
@@ -11620,7 +11641,8 @@
       "6000000001668211": 1797919446,
       "6000000001668307": 1797923061,
       "6000000001668827": 1797941065,
-      "6000000001668895": 1797944609
+      "6000000001668895": 1797944609,
+      "6000000001668925": 1797948299
     },
     "ashby:snowflake": {
       "57131f28-cdf8-4776-aa87-8f9339e494ab": 1797288272,
@@ -12064,7 +12086,8 @@
       "326397e8-63fe-4b32-aba3-62b1a732b3c4": 1797872623,
       "eaa9b47a-5180-4ee5-bcdc-b3c804d8b20f": 1797897837,
       "0f1dcb79-cf16-4638-a372-e9f59df02a5d": 1797912253,
-      "0ded6dad-82a0-4c4e-a618-e442fd02ec63": 1797919446
+      "0ded6dad-82a0-4c4e-a618-e442fd02ec63": 1797919446,
+      "37486eb0-a34a-4778-a8b4-5290c1c29675": 1797948300
     },
     "ashby:atlan": {
       "58b2c634-febb-40fa-9ccf-bfd67aabfd63": 1797288272,
@@ -12383,7 +12406,8 @@
       "8484566": 1797523413,
       "8494508": 1797606235,
       "8450762": 1797626070,
-      "8508231": 1797894208
+      "8508231": 1797894208,
+      "8509000": 1797948300
     },
     "greenhouse:sumologic": {
       "8392471": 1797288273,
@@ -13648,7 +13672,8 @@
       "5086471101": 1797919447,
       "5079934101": 1797923063,
       "5086691101": 1797930250,
-      "5082464101": 1797939725
+      "5082464101": 1797939725,
+      "5078031101": 1797948301
     },
     "greenhouse:jfrog": {
       "7480202": 1797288273,
@@ -13810,7 +13835,8 @@
       "8496807": 1797527009,
       "8486174": 1797537939,
       "8499644": 1797620604,
-      "8499580": 1797626071
+      "8499580": 1797626071,
+      "8505979": 1797948302
     },
     "greenhouse:vonage": {
       "8963584002": 1797288273,
@@ -15572,7 +15598,8 @@
       "75fb452d-5394-4db2-ba64-16d751be4764": 1797692659,
       "e1b131f3-adfc-4027-9efc-b23dfa913b76": 1797692659,
       "0881a6eb-540f-4311-a142-5bd78fa1f222": 1797825805,
-      "4a9e39c5-3d71-465d-9bc3-e14ab4860489": 1797825805
+      "4a9e39c5-3d71-465d-9bc3-e14ab4860489": 1797825805,
+      "d39f52ad-f580-4ec1-87b0-4ae9bf9403d6": 1797948328
     },
     "lever:smart-working-solutions": {
       "b54f0d60-9226-4292-b0a3-9caec516a2fd": 1797288280,
@@ -18009,7 +18036,8 @@
       "744000168226780": 1797861841,
       "744000168227489": 1797861841,
       "744000168328499": 1797901458,
-      "744000168453590": 1797919460
+      "744000168453590": 1797919460,
+      "744000168523223": 1797948337
     },
     "smartrecruiters:boschgroup": {
       "744000167039714": 1797288285,
@@ -19769,7 +19797,14 @@
       "744000168505109": 1797941083,
       "744000168514995": 1797944625,
       "744000168511370": 1797944625,
-      "744000168509770": 1797944625
+      "744000168509770": 1797944625,
+      "744000168532854": 1797948342,
+      "744000168530880": 1797948342,
+      "744000168528780": 1797948342,
+      "744000168528184": 1797948342,
+      "744000168526040": 1797948342,
+      "744000168521880": 1797948342,
+      "744000168520599": 1797948342
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -20489,7 +20524,9 @@
       "744000168469637": 1797930272,
       "744000168469769": 1797930272,
       "744000168469749": 1797930272,
-      "744000168469679": 1797930272
+      "744000168469679": 1797930272,
+      "744000168521815": 1797948345,
+      "744000168523218": 1797948345
     },
     "smartrecruiters:valuelabs": {
       "111917501": 1797288286
@@ -20748,7 +20785,8 @@
       "744000168259197": 1797869043,
       "744000168296159": 1797879821,
       "744000168299429": 1797883467,
-      "744000168502639": 1797939741
+      "744000168502639": 1797939741,
+      "744000168531748": 1797948347
     },
     "smartrecruiters:westerndigital": {
       "744000167043889": 1797288288,
@@ -22619,7 +22657,17 @@
       "/job/Hangzhou-China/Alternative-Ops-Fund-Accounting--Senior-Associate_R-799452-1": 1797937333,
       "/job/Sydney-Australia/Payment-Operations-Manager--AVP_R-802581-1": 1797937333,
       "/job/Bangalore-India/Apprentice_R-801377": 1797939587,
-      "/job/Hyderabad-India/Dot-net-full-stack-developer---Tech-Lead_R-799723": 1797939587
+      "/job/Hyderabad-India/Dot-net-full-stack-developer---Tech-Lead_R-799723": 1797939587,
+      "/job/Boston-Massachusetts/Enterprise-Transformation--Value-Assurance---Analyst---Officer_R-801073": 1797948125,
+      "/job/Dublin-2-Ireland/Full-Stack-Engineer--Charles-River-Development--Assistant-Vice-President_R-789045": 1797948125,
+      "/job/Hyderabad-India/GAC-Senior-Analyst--Senior-Associate_R-802269": 1797948125,
+      "/job/Mumbai-India/Middle-Office---Assistant-Vice-President_R-802330-1": 1797948125,
+      "/job/Mumbai-India/Business-Risk-Management-BU-Aligned---Manager_R-802592": 1797948125,
+      "/job/Burlington-Massachusetts/Senior-Software-Engineer-II--AVP_R-798973-1": 1797948125,
+      "/job/Abu-Dhabi-United-Arab-Emirates/Assistant-Asset-Manager--Officer_R-802591-1": 1797948125,
+      "/job/Hyderabad-India/GAC-Senior-Analyst--Emerging-Lead_R-802268": 1797948125,
+      "/job/Bangalore-India/Middle-Office---Production-Support---Officer_R-799628-1": 1797948125,
+      "/job/Boston-Massachusetts/Software-Engineer--Assistant-Vice-President_R-802590": 1797948125
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -22893,7 +22941,10 @@
       "/job/FR---Paris-France/Manager--Strategic-Account-Delivery_REF091914W": 1797937369,
       "/job/GB---Cardiff-United-Kingdom/Tech-Support-Analyst_REF091461W": 1797939623,
       "/job/KZ---Almaty-Kazakhstan/Senior-Account-Executive-Manager_REF092035W": 1797939623,
-      "/job/IN---Bengaluru-India/Data-and-Insights-Consultant_REF092074W": 1797939623
+      "/job/IN---Bengaluru-India/Data-and-Insights-Consultant_REF092074W": 1797939623,
+      "/job/US---Denver-CO/Sr-Consultant--Client-Success_REF091903W": 1797948161,
+      "/job/CO---Bogota-Colombia/Assoc-Help-Desk-Analyst_REF091856W": 1797948161,
+      "/job/GB---London-United-Kingdom/Vice-President--Treasury-Europe_REF091887W": 1797948161
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -23489,7 +23540,11 @@
       "/job/Bengaluru-Karntaka-India/HPC-Expert---ClearML---Confidential-Computing_1219195-3": 1797937457,
       "/job/Bengaluru-Karntaka-India/HPC-Expert---ClearML---Confidential-Computing_1219192": 1797937457,
       "/job/Bengaluru-Karntaka-India/HPC-Expert---ClearML---Confidential-Computing_1219191-3": 1797937457,
-      "/job/Riyadh-Riyadh-Saudi-Arabia/Senior-Cloud-SE_1220212": 1797939707
+      "/job/Riyadh-Riyadh-Saudi-Arabia/Senior-Cloud-SE_1220212": 1797939707,
+      "/job/Diegem-Flemish-Brabant-Belgium/Principal-Technology-Consultant_1213501-1": 1797948245,
+      "/job/Bengaluru-Karntaka-India/Sales-Support-Quoting-Analyst_1218532-3": 1797948245,
+      "/job/Bengaluru-Karntaka-India/HPEN-Pricing-Ops-Specialist_1219301": 1797948245,
+      "/job/Bengaluru-Karntaka-India/Senior-Frontend-Software-Engineer----TypeScript--modern-JavaScript--React--HTML5--Highcharts--D3--WebSockets--AI-native--agentic-coding-_1220071": 1797948245
     },
     "workday:wf/WellsFargoJobs": {
       "/job/LAS-VEGAS-NV/North-Vegas-Valley-Branch-Manager_R-592732": 1797292928,
@@ -24665,7 +24720,18 @@
       "/job/SAN-JOSE-CA/Home-Mortgage-Assistant_R-594183": 1797926523,
       "/job/Hyderabad-India/Risk-Analytics-Manager--Home-Lending-Portfolio-Credit-Organization_R-588482-1": 1797930111,
       "/job/Taguig-City-Philippines/Lending-Operations-Associate-Manager_R-592904": 1797940916,
-      "/job/Taguig-City-Philippines/Associate-Administrative-Assitant_R-585893": 1797940916
+      "/job/Taguig-City-Philippines/Associate-Administrative-Assitant_R-585893": 1797940916,
+      "/job/BEAUMONT-TX/Personal-Banker-Greater-Beaumont_R-594328": 1797948107,
+      "/job/Hyderabad-India/Lead-Software-Engineer---Java-Full-stack-Developer_R-593703-1": 1797948107,
+      "/job/Bengaluru-India/Lead-Software-Engineer--Java-Fullstack--Developer_R-593701": 1797948107,
+      "/job/BLUE-BELL-PA/Teller-Part-Time-Montco_R-589522": 1797948107,
+      "/job/PARKVILLE-MD/Teller-Part-Time-Satyr-Hill_R-594103": 1797948107,
+      "/job/Bengaluru-India/Securities-Operations-Associate_R-590285": 1797948107,
+      "/job/Hyderabad-India/Lead-Securities-Operations-Representative---Reconciliations_R-593357": 1797948107,
+      "/job/TAGUIG-CITY-00/Operations-Associate-Manager_R-589640": 1797948107,
+      "/job/Bengaluru-India/Senior-Institutional-Investment-Operations-Representative_R-580933": 1797948107,
+      "/job/Taguig-City-Philippines/Lead-Customer-Service-Representative--Spanish-Bilingual-_R-592909": 1797948107,
+      "/job/PARK-RIDGE-NJ/Personal-Banker-Park-Ridge_R-591405": 1797948107
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -24873,7 +24939,8 @@
       "/job/Block-1-DT-Chennai-India/PROCESS-SPECIALIST---DB-OPERATIONS_2138741-1": 1797933711,
       "/job/Dublin-Ireland/Investment-Data-Operations-Analyst_2136754-1": 1797937337,
       "/job/Dublin-Ireland/Senior-Software-Engineer_2140183-1": 1797937337,
-      "/job/Bangalore-Karnataka/Equity-Portfolio-Analyst---Equity-Research_2138655": 1797940939
+      "/job/Bangalore-Karnataka/Equity-Portfolio-Analyst---Equity-Research_2138655": 1797940939,
+      "/job/Denver-CO/Senior-Software-Engineer_2132154": 1797948129
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
@@ -25052,7 +25119,9 @@
       "/job/Abidjan-Cote-divoire/Senior-Managing-Consultant--Business-Development--Services--Francophone-Africa_R-289538": 1797922956,
       "/job/Gurgaon-India/Specialist-Product-Management_R-296464": 1797926560,
       "/job/Almaty-Kazakhstan/Director--Business-Development---MC-Move-products-and-solutions_R-288711": 1797930149,
-      "/job/Sao-Paulo-Brazil/Senior-Managing-Consultant--Services-Business-Development_R-296925": 1797944524
+      "/job/Sao-Paulo-Brazil/Senior-Managing-Consultant--Services-Business-Development_R-296925": 1797944524,
+      "/job/Buenos-Aires-Argentina/Vice-President--Finance-Business-Partner--South-LAC_R-296723": 1797948149,
+      "/job/Dublin-Ireland/Director--AI-Engineering--Transformation-Team_R-291380": 1797948149
     },
     "workday:paypal/jobs": {
       "/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer---Android_R0139799": 1797292981,
@@ -25233,7 +25302,9 @@
       "/job/Central-Singapore-Singapore/Staff-Machine-Learning-Engineer_R0139868": 1797926576,
       "/job/Bangalore-Karnataka-India/Software-Engineer--Back-End_R0139595": 1797937381,
       "/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912": 1797939631,
-      "/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940": 1797939631
+      "/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940": 1797939631,
+      "/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921": 1797948169,
+      "/job/Shanghai-China/Customer-Service-Rep--Cantonese-Speaker_R0139939": 1797948169
     },
     "workday:micron/External": {
       "/job/Hsinchu-Taiwan/Staff-ASIC-Product-Engineer_JR119958": 1797293000,
@@ -25745,7 +25816,8 @@
       "/job/Penang-Malaysia---Grande/Campus-Operations-Lead_JR121561": 1797937401,
       "/job/Bengaluru-India/Principal-Engineer---Design-Verification_JR121610": 1797937401,
       "/job/Fab-10NX-Singapore/Intern---ODT-Process_JR119450": 1797937401,
-      "/job/Bengaluru-India/Senior-Developer---Java-Full-Stack-Development_JR121614": 1797939650
+      "/job/Bengaluru-India/Senior-Developer---Java-Full-Stack-Development_JR121614": 1797939650,
+      "/job/Boise-ID---North-Office/Director--Front-End-Global-Layout_JR120343": 1797948189
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -26113,7 +26185,11 @@
       "/job/Romania---Bucharest/Key-Accounts-Manager--Timisoara_R-257420": 1797937433,
       "/job/India---Hyderabad/Machine-Learning-Engineer--Commercial-_R-264083": 1797937433,
       "/job/India---Hyderabad/Associate-ML-Engineer--Commercial-_R-264085": 1797937433,
-      "/job/India---Hyderabad/Data-Science-Manager--Commercial-_R-264300": 1797937433
+      "/job/India---Hyderabad/Data-Science-Manager--Commercial-_R-264300": 1797937433,
+      "/job/United-Arab-Emirates---Dubai/Senior-Biopharmaceutical-Rep--Immuno-Bone--UAE_R-264975": 1797948221,
+      "/job/India---Hyderabad/Accounting-Manager_R-264474": 1797948221,
+      "/job/Ireland---Dublin/Senior-Validation-Engineer---Aseptic-Process-Simulation--APS-_R-262123": 1797948221,
+      "/job/Ireland---Dun-Laoghaire/Senior-Maintenance-Technician---Shift-Role--24-7-_R-265447": 1797948221
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
@@ -29786,6 +29862,33 @@
         [
           "Recruiters at JPMorgan Chase",
           "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Wells Fargo",
+      "when": "22 Dec, 02:01 PM",
+      "job": {
+        "id": "/job/Hyderabad-India/Lead-Software-Engineer---Java-Full-stack-Developer_R-593703-1",
+        "title": "Lead Software Engineer - Java Full stack Developer",
+        "location": "Hyderabad, India",
+        "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---Java-Full-stack-Developer_R-593703-1",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Wells Fargo",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20java%20India"
+        ],
+        [
+          "Recruiters at Wells Fargo",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20recruiter%20India"
         ]
       ]
     }
