@@ -1625,7 +1625,15 @@
       "210817522": 1798012893,
       "210819225": 1798012893,
       "210819439": 1798016497,
-      "210819730": 1798016497
+      "210819730": 1798016497,
+      "210809670": 1798020093,
+      "210816608": 1798020093,
+      "210816612": 1798020093,
+      "210816973": 1798020093,
+      "210818528": 1798020093,
+      "210818703": 1798020093,
+      "210819013": 1798020093,
+      "210819015": 1798020093
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2437,7 +2445,8 @@
       "355116": 1798016500,
       "355271": 1798016500,
       "355261": 1798016500,
-      "354912": 1798016500
+      "354912": 1798016500,
+      "352432": 1798020097
     },
     "amazon": {
       "10628172": 1797285549,
@@ -3038,7 +3047,8 @@
       "10636344": 1798012917,
       "10636356": 1798012917,
       "10635003": 1798016503,
-      "10636331": 1798016503
+      "10636331": 1798016503,
+      "10636423": 1798020099
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -4691,7 +4701,8 @@
       "/job/Japan---Tokyo---Remote/Technical-Architect---MuleSoft_JR373209": 1797985892,
       "/job/India---Bangalore/Software-Engineering-SMTS-SDET_JR372520": 1798005757,
       "/job/India---Hyderabad/Technical-Support-Engineer_JR358037": 1798009356,
-      "/job/Japan---Tokyo/Senior-Employee-Recruiter_JR372327": 1798012938
+      "/job/Japan---Tokyo/Senior-Employee-Recruiter_JR372327": 1798012938,
+      "/job/United-Kingdom---London/Account-Solution-Engineer_JR371774": 1798020112
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -9570,7 +9581,8 @@
       "8509730": 1797967362,
       "8505872": 1797995093,
       "8510559": 1798002290,
-      "8500293": 1798013040
+      "8500293": 1798013040,
+      "8511076": 1798020171
     },
     "greenhouse:coinbase": {
       "8173991": 1797288263,
@@ -12531,7 +12543,8 @@
       "a8d42eba-34cf-4188-a5fb-0d73ea1df2cf": 1797959007,
       "985889d2-d7a7-4ca4-9e4c-946d08e14655": 1797966204,
       "9c7ebc37-2613-428a-91ed-2111174414b5": 1797977024,
-      "4ffb5b40-44ea-4a69-80c9-bf015d61c8b9": 1797986038
+      "4ffb5b40-44ea-4a69-80c9-bf015d61c8b9": 1797986038,
+      "e6428257-84ad-46d8-9c20-cf9131c97c91": 1798020190
     },
     "ashby:atlan": {
       "58b2c634-febb-40fa-9ccf-bfd67aabfd63": 1797288272,
@@ -12858,7 +12871,8 @@
       "8450762": 1797626070,
       "8508231": 1797894208,
       "8509000": 1797948300,
-      "8415775": 1797951833
+      "8415775": 1797951833,
+      "8511103": 1798020191
     },
     "greenhouse:sumologic": {
       "8392471": 1797288273,
@@ -15982,7 +15996,9 @@
       "25954990-4d94-4844-afc7-3625c26e61bc": 1797591876,
       "7bf25542-dc8e-4714-80d3-1151fbe72a11": 1797591876,
       "b68184ae-b806-486f-a3a3-d16247ba6df4": 1797635021,
-      "434b64c5-33a1-4062-baf1-31e72cbe7a77": 1797887072
+      "434b64c5-33a1-4062-baf1-31e72cbe7a77": 1797887072,
+      "0e9afd8a-c41f-4959-8504-09fba8f6d628": 1798020241,
+      "a551d8cb-0831-43f8-9d56-6db1a93718a5": 1798020241
     },
     "lever:crypto": {
       "0293d15f-836c-4489-8def-f0946c19ba0d": 1797288280,
@@ -18010,7 +18026,10 @@
       "744000168675879": 1797998670,
       "744000168679526": 1798005911,
       "744000168682069": 1798009529,
-      "744000168687819": 1798013072
+      "744000168687819": 1798013072,
+      "744000168705989": 1798020244,
+      "744000168702172": 1798020244,
+      "744000168700864": 1798020244
     },
     "smartrecruiters:experian": {
       "744000167032789": 1797288283,
@@ -20392,7 +20411,10 @@
       "744000168692768": 1798016603,
       "744000168690841": 1798016603,
       "744000168691768": 1798016603,
-      "744000168689889": 1798016603
+      "744000168689889": 1798016603,
+      "744000168706195": 1798020250,
+      "744000168704849": 1798020250,
+      "744000168703809": 1798020250
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -22854,7 +22876,8 @@
       "/job/Washington---Seattle-Campus/Senior-Software-Development-Engineer_R-111084-1": 1797955609,
       "/job/Canada---Quebec---Montreal/IT-Technical-Support-Tech_R-111217-1": 1797955609,
       "/job/Washington---Seattle-Campus/Sr-Product-Manager--EG-Advertising---Travel-Supply-Campaigns_R-111036": 1797966238,
-      "/job/Washington---Seattle-Campus/Senior-Manager--Payment-Strategy---Planning_R-111496": 1797980675
+      "/job/Washington---Seattle-Campus/Senior-Manager--Payment-Strategy---Planning_R-111496": 1797980675,
+      "/job/Australia---Sydney/Senior-Manager-Government---Corporate-Affairs-ANZ_R-112245": 1798020268
     },
     "workday:postman/careers": {
       "/job/NYC-NY-US/Frontier-AI-Engineer_JR1000136": 1797288308,
@@ -31137,6 +31160,90 @@
         [
           "Recruiters at Salesforce",
           "https://www.linkedin.com/search/results/people/?keywords=Salesforce%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "JPMorgan Chase",
+      "when": "23 Dec, 10:01 AM",
+      "job": {
+        "id": "210818703",
+        "title": "Software Engineer III - Java, AWS",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818703",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20NIT%20Calicut"
+        ],
+        [
+          "Javas at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20java%20India"
+        ],
+        [
+          "Recruiters at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "JPMorgan Chase",
+      "when": "23 Dec, 10:01 AM",
+      "job": {
+        "id": "210819013",
+        "title": "Software Engineer III - Java, AWS",
+        "location": "Hyderabad, Telangana, India | Bengaluru, Karnataka, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819013",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20NIT%20Calicut"
+        ],
+        [
+          "Javas at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20java%20India"
+        ],
+        [
+          "Recruiters at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "JPMorgan Chase",
+      "when": "23 Dec, 10:01 AM",
+      "job": {
+        "id": "210819015",
+        "title": "Lead Software Engineer - Java, AWS",
+        "location": "Hyderabad, Telangana, India | Bengaluru, Karnataka, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819015",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20NIT%20Calicut"
+        ],
+        [
+          "Javas at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20java%20India"
+        ],
+        [
+          "Recruiters at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
         ]
       ]
     }
