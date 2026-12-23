@@ -1732,7 +1732,9 @@
       "210785531": 1798059692,
       "210817122": 1798059692,
       "210819341": 1798059692,
-      "210819342": 1798059692
+      "210819342": 1798059692,
+      "210812298": 1798063288,
+      "210819069": 1798063288
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -4458,7 +4460,8 @@
       "cda1448c-5e9d-4407-9d38-d83019153238": 1797285552,
       "9e57c388-b8e1-47a2-b8ba-bac49213372c": 1797422684,
       "80c2d843-5937-4760-a012-3f7252026b09": 1798048971,
-      "3468f5dc-a0d4-41f4-86cb-f0cb1ef2005b": 1798052513
+      "3468f5dc-a0d4-41f4-86cb-f0cb1ef2005b": 1798052513,
+      "c8573a4c-5716-4821-ad51-5e4017ba0fa4": 1798063459
     },
     "workday:salesforce/External_Career_Site": {
       "/job/Indiana---Indianapolis/Senior-Analyst--Revenue-Recognition_JR370125": 1797288208,
@@ -4893,7 +4896,8 @@
       "/job/Georgia---Atlanta/Partner-Marketing-Sr-Lead---A-C-Co-Marketing_JR371861": 1798052450,
       "/job/Chile---Santiago/Named-Account-Executive_JR372199": 1798056115,
       "/job/Georgia---Atlanta/Product-Marketing-Senior-Manager_JR370459": 1798056115,
-      "/job/Argentina---Buenos-Aires/Territory-Account-Executive---SMB_JR274174": 1798059714
+      "/job/Argentina---Buenos-Aires/Territory-Account-Executive---SMB_JR274174": 1798059714,
+      "/job/California---San-Francisco/VP--Chief-Operating-Officer--Listen-Labs_JR373823": 1798063342
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -15341,7 +15345,10 @@
       "8509668": 1797966206,
       "8509524": 1797966206,
       "8499011": 1798038247,
-      "8495179": 1798048985
+      "8495179": 1798048985,
+      "8501857": 1798063470,
+      "8501851": 1798063470,
+      "8501853": 1798063470
     },
     "greenhouse:chargepoint": {
       "8969193002": 1797288274,
@@ -17641,7 +17648,8 @@
       "0c82062e-e8d5-44dd-9a32-926b05e437d3": 1797973435,
       "a419f833-613c-4530-9c34-bcd578cd27c3": 1798005909,
       "6acf26c2-3d22-42a4-8e32-f39a958673d7": 1798034712,
-      "86b35d0d-8475-4a51-8feb-f07c18251f12": 1798045399
+      "86b35d0d-8475-4a51-8feb-f07c18251f12": 1798045399,
+      "782b0e3d-7ad3-46c9-98e2-d12af7710083": 1798063479
     },
     "ashby:redis": {
       "d6bbd442-7068-478b-9621-2d7d6cc1e7f7": 1797288280,
@@ -18853,7 +18861,8 @@
       "744000168742209": 1798034716,
       "744000168742109": 1798034716,
       "744000168758531": 1798038267,
-      "744000168790270": 1798049025
+      "744000168790270": 1798049025,
+      "744000168812241": 1798063482
     },
     "smartrecruiters:boschgroup": {
       "744000167039714": 1797288285,
@@ -22974,7 +22983,9 @@
       "5518016008": 1797984357,
       "5518005008": 1797984357,
       "5518026008": 1797986066,
-      "5518785008": 1797998679
+      "5518785008": 1797998679,
+      "5519123008": 1798063491,
+      "5519125008": 1798063491
     },
     "workday:zelis/ZelisCareers": {
       "/job/Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797288293,
@@ -23680,7 +23691,11 @@
       "/job/Krakow-Poland/DORA-Governance--Reporting---Resilience-Manager--AVP_R-802609": 1798034531,
       "/job/Chennai-India/Global-Billing-Operations---Emerging-Lead_R-800412": 1798041738,
       "/job/Sydney-Australia/Investments-Support-Lead---Australia--Vice-President--State-Street-Investment-Management_R-802622": 1798041738,
-      "/job/Chennai-India/Global-Billing-Operations---Emerging-Lead_R-800407": 1798041738
+      "/job/Chennai-India/Global-Billing-Operations---Emerging-Lead_R-800407": 1798041738,
+      "/job/Richmond-Virginia/Broker-Dealer-Regional-Consultant---Virginia---Maryland--VP---State-Street-Investment-Management_R-802627": 1798063325,
+      "/job/Burlington-Massachusetts/AVP-Corporate-Counsel_R-802133": 1798063325,
+      "/job/Bangalore-India/Data-Engineer---Oficer_R-801556": 1798063325,
+      "/job/Hyderabad-India/Technical-Consultant--Officer_R-797056": 1798063325
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -23977,7 +23992,13 @@
       "/job/EG---Cairo-Egypt/Manager--Technical-Support_REF090876W": 1798034560,
       "/job/US---Austin-TX/Software-Engineer---Sr-Consultant-Level_REF091784W-1": 1798041770,
       "/job/US---Bellevue-WA/Sr-Director--Software-Engineering_REF091725W": 1798041770,
-      "/job/GB---Cardiff-United-Kingdom/Banking-Operations-Specialist_REF091754W": 1798041770
+      "/job/GB---Cardiff-United-Kingdom/Banking-Operations-Specialist_REF091754W": 1798041770,
+      "/job/US---San-Francisco-CA/Director--Client-Marketing_REF091641W": 1798063362,
+      "/job/US---New-York-NY/Executive-Assistant_REF090290W": 1798063362,
+      "/job/US---Austin-TX/Sr-SW-Engineer_REF092010W": 1798063362,
+      "/job/US---Austin-TX/Sr-Data-SW-Engineer_REF091859W": 1798063362,
+      "/job/US---Austin-TX/Sr-SW-Engineer---DevOps_REF091874W": 1798063362,
+      "/job/US---Foster-City-CA/Vice-President--North-America-Principal-Economist_REF092056W": 1798063362
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -24620,7 +24641,13 @@
       "/job/Tokyo-Tokyo-Japan/A-PS-BD--Presales-Leader_1217064": 1798023833,
       "/job/Sofia-Sofia-Bulgaria/Private-Cloud-Support-Specialist--CSP-_1191562": 1798023833,
       "/job/Chennai-Tamil-Nadu-India/Solutions-Operations-Project-Analyst_1210101-1": 1798034648,
-      "/job/Tokyo-Tokyo-Japan/SEED---_1218855": 1798041854
+      "/job/Tokyo-Tokyo-Japan/SEED---_1218855": 1798041854,
+      "/job/Heredia-Heredia-Costa-Rica/Custom-Project-Manager---Support-Services_1219793": 1798063454,
+      "/job/Mexico-City-Distrito-Federal/GTS-Process-Readiness-Lead_1219687": 1798063454,
+      "/job/Guadalajara-Jalisco/HPE-Networking-Resident-Engineer_1218509": 1798063454,
+      "/job/Tokyo-Tokyo-Japan/Seed-Center-Member_1218856": 1798063454,
+      "/job/Tokyo-Tokyo-Japan/Seed-Center-Member_1218858": 1798063454,
+      "/job/Tokyo-Tokyo-Japan/A-PS-Project-Manager_1199358-5": 1798063454
     },
     "workday:wf/WellsFargoJobs": {
       "/job/LAS-VEGAS-NV/North-Vegas-Valley-Branch-Manager_R-592732": 1797292928,
@@ -26028,7 +26055,95 @@
       "/job/VENICE-FL/Personal-Banker-Venetian-Gateway_R-591310-1": 1798041723,
       "/job/SAN-FRANCISCO-CA/Lead-Strategy---Planning-Consultant_R-594143": 1798041723,
       "/job/BOCA-RATON-FL/Relationship-Banker-Glades-West-Boca-Raton-FL_R-588003": 1798041723,
-      "/job/POWDER-SPRINGS-GA/Personal-Banker-Powder-Springs_R-593996-1": 1798041723
+      "/job/POWDER-SPRINGS-GA/Personal-Banker-Powder-Springs_R-593996-1": 1798041723,
+      "/job/GILBERT-AZ/Personal-Banker---Downtown-Gilbert_R-594226": 1798063308,
+      "/job/MIAMI-FL/Personal-Banker---Bilingual-Spanish-Preferred-Midtown-Miami--FL_R-592796": 1798063308,
+      "/job/SPARKS-NV/Relationship-Banker-Oddie_R-589596": 1798063308,
+      "/job/PHILADELPHIA-PA/Client-Associate_R-593316-1": 1798063308,
+      "/job/SONORA-CA/Personal-Banker-Sonora_R-591927-1": 1798063308,
+      "/job/AUSTIN-TX/Teller-Bilingual-Pleasant-Valley_R-594667": 1798063308,
+      "/job/SIOUX-FALLS-SD/Branch-Manager-Eastern-South-Dakota_R-594502": 1798063308,
+      "/job/SUNNY-ISLES-BEACH-FL/Part-Time-Teller-Sunny-Isle_R-594505": 1798063308,
+      "/job/GRAND-ISLAND-NE/Personal-Banker-Grand-Island-2nd-Street_R-594674": 1798063308,
+      "/job/CHARLOTTE-NC/Analyst--Investment-Banking---Investment-Grade-Syndicated-Loans---Acquisition-Finance_R-593562": 1798063308,
+      "/job/YANKTON-SD/Teller-Part-Time-Yankton-Main_R-593968": 1798063308,
+      "/job/CARSON-CITY-NV/Teller-Carson-City-NV_R-594385": 1798063308,
+      "/job/GREELEY-CO/Personal-Banker-Downtown-Greeley_R-594519": 1798063308,
+      "/job/GARLAND-TX/Personal-Banker-Jupiter---Buckingham_R-594430": 1798063308,
+      "/job/THORNDALE-PA/Personal-Banker-Thorndale_R-586169": 1798063308,
+      "/job/PEMBROKE-PINES-FL/Personal-Banker-Bilingual-Spanish-West-Pembroke-Pines--FL_R-594671": 1798063308,
+      "/job/NEWARK-DE/Personal-Banker-Glasgow_R-592661": 1798063308,
+      "/job/CHARLOTTE-NC/Lead-Product-Manager-Digital---Direct-Investing_R-587802": 1798063308,
+      "/job/HAMBURG-NJ/Personal-Banker-Hamburg_R-591995": 1798063308,
+      "/job/NEW-YORK-NY/Senior-Java-Software-Engineer_R-593378": 1798063308,
+      "/job/SALT-LAKE-CITY-UT/Lead-Commercial-Banking-Relationship-Manager_R-594489": 1798063308,
+      "/job/NEW-YORK-NY/Lead-Specialty-Java-Software-Engineer---Enterprise-Data-Platforms---Data-Marketplace_R-593377": 1798063308,
+      "/job/CARLSBAD-NM/Relationship-Banker-Carlsbad-New-Mexico_R-594670": 1798063308,
+      "/job/SAN-DIEGO-CA/Senior-Premier-Banker---Palm-Promenade_R-593443": 1798063308,
+      "/job/NEENAH-WI/Personal-Banker-Neenah-WI_R-594623": 1798063308,
+      "/job/CHARLOTTE-NC/Lead-Merchant-Product-Sales-Consultant--Government-Banking_R-575375": 1798063308,
+      "/job/CHARLOTTE-NC/Lead-Merchant-Product-Sales-Consultant--Healthcare-Banking_R-592021": 1798063308,
+      "/job/PHILADELPHIA-PA/Teller-Part-Time-Glenwood_R-594373": 1798063308,
+      "/job/RUTHERFORDTON-NC/Personal-Banker-Rutherfordton_R-594394": 1798063308,
+      "/job/WINSTON-SALEM-NC/Sr-Premier-Banker--Thruway-Branch_R-594324": 1798063308,
+      "/job/SALINAS-CA/Relationship-Banker---Valley-Center-Branch_R-594664": 1798063308,
+      "/job/SAN-ANGELO-TX/Teller-Part-Time-San-Angelo-West_R-588706": 1798063308,
+      "/job/MILWAUKEE-WI/Associate-Relationship-Manager_R-594644": 1798063308,
+      "/job/TAGUIG-CITY-00/Operations-Associate-Manager---Payment-Operations--Wire-Investigations-_R-593104": 1798063308,
+      "/job/MIAMI-FL/Personal-Banker-Palmetto-Bay-Miami-FL_R-594576": 1798063308,
+      "/job/CHARLOTTE-NC/Technology-Business-Systems-Consultant---Lockbox_R-582612-1": 1798063308,
+      "/job/LOS-ANGELES-CA/Teller-Part-Time-Los-Angeles-Florence-Avenue_R-594403": 1798063308,
+      "/job/CHARLOTTE-NC/Associate--Corporate-Banking---Industrials-Portfolio-Management_R-591057-1": 1798063308,
+      "/job/ZEPHYR-COVE-NV/Branch-Operations-Coordinator-Round-Hill-Traditional_R-590086": 1798063308,
+      "/job/FORT-WORTH-TX/Associate-Relationship-Manager_R-594607": 1798063308,
+      "/job/NEW-YORK-NY/Associate--Corporate-Banking---Industrials-Portfolio-Management_R-594640": 1798063308,
+      "/job/MCLEAN-VA/Associate-Relationship-Manager_R-594642": 1798063308,
+      "/job/WAYZATA-MN/Senior-Premier-Banker-South-Minneapolis-MN_R-594635": 1798063308,
+      "/job/SAN-DIEGO-CA/Senior-Premier-Banker---Mission-Hills_R-594488": 1798063308,
+      "/job/LAKE-WORTH-FL/Personal-Banker-Lake-Worth_R-593450-1": 1798063308,
+      "/job/BISMARCK-ND/Branch-Manager-Bismarck-Mandan--ND_R-594343": 1798063308,
+      "/job/SANTA-ROSA-CA/Teller-Oakmont_R-590140-1": 1798063308,
+      "/job/ORLANDO-FL/Relationship-Banker-West-Orange-Osceola-FL_R-594637": 1798063308,
+      "/job/DORAL-FL/Teller-Part-Time-Doral-City-Place_R-594387": 1798063308,
+      "/job/CHARLOTTE-NC/Principal-Engineer-Java---Spring-Boot---Microservices---Capital-Markets-Technology_R-592468": 1798063308,
+      "/job/CHARLOTTE-NC/Supplier-Finance-Sales---Portfolio-Onboarding-Specialist_R-582901": 1798063308,
+      "/job/Hyderabad-India/Supply-Chain-Manager_R-588241": 1798063308,
+      "/job/STILLWATER-MN/Senior-Premier-Banker-Stillwater_R-594630": 1798063308,
+      "/job/ISELIN-NJ/Lead-Specialty-Software-Engineer--Fixed-Income-Electronic-Trading-Data-Platform_R-592480": 1798063308,
+      "/job/HOUSTON-TX/Lead-Commercial-Banking-Relationship-Manager_R-592326": 1798063308,
+      "/job/TAMPA-FL/Senior-Business-Banking-Relationship-Manager--LO----Tampa--FL_R-594348": 1798063308,
+      "/job/HOUSTON-TX/Senior-Commercial-Banking-Relationship-Manager_R-592515": 1798063308,
+      "/job/CARROLLTON-GA/Teller-Part-Time-Carrollton_R-593197": 1798063308,
+      "/job/SILVER-SPRING-MD/Personal-Banker---Wheaton_R-594056": 1798063308,
+      "/job/SHELBY-NC/Personal-Banker-Shelby_R-593243": 1798063308,
+      "/job/MANCHESTER-TOWNSHIP-NJ/Branch-Operations-Coordinator-Manchester-Office_R-590075-1": 1798063308,
+      "/job/CHARLOTTE-NC/HR-Service-Delivery-Rep---Escalations_R-590639": 1798063308,
+      "/job/MEDFORD-NJ/Personal-Banker-Universal-Branch-Format-Sharp-s-Run-Plaza_R-593371": 1798063308,
+      "/job/ROCHESTER-MN/Senior-Premier-Banker-Rochester-Northwest_R-594620": 1798063308,
+      "/job/WEST-DES-MOINES-IA/Branch-Manager-Des-Moines-Central-District_R-594619-1": 1798063308,
+      "/job/THE-VILLAGES-FL/Senior-Premier-Banker-Pinellas-Plaza_R-594408": 1798063308,
+      "/job/CHARLOTTE-NC/Personal-Banker-Hovis-Road_R-593878": 1798063308,
+      "/job/HOUSTON-TX/Personal-Banker-Sharpstown_R-593302": 1798063308,
+      "/job/CHARLOTTE-NC/Principal-Engineer-Java---OpenLink-Endur---Commodities-Trading-Technology_R-592466": 1798063308,
+      "/job/GASTONIA-NC/Personal-Banker-New-Hope-Road_R-593160": 1798063308,
+      "/job/HOUSTON-TX/Personal-Banker-Gessner---Braeswood_R-593299-1": 1798063308,
+      "/job/CHARLOTTE-NC/Personal-Banker-Dunn-Commons_R-593238": 1798063308,
+      "/job/HOUSTON-TX/Personal-Banker-West-Oaks_R-593296": 1798063308,
+      "/job/NORCROSS-GA/Teller-Bilingual-Part-Time-GA-Jimmy-Carter-Boulevard-Branch_R-591659": 1798063308,
+      "/job/SAN-ANTONIO-TX/Branch-Operations-Coordinator-Culebra---211--DeNovo_R-594039": 1798063308,
+      "/job/HOUSTON-TX/Personal-Banker-Westchase_R-593294": 1798063308,
+      "/job/SAN-ANTONIO-TX/Personal-Banker-Culebra---211--DeNovo_R-594605": 1798063308,
+      "/job/GLENVIEW-IL/Personal-Banker-Glenview-IL_R-593829-1": 1798063308,
+      "/job/ELMHURST-IL/Personal-Banker-Elmhurst-IL_R-593845-1": 1798063308,
+      "/job/PORTLAND-OR/Teller-Part-Time-Moreland-Sellwood_R-594524": 1798063308,
+      "/job/MADISON-SD/Personal-Banker-Madison_R-594434": 1798063308,
+      "/job/BOULDER-CO/Teller-Part-Time-Boulder-28th-Street_R-594453": 1798063308,
+      "/job/TAGUIG-CITY-00/R-592508-Senior-Commercial-Valuations-Coordinator--Collateral-Support-_R-592509": 1798063308,
+      "/job/CHARLOTTE-NC/Lead-Specialty-Java-Software-Engineer---OpenLink-Endur---Commodities-Trading-Technology_R-592465-1": 1798063308,
+      "/job/RALSTON-NE/Personal-Banker-84th-and-L-Ralston--NE_R-591982": 1798063308,
+      "/job/Hyderabad-India/Lead-Software-Engineer---GenAI--LLM--RAG--Agentic-AI_R-591633": 1798063308,
+      "/job/TAGUIG-CITY-00/Senior-Commercial-Valuations-Coordinator--Collateral-Support-_R-592508": 1798063308,
+      "/job/ISELIN-NJ/Lead-Control-Management-Officer_R-592985-1": 1798063308
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -26257,7 +26372,12 @@
       "/job/Merrimack-NH/Analyst--Loan-Operations_2138009-1": 1798034536,
       "/job/Highland-Park-IL/Wealth-Planner---Highland-Park--IL_2140190": 1798034536,
       "/job/Covington-KY/Senior-FinOps-Associate_2139581": 1798041742,
-      "/job/100-New-Millennium-Way-Bldg-3-Durham-NC/Senior-FinOps-Associate_2139571": 1798041742
+      "/job/100-New-Millennium-Way-Bldg-3-Durham-NC/Senior-FinOps-Associate_2139571": 1798041742,
+      "/job/Chicago-IL/Relationship-Manager---Gold-Coast--IL_2139964": 1798063330,
+      "/job/200-Seaport-Blvd-Boston-MA/Principal-Software-Engineer--Quantitative-Research-and-Investment-Technology_2137760-1": 1798063330,
+      "/job/Jacksonville-FL/Financial-Consultant---Jacksonville--FL_2137637": 1798063330,
+      "/job/Boston-MA/Target-Date-Funds---Portfolio-Manager_2139784": 1798063330,
+      "/job/Boston-MA/Director--HR-Strategic-Programs_2135741": 1798063330
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
@@ -26461,7 +26581,11 @@
       "/job/Zagreb-Croatia/Director--Services-Business-Development_R-296353": 1798034552,
       "/job/OFallon-Missouri/Senior-Software-Engineer_R-289666": 1798041762,
       "/job/London-England-Angel-Lane/Director---Consumer-Credit-Analytics---Global-Product-Manager_R-288651": 1798041762,
-      "/job/London-England-Angel-Lane/Vice-President--Product-Management_R-273006": 1798041762
+      "/job/London-England-Angel-Lane/Vice-President--Product-Management_R-273006": 1798041762,
+      "/job/Purchase-New-York/Manager--Account-Management---Digital-Partnerships---Fintech_R-296476": 1798063350,
+      "/job/Guatemala/Account-Management-Manager_R-294556": 1798063350,
+      "/job/Caracas-Venezuela/Director-PMO-Market-Transformation_R-295969": 1798063350,
+      "/job/Remote---New-York/Director--Account-Management---Digital-Partnerships---Fintech_R-296475": 1798063350
     },
     "workday:paypal/jobs": {
       "/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer---Android_R0139799": 1797292981,
@@ -26679,7 +26803,10 @@
       "/job/Bangalore-Karnataka-India/Software-Engineer_R0139641-1": 1798038138,
       "/job/Tel-Aviv-Tel-Aviv-District-Israel/Bookkeeper_R0139796-1": 1798038138,
       "/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138568": 1798041782,
-      "/job/Bangalore-Karnataka-India/Software-Engineer--Android_R0139456": 1798041782
+      "/job/Bangalore-Karnataka-India/Software-Engineer--Android_R0139456": 1798041782,
+      "/job/Chicago-Illinois-United-States-of-America/Staff-Experience-Researcher_R0139693-1": 1798063374,
+      "/job/Chicago-Illinois-United-States-of-America/Sr-Data-Scientist_R0139877": 1798063374,
+      "/job/Chicago-Illinois-United-States-of-America/Risk-Strategy-Manager---First-Party-Fraud-and-Abuse_R0139876": 1798063374
     },
     "workday:micron/External": {
       "/job/Hsinchu-Taiwan/Staff-ASIC-Product-Engineer_JR119958": 1797293000,
@@ -27242,7 +27369,16 @@
       "/job/Manassas-VA----Fab-6/Fab-Equipment-Maint-Technician_JR119800-1": 1798034591,
       "/job/Jalisco-Mexico/Product-Applications-Engineer_JR121171": 1798041798,
       "/job/Jalisco-Mexico/Staff-DRAM-Semiconductor-Design-Engineer_JR110633": 1798041798,
-      "/job/Jalisco-Mexico/OPC-Production-Engineer_JR107628": 1798041798
+      "/job/Jalisco-Mexico/OPC-Production-Engineer_JR107628": 1798041798,
+      "/job/Boise-ID---Main-Site/Engineer--Advanced-Packaging-Development---Design-Enablement---Layout_JR119541-1": 1798063393,
+      "/job/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333": 1798063393,
+      "/job/Manassas-VA----Fab-6/New-College-Grad---Thin-Films-Fab-Equipment-Engineer_JR121629": 1798063393,
+      "/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017": 1798063393,
+      "/job/Richardson-TX/Systems-Software-Engineer_JR113846": 1798063393,
+      "/job/Boise-ID---ID1/New-College-Grad---PCVD-Process-Engineer_JR121680": 1798063393,
+      "/job/Boise-ID---Main-Site/Engineering-Execution-Manager--EEM-_JR121480": 1798063393,
+      "/job/Manassas-VA----Fab-6/Equipment-Maintenance-Technician_JR121460": 1798063393,
+      "/job/Boise-ID---ID1/CMP-Process-Engineer_JR115196-1": 1798063393
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -27647,7 +27783,21 @@
       "/job/Iceland---Reykjavk/Principal-Scientist---Proteomics-Analysis_R-265542": 1798025506,
       "/job/US---California---Los-Angeles/Account-Manager-Specialty-Account-Manager---TAVNEOS--Rare-Disease----Riverside--CA_R-264671": 1798034624,
       "/job/US---Ohio---New-Albany/Sr-Associate-Manufacturing---Line-Lead--12hr-PM-_R-265312": 1798041830,
-      "/job/US---Colorado---Denver/Specialty-Representative-Senior-Specialty-Representative---Bone-Health---Denver-NE--CO_R-265413": 1798041830
+      "/job/US---Colorado---Denver/Specialty-Representative-Senior-Specialty-Representative---Bone-Health---Denver-NE--CO_R-265413": 1798041830,
+      "/job/US---North-Carolina---Holly-Springs/Maintenance-Technician---Utilities---Day-Shift_R-261130": 1798063430,
+      "/job/US---Puerto-Rico---Juncos/Sr-Associate-Manufacturing-System---Packaging_R-264620": 1798063430,
+      "/job/US---California---Thousand-Oaks/Commercial-Master-Data-Management--Senior-Manager_R-261457": 1798063430,
+      "/job/US---California---Thousand-Oaks/Process-Development-Principal-Scientist---Pre-Pivotal-Drug-Product_R-265319": 1798063430,
+      "/job/US---Missouri---Kansas-City/Specialty-Sr-Specialty-Representative-Dermatology-Springfield--MO_R-265459": 1798063430,
+      "/job/US---Alabama---Birmingham/Senior-Specialty-Representative---Dermatology---Birmingham--AL_R-265306": 1798063430,
+      "/job/Canada---Ontario/Account-Development-Representative--Rare-Disease---Ontario_R-265287-1": 1798063430,
+      "/job/US---Florida---Gainesville/Specialty-Senior-Representative--Dermatology--Gainesville_R-265495": 1798063430,
+      "/job/Canada---Quebec/Gestionnaire-de-dveloppement-de-comptes--Maladies-rares---Qubec_R-265286-1": 1798063430,
+      "/job/US---New-Mexico---Albuquerque/Specialty-Representative-Senior-Specialty-Representative---Bone-Health---Albuquerque--NM_R-265414": 1798063430,
+      "/job/Canada---Ontario/Account-Development-Manager--Rare-Disease_R-265285-1": 1798063430,
+      "/job/Canada---Mississauga/Senior-Marketing-Manager--Rare-Disease_R-265284-1": 1798063430,
+      "/job/Canada---Alberta/Account-Development-Representative--General-Medicine--Calgary--Southern-Alberta-_R-265415-1": 1798063430,
+      "/job/US---Ohio---New-Albany/Senior-Manufacturing-Process-Technician--12-hour-shifts-6am-6pm-_R-215518": 1798063430
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
@@ -31826,6 +31976,87 @@
         [
           "Recruiters at Model N",
           "https://www.linkedin.com/search/results/people/?keywords=Model%20N%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Wells Fargo",
+      "when": "23 Dec, 10:01 PM",
+      "job": {
+        "id": "/job/CHARLOTTE-NC/Principal-Engineer-Java---OpenLink-Endur---Commodities-Trading-Technology_R-592466",
+        "title": "Principal Engineer Java | OpenLink Endur | Commodities Trading Technology",
+        "location": "2 Locations",
+        "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/CHARLOTTE-NC/Principal-Engineer-Java---OpenLink-Endur---Commodities-Trading-Technology_R-592466",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Wells Fargo",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20java%20India"
+        ],
+        [
+          "Recruiters at Wells Fargo",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Wells Fargo",
+      "when": "23 Dec, 10:01 PM",
+      "job": {
+        "id": "/job/CHARLOTTE-NC/Lead-Specialty-Java-Software-Engineer---OpenLink-Endur---Commodities-Trading-Technology_R-592465-1",
+        "title": "Lead Specialty Java Software Engineer | OpenLink Endur | Commodities Trading Technology",
+        "location": "2 Locations",
+        "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/CHARLOTTE-NC/Lead-Specialty-Java-Software-Engineer---OpenLink-Endur---Commodities-Trading-Technology_R-592465-1",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Wells Fargo",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20java%20India"
+        ],
+        [
+          "Recruiters at Wells Fargo",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Wells Fargo",
+      "when": "23 Dec, 10:01 PM",
+      "job": {
+        "id": "/job/Hyderabad-India/Lead-Software-Engineer---GenAI--LLM--RAG--Agentic-AI_R-591633",
+        "title": "Lead Software Engineer - Data Scientist | End-to-End Model Operationalization",
+        "location": "Hyderabad, India",
+        "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---GenAI--LLM--RAG--Agentic-AI_R-591633",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Wells Fargo",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20java%20India"
+        ],
+        [
+          "Recruiters at Wells Fargo",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20recruiter%20India"
         ]
       ]
     }
