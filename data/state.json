@@ -1692,7 +1692,19 @@
       "210818371": 1798045299,
       "210819108": 1798045299,
       "210819757": 1798045299,
-      "210819759": 1798045299
+      "210819759": 1798045299,
+      "210773684": 1798048891,
+      "210782057": 1798048891,
+      "210782523": 1798048891,
+      "210796216": 1798048891,
+      "210814521": 1798048891,
+      "210815992": 1798048891,
+      "210817577": 1798048891,
+      "210819333": 1798048891,
+      "210819639": 1798048891,
+      "210819741": 1798048891,
+      "210819778": 1798048891,
+      "210819788": 1798048891
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2524,7 +2536,9 @@
       "355094": 1798038098,
       "355095": 1798038098,
       "350946": 1798041726,
-      "354594": 1798045302
+      "354594": 1798045302,
+      "352279": 1798048902,
+      "354950": 1798048902
     },
     "amazon": {
       "10628172": 1797285549,
@@ -3132,7 +3146,8 @@
       "10632932": 1798034522,
       "10636304": 1798038102,
       "10636597": 1798041729,
-      "10636666": 1798045305
+      "10636666": 1798045305,
+      "10632612": 1798048905
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -3474,7 +3489,15 @@
       "8207947003": 1797486956,
       "8236942003": 1797570302,
       "8225341003": 1797912235,
-      "8235853003": 1797973404
+      "8235853003": 1797973404,
+      "8235857003": 1798048970,
+      "8235870003": 1798048970,
+      "8235869003": 1798048970,
+      "8235859003": 1798048970,
+      "8235858003": 1798048970,
+      "8235856003": 1798048970,
+      "8235855003": 1798048970,
+      "8235854003": 1798048970
     },
     "lever:veeva": {
       "9ac55b31-df46-4acb-b305-2c0b7ed56027": 1797285551,
@@ -4386,7 +4409,8 @@
       "3cf1f96f-7dc0-4108-8a7c-e60fc946be44": 1797285552,
       "3f73fb84-43c4-4801-8aff-2e7c99cc5698": 1797285552,
       "cda1448c-5e9d-4407-9d38-d83019153238": 1797285552,
-      "9e57c388-b8e1-47a2-b8ba-bac49213372c": 1797422684
+      "9e57c388-b8e1-47a2-b8ba-bac49213372c": 1797422684,
+      "80c2d843-5937-4760-a012-3f7252026b09": 1798048971
     },
     "workday:salesforce/External_Career_Site": {
       "/job/Indiana---Indianapolis/Senior-Analyst--Revenue-Recognition_JR370125": 1797288208,
@@ -4813,7 +4837,11 @@
       "/job/Ireland---Dublin/Senior-Art-Director_JR363175": 1798041754,
       "/job/Mexico---Mexico-City/Named-Account-Executive---Non-profit_JR368256": 1798041754,
       "/job/Mexico---Mexico-City/Named-Account-Executive_JR368258": 1798041754,
-      "/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR365307-1": 1798041754
+      "/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR365307-1": 1798041754,
+      "/job/Virginia---Mclean/AVP-Sales--Data-Foundations----US-Federal_JR371884": 1798048922,
+      "/job/Virginia---Mclean/AVP-Sales--Data-Foundations----State--Local---Canada_JR371883": 1798048922,
+      "/job/Mexico---Mexico-City/Cloud-Account-Executive_JR371420": 1798048922,
+      "/job/New-York---New-York/Enterprise-Account-Executive---Listen-Labs_JR373810": 1798048922
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -10252,7 +10280,8 @@
       "8486849": 1798030995,
       "8486960": 1798034686,
       "8486855": 1798034686,
-      "8486962": 1798034686
+      "8486962": 1798034686,
+      "8335356": 1798048974
     },
     "greenhouse:druva": {
       "7727374002": 1797288263,
@@ -11088,7 +11117,8 @@
       "8506653": 1797980604,
       "8348606": 1798002290,
       "8501492": 1798041860,
-      "8470904": 1798045373
+      "8470904": 1798045373,
+      "8404665": 1798048975
     },
     "lever:palantir": {
       "6ed76ce8-4156-4b60-b120-403538bd66cd": 1797288266,
@@ -12694,7 +12724,8 @@
       "4ffb5b40-44ea-4a69-80c9-bf015d61c8b9": 1797986038,
       "e6428257-84ad-46d8-9c20-cf9131c97c91": 1798020190,
       "bc8d96ce-77fe-43df-8a40-312dd9de0300": 1798023894,
-      "6e9ec91b-2502-432a-a9e5-8949b5fbc374": 1798038245
+      "6e9ec91b-2502-432a-a9e5-8949b5fbc374": 1798038245,
+      "3aa4159f-3132-416d-b46c-9e8a198c3810": 1798048982
     },
     "ashby:atlan": {
       "58b2c634-febb-40fa-9ccf-bfd67aabfd63": 1797288272,
@@ -14487,7 +14518,8 @@
       "8499580": 1797626071,
       "8505979": 1797948302,
       "8509154": 1797962752,
-      "8509640": 1797973418
+      "8509640": 1797973418,
+      "8511686": 1798048985
     },
     "greenhouse:vonage": {
       "8963584002": 1797288273,
@@ -15238,7 +15270,8 @@
       "8383535": 1797959010,
       "8509668": 1797966206,
       "8509524": 1797966206,
-      "8499011": 1798038247
+      "8499011": 1798038247,
+      "8495179": 1798048985
     },
     "greenhouse:chargepoint": {
       "8969193002": 1797288274,
@@ -18748,7 +18781,8 @@
       "744000168751039": 1798034716,
       "744000168742209": 1798034716,
       "744000168742109": 1798034716,
-      "744000168758531": 1798038267
+      "744000168758531": 1798038267,
+      "744000168790270": 1798049025
     },
     "smartrecruiters:boschgroup": {
       "744000167039714": 1797288285,
@@ -20612,7 +20646,9 @@
       "744000168778819": 1798041904,
       "744000168768899": 1798041904,
       "744000168786253": 1798045409,
-      "744000168786839": 1798045409
+      "744000168786839": 1798045409,
+      "744000168793089": 1798049028,
+      "744000168793029": 1798049028
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -21622,7 +21658,8 @@
       "744000168569666": 1797959033,
       "744000168605885": 1797969912,
       "744000168610169": 1797973444,
-      "744000168685959": 1798013084
+      "744000168685959": 1798013084,
+      "744000168790995": 1798049032
     },
     "smartrecruiters:westerndigital": {
       "744000167043889": 1797288288,
@@ -22053,7 +22090,8 @@
       "744000168625309": 1797977049,
       "744000168654587": 1797991569,
       "744000168678599": 1798002321,
-      "744000168682949": 1798009537
+      "744000168682949": 1798009537,
+      "744000168792269": 1798049033
     },
     "greenhouse:anthropic": {
       "5456619008": 1797288288,
@@ -22890,7 +22928,8 @@
       "/job/US-MA-Boston/VP--Product-Marketing--Payments_JR112160": 1797887090,
       "/job/India-Hyderabad/UAT-Analyst_JR112166": 1797915882,
       "/job/US-MA-Boston/Senior-Director--Payment-Integrity-Concept---Ideation_JR112162": 1797959039,
-      "/job/US-CA-Remote/Software-Engineer_JR112147": 1797973450
+      "/job/US-CA-Remote/Software-Engineer_JR112147": 1797973450,
+      "/job/US-GA-Atlanta/Workday-Financials-Senior-Manager_JR111900-1": 1798049038
     },
     "workday:walmart/WalmartExternal": {
       "/job/USA-MO-KANSAS-CITY-06247-SAMS-CLUB/Tire---Battery-Technician---Automotive_R-2738808": 1797288298,
@@ -22971,7 +23010,9 @@
       "/job/Dumas-TX/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex--Management_R-2744242": 1797879833,
       "/job/USA-MO-MONETT-00048-WM-SUPERCENTER/Pharmacy-Manager_R-2571780": 1797883479,
       "/job/Saint-Charles-MO/XMLNAME--USA--Personal-Shopper-Lead---Sam-s_R-2745171": 1797959044,
-      "/job/CAN-ON-THUNDER-BAY-01166-WM-SUPERCENTER/XMLNAME--CAN--Pharmacy-Assistant-Part-Time_R-2745444": 1797984366
+      "/job/CAN-ON-THUNDER-BAY-01166-WM-SUPERCENTER/XMLNAME--CAN--Pharmacy-Assistant-Part-Time_R-2745444": 1797984366,
+      "/job/Zephyrhills-FL/XMLNAME--USA--Overnight-Stocking-Coach-near-Tampa--FL_R-2746004-1": 1798049044,
+      "/job/USA-CA-CITRUS-HEIGHTS-04799-SAMS-CLUB/XMLNAME--USA--Member-Specialist_R-2746001": 1798049044
     },
     "workday:expedia/search": {
       "/job/Washington---Seattle-Campus/Software-Development-Engineer-II---Marketplace-Technology_R-111891": 1797288304,
@@ -23082,7 +23123,8 @@
       "/job/Canada---Quebec---Montreal/IT-Technical-Support-Tech_R-111217-1": 1797955609,
       "/job/Washington---Seattle-Campus/Sr-Product-Manager--EG-Advertising---Travel-Supply-Campaigns_R-111036": 1797966238,
       "/job/Washington---Seattle-Campus/Senior-Manager--Payment-Strategy---Planning_R-111496": 1797980675,
-      "/job/Australia---Sydney/Senior-Manager-Government---Corporate-Affairs-ANZ_R-112245": 1798020268
+      "/job/Australia---Sydney/Senior-Manager-Government---Corporate-Affairs-ANZ_R-112245": 1798020268,
+      "/job/Washington---Seattle-Campus/Senior-Marketing-Finance-Manager_R-111499": 1798049046
     },
     "workday:postman/careers": {
       "/job/NYC-NY-US/Frontier-AI-Engineer_JR1000136": 1797288308,
@@ -31676,6 +31718,34 @@
         [
           "Recruiters at GitLab",
           "https://www.linkedin.com/search/results/people/?keywords=GitLab%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Model N",
+      "when": "23 Dec, 06:02 PM",
+      "job": {
+        "id": "80c2d843-5937-4760-a012-3f7252026b09",
+        "title": "Principal Software Engineer I",
+        "location": "Remote, US",
+        "url": "https://jobs.lever.co/modeln/80c2d843-5937-4760-a012-3f7252026b09",
+        "age_h": 0.3152247397222222,
+        "precision": "time",
+        "text": null,
+        "min_years": 8
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Model%20N%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Model N",
+          "https://www.linkedin.com/search/results/people/?keywords=Model%20N%20java%20India"
+        ],
+        [
+          "Recruiters at Model N",
+          "https://www.linkedin.com/search/results/people/?keywords=Model%20N%20recruiter%20India"
         ]
       ]
     }
