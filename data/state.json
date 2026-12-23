@@ -1652,7 +1652,17 @@
       "210818125": 1798030896,
       "210818191": 1798030896,
       "210818794": 1798030896,
-      "210819010": 1798030896
+      "210819010": 1798030896,
+      "210800890": 1798034499,
+      "210816908": 1798034499,
+      "210819063": 1798034499,
+      "210819065": 1798034499,
+      "210819077": 1798034499,
+      "210819236": 1798034499,
+      "210819288": 1798034499,
+      "210819477": 1798034499,
+      "210819506": 1798034499,
+      "210819521": 1798034499
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -3077,7 +3087,9 @@
       "10635003": 1798016503,
       "10636331": 1798016503,
       "10636423": 1798020099,
-      "10636445": 1798025413
+      "10636445": 1798025413,
+      "10636525": 1798034522,
+      "10632932": 1798034522
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -3154,7 +3166,8 @@
       "118668749489218246": 1798012917,
       "88935756050899654": 1798016503,
       "120522526093648582": 1798023721,
-      "143199403660714694": 1798030903
+      "143199403660714694": 1798030903,
+      "137868421533442758": 1798034523
     },
     "greenhouse:highradius": {
       "6542907003": 1797285550,
@@ -4739,7 +4752,8 @@
       "/job/Germany---Frankfurt/Account-Executive---Mid-Market---Germany_JR373789": 1798025434,
       "/job/Germany---Munich/Account-Executive--New-Business----Data-Foundation--MuleSoft---Informatica_JR373792": 1798030916,
       "/job/Israel---Tel-Aviv/Senior-Offensive-Security-Researcher_JR373408": 1798030916,
-      "/job/Japan---Tokyo/Industry-Advisor_JR373434": 1798030916
+      "/job/Japan---Tokyo/Industry-Advisor_JR373434": 1798030916,
+      "/job/Germany---Berlin/Senior-Recruiter_JR373437": 1798034544
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -4881,7 +4895,8 @@
       "/job/DallasFt-Worth-TX/Financial-Advisor_183277": 1797984235,
       "/job/Malvern-PA/Relationship-Manager--Wealth-Management_183495": 1797984235,
       "/job/Hyderabad-India/Application-Engineer---II-PI-Tech-Invest---Trade-Enablement-India-Team_179075": 1798025482,
-      "/job/Hyderabad-India/Application-Engineer---III_182618": 1798027391
+      "/job/Hyderabad-India/Application-Engineer---III_182618": 1798027391,
+      "/job/Malvern-PA/Investment-Strategy-Analyst_184713-1": 1798034600
     },
     "greenhouse:arcesiumllc": {
       "5257251007": 1797288262,
@@ -7431,7 +7446,8 @@
       "8487669": 1798025547,
       "8511228": 1798030994,
       "8511249": 1798030994,
-      "8501248": 1798030994
+      "8501248": 1798030994,
+      "8507425": 1798034685
     },
     "greenhouse:elastic": {
       "7768040": 1797288262,
@@ -9279,7 +9295,8 @@
       "8393233": 1797288263,
       "8354828": 1797318262,
       "7270099": 1797483785,
-      "8493823": 1797861807
+      "8493823": 1797861807,
+      "8484654": 1798034686
     },
     "greenhouse:agoda": {
       "8129477": 1797288263,
@@ -10162,7 +10179,10 @@
       "8382781": 1797973407,
       "8507498": 1797977008,
       "8486852": 1798023874,
-      "8486849": 1798030995
+      "8486849": 1798030995,
+      "8486960": 1798034686,
+      "8486855": 1798034686,
+      "8486962": 1798034686
     },
     "greenhouse:druva": {
       "7727374002": 1797288263,
@@ -12927,7 +12947,8 @@
       "8508231": 1797894208,
       "8509000": 1797948300,
       "8415775": 1797951833,
-      "8511103": 1798020191
+      "8511103": 1798020191,
+      "8511324": 1798034696
     },
     "greenhouse:sumologic": {
       "8392471": 1797288273,
@@ -17423,7 +17444,8 @@
       "44bea54b-dcf0-4176-85c6-29e739c711f3": 1797962763,
       "e790b9d0-4ce3-4d99-9070-a93a40a8cd72": 1797973435,
       "0c82062e-e8d5-44dd-9a32-926b05e437d3": 1797973435,
-      "a419f833-613c-4530-9c34-bcd578cd27c3": 1798005909
+      "a419f833-613c-4530-9c34-bcd578cd27c3": 1798005909,
+      "6acf26c2-3d22-42a4-8e32-f39a958673d7": 1798034712
     },
     "ashby:redis": {
       "d6bbd442-7068-478b-9621-2d7d6cc1e7f7": 1797288280,
@@ -18629,7 +18651,10 @@
       "744000168523223": 1797948337,
       "744000168639009": 1797987826,
       "744000168640495": 1797991562,
-      "744000168678790": 1798005913
+      "744000168678790": 1798005913,
+      "744000168751039": 1798034716,
+      "744000168742209": 1798034716,
+      "744000168742109": 1798034716
     },
     "smartrecruiters:boschgroup": {
       "744000167039714": 1797288285,
@@ -21225,7 +21250,8 @@
       "744000168687409": 1798013082,
       "744000168711100": 1798023910,
       "744000168727249": 1798027472,
-      "744000168735639": 1798031032
+      "744000168735639": 1798031032,
+      "744000168744399": 1798034722
     },
     "smartrecruiters:valuelabs": {
       "111917501": 1797288286
@@ -23419,7 +23445,15 @@
       "/job/Tokyo-Japan/Transfer-Agency--Officer_R-802616": 1798023729,
       "/job/Bangalore-India/Business-Risk-Management---Central-Testing---Emerging-Lead_R-800790": 1798025422,
       "/job/Coimbatore-India/Middle-Office---Senior-Associate_R-801486": 1798027331,
-      "/job/Coimbatore-India/Middle-Office---Senior-Associate_R-801487": 1798027331
+      "/job/Coimbatore-India/Middle-Office---Senior-Associate_R-801487": 1798027331,
+      "/job/Krakow-Poland/Fund-Expense-Oversight-Officer--State-Street-Investment-Management_R-802620": 1798034531,
+      "/job/Dublin-2-Ireland/Security-Content-Engineer---Vice-President_R-799601": 1798034531,
+      "/job/Boston-Massachusetts/Business-Manager--Alpha-Service-Delivery_R-802621": 1798034531,
+      "/job/Coimbatore-India/Middle-Office--Officer_R-796349": 1798034531,
+      "/job/Coimbatore-India/Middle-Office--Officer_R-796345": 1798034531,
+      "/job/Krakow-Poland/Onboarding-and-Conversions-Lead--Vice-President_R-802618-1": 1798034531,
+      "/job/Frankfurt-Germany/Systems-Operations---Admin--Off_R-801863": 1798034531,
+      "/job/Krakow-Poland/DORA-Governance--Reporting---Resilience-Manager--AVP_R-802609": 1798034531
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -23711,7 +23745,9 @@
       "/job/US---San-Francisco-CA/Sr-Consultant--Client-Success_REF088772W-1": 1798002181,
       "/job/IN---Bengaluru-India/Sr-Product-Manager_REF092025W": 1798009384,
       "/job/GB---London-United-Kingdom/Director--Risk-Business-Partner--BioCatch-_REF091610W": 1798023757,
-      "/job/PH---Makati-Philippines/Director--Forward-Deployed-Engineer_REF092080W": 1798023757
+      "/job/PH---Makati-Philippines/Director--Forward-Deployed-Engineer_REF092080W": 1798023757,
+      "/job/IN---Bengaluru-India/Technical-Client-Support-Analyst_REF092058W-2": 1798034560,
+      "/job/EG---Cairo-Egypt/Manager--Technical-Support_REF090876W": 1798034560
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -23818,7 +23854,8 @@
       "/job/India-GCC-Puppalaguda-Village/Staff-Engineer---Infrastructure_R2628223": 1797930204,
       "/job/Hartford-CT/Assistant-Director-TPA-Claim-Oversight--Quality-Audit-and-Compliance--for-all-lines-except-WC-_R2628149": 1797958972,
       "/job/Hartford-CT/Captives-Senior-Executive-Underwriter_R2627972": 1797958972,
-      "/job/Brea-CA/California-Litigation-Paralegal_R2628210": 1797969827
+      "/job/Brea-CA/California-Litigation-Paralegal_R2628210": 1797969827,
+      "/job/London-UK/Application-Developer_R2627427": 1798034612
     },
     "workday:jda/JDA_Careers": {
       "/job/Monterrey/Sr-Support-Engineer-1---WMS_263138": 1797289375,
@@ -24349,7 +24386,8 @@
       "/job/Istanbul-stanbul-Turkey/Business-Unit-Support-Specialist-----Engelli-Kadrosu-Belonging-to-disabled-categories-under-Turkish-Law---Labor-Act-no-4857--_1219270": 1798023833,
       "/job/Bengaluru-Karntaka-India/Distinguished-Technologist--AI-Architecture---Engineering_1220056": 1798023833,
       "/job/Tokyo-Tokyo-Japan/A-PS-BD--Presales-Leader_1217064": 1798023833,
-      "/job/Sofia-Sofia-Bulgaria/Private-Cloud-Support-Specialist--CSP-_1191562": 1798023833
+      "/job/Sofia-Sofia-Bulgaria/Private-Cloud-Support-Specialist--CSP-_1191562": 1798023833,
+      "/job/Chennai-Tamil-Nadu-India/Solutions-Operations-Project-Analyst_1210101-1": 1798034648
     },
     "workday:wf/WellsFargoJobs": {
       "/job/LAS-VEGAS-NV/North-Vegas-Valley-Branch-Manager_R-592732": 1797292928,
@@ -25717,7 +25755,19 @@
       "/job/Bengaluru-India/Model-Governance-Senior-Manager_R-593481-2": 1798023715,
       "/job/Hyderabad-India/Associate-Fraud---Claims-Operations-Representative_R-593788": 1798023715,
       "/job/Hyderabad-India/Content-Design-Associate_R-588485-1": 1798025407,
-      "/job/Hyderabad-India/Senior-Sourcing-Coordinator--Quality-Assurance-_R-588240": 1798025407
+      "/job/Hyderabad-India/Senior-Sourcing-Coordinator--Quality-Assurance-_R-588240": 1798025407,
+      "/job/LENOIR-NC/Teller-North-Mountain-District_R-594566": 1798034516,
+      "/job/TOWSON-MD/Personal-Banker-York-Fairmount-Branch_R-578904": 1798034516,
+      "/job/SPRING-TX/Relationship-Banker-Northwest-Houston_R-594486": 1798034516,
+      "/job/BALTIMORE-MD/Personal-Banker-Merritt-Point-Branch_R-591549": 1798034516,
+      "/job/SUMTER-SC/Branch-Manager-Capital-City-District-Sumter-SC_R-594111": 1798034516,
+      "/job/Hyderabad-India/Technology-Business-Systems-Consultant_R-561055-1": 1798034516,
+      "/job/NEW-YORK-NY/Personal-Banker-Universal-Branch-Format-Madison---55th-St_R-578401-1": 1798034516,
+      "/job/UNION-CITY-NJ/Personal-Banker---Union-City-7th-Street-Branch_R-592247": 1798034516,
+      "/job/Bengaluru-India/Lead-Data-Management-Analyst_R-594041-1": 1798034516,
+      "/job/Hyderabad-India/Associate-Loan-servicing-representative_R-593034": 1798034516,
+      "/job/Hyderabad-India/associate-loan-servicing-representative_R-593682": 1798034516,
+      "/job/Bengaluru-India/Institutional-Investment-Operations-Representative_R-581861": 1798034516
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -25942,7 +25992,9 @@
       "/job/New-York-NY/Associate_2133540-1": 1797984147,
       "/job/Westlake-TX/Senior-Director--Client-Service-Manager_2139230": 1797984147,
       "/job/Bangalore-Karnataka/Software-Engineer_2138587-2": 1798027335,
-      "/job/Bangalore-Karnataka/Data-Engineer_2139971": 1798027335
+      "/job/Bangalore-Karnataka/Data-Engineer_2139971": 1798027335,
+      "/job/Merrimack-NH/Analyst--Loan-Operations_2138009-1": 1798034536,
+      "/job/Highland-Park-IL/Wealth-Planner---Highland-Park--IL_2140190": 1798034536
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
@@ -26142,7 +26194,8 @@
       "/job/Waterloo-Belgium/Senior-Specialist--Pricing-Excellence-2_R-290219": 1798023750,
       "/job/Lisbon-Portugal/Specialist--Product-Management-2_R-287376": 1798023750,
       "/job/Pune-India/Specialist--Legal-Services_R-294633": 1798023750,
-      "/job/Pune-India/Senior-Accountant--Statutory-Centre-of-Excellence-_R-295936": 1798025442
+      "/job/Pune-India/Senior-Accountant--Statutory-Centre-of-Excellence-_R-295936": 1798025442,
+      "/job/Zagreb-Croatia/Director--Services-Business-Development_R-296353": 1798034552
     },
     "workday:paypal/jobs": {
       "/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer---Android_R0139799": 1797292981,
@@ -26354,7 +26407,9 @@
       "/job/Tokyo-Tokyo-Prefecture-Japan/Sr-Manager--Japan-MLRO-Compliance_R0139574": 1798005798,
       "/job/Paris-France/Account-Representative--SMB_R0137452": 1798012962,
       "/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139717-1": 1798023766,
-      "/job/National-Capital-Region-Manila-Philippines-Virtual/Lead-Representative--Customer-Care_R0139935": 1798023766
+      "/job/National-Capital-Region-Manila-Philippines-Virtual/Lead-Representative--Customer-Care_R0139935": 1798023766,
+      "/job/Bangalore-Karnataka-India/Software-Engineer--Back-End_R0139596": 1798034575,
+      "/job/Bangalore-Karnataka-India/Senior-Software-Engineer----Backend_R0139602": 1798034575
     },
     "workday:micron/External": {
       "/job/Hsinchu-Taiwan/Staff-ASIC-Product-Engineer_JR119958": 1797293000,
@@ -26911,7 +26966,10 @@
       "/job/Penang-Malaysia---Grande/Quality-Supervisor_JR120735": 1798023781,
       "/job/Fab-10A-Singapore/Senior---Staff---Principal-Engineer--GMEE-Fab-PEE_JR121661": 1798023781,
       "/job/Hiroshima---Fab-15-Japan/ENGINEER--TSE-PROBE-INTEGRATION_JR117989": 1798023781,
-      "/job/Sanand---303A---ATSSDMOD-India/Automation-Technician_JR114884": 1798025473
+      "/job/Sanand---303A---ATSSDMOD-India/Automation-Technician_JR114884": 1798025473,
+      "/job/Boise-ID---ID1/RDA-Metrology-Equipment-Maintenance-Technician_JR121483": 1798034591,
+      "/job/Manassas-VA----Fab-6/Equipment-Engineer_JR120090": 1798034591,
+      "/job/Manassas-VA----Fab-6/Fab-Equipment-Maint-Technician_JR119800-1": 1798034591
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -27313,7 +27371,8 @@
       "/job/China---Nanning/Biopharmaceutical-Rep-Liuzhou_R-256176": 1798013006,
       "/job/India---Hyderabad/Associate-Human-Resources_R-264309": 1798023809,
       "/job/India---Hyderabad/Associate---Talent-Lifecycle-Delivery-Services_R-264850": 1798023809,
-      "/job/Iceland---Reykjavk/Principal-Scientist---Proteomics-Analysis_R-265542": 1798025506
+      "/job/Iceland---Reykjavk/Principal-Scientist---Proteomics-Analysis_R-265542": 1798025506,
+      "/job/US---California---Los-Angeles/Account-Manager-Specialty-Account-Manager---TAVNEOS--Rare-Disease----Riverside--CA_R-264671": 1798034624
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
@@ -27492,6 +27551,11 @@
       "y": 7,
       "loc": "India - Bangalore | India - Hyderabad",
       "t": 1798005757
+    },
+    "workday:paypal/jobs|/job/Bangalore-Karnataka-India/Software-Engineer--Back-End_R0139596": {
+      "y": 1,
+      "loc": "Bangalore, Karnataka, India | Chennai, Tamil Nadu, India",
+      "t": 1798034571
     }
   },
   "alerts": [
@@ -31390,6 +31454,33 @@
         [
           "Recruiters at JPMorgan Chase",
           "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "PayPal",
+      "when": "23 Dec, 02:02 PM",
+      "job": {
+        "id": "/job/Bangalore-Karnataka-India/Senior-Software-Engineer----Backend_R0139602",
+        "title": "Senior Software Engineer -  Backend",
+        "location": "2 Locations",
+        "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer----Backend_R0139602",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=PayPal%20NIT%20Calicut"
+        ],
+        [
+          "Javas at PayPal",
+          "https://www.linkedin.com/search/results/people/?keywords=PayPal%20java%20India"
+        ],
+        [
+          "Recruiters at PayPal",
+          "https://www.linkedin.com/search/results/people/?keywords=PayPal%20recruiter%20India"
         ]
       ]
     }
