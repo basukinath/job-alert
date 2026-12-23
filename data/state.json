@@ -1610,7 +1610,9 @@
       "210818629": 1797987688,
       "210818837": 1797987688,
       "210818847": 1797987688,
-      "210818916": 1797987688
+      "210818916": 1797987688,
+      "210819021": 1797994900,
+      "210819026": 1797994900
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2406,7 +2408,13 @@
       "355208": 1797984123,
       "355217": 1797984123,
       "355225": 1797984123,
-      "354981": 1797984123
+      "354981": 1797984123,
+      "342835": 1797994919,
+      "355009": 1797994919,
+      "355004": 1797994919,
+      "355270": 1797994919,
+      "355180": 1797994919,
+      "354968": 1797994919
     },
     "amazon": {
       "10628172": 1797285549,
@@ -7316,7 +7324,8 @@
       "8326871": 1797937459,
       "8306658": 1797937459,
       "8446166": 1797977007,
-      "8446170": 1797977007
+      "8446170": 1797977007,
+      "8432479": 1797995092
     },
     "greenhouse:elastic": {
       "7768040": 1797288262,
@@ -9507,7 +9516,8 @@
       "8229994": 1797937459,
       "8508762": 1797937459,
       "8505642": 1797966193,
-      "8509730": 1797967362
+      "8509730": 1797967362,
+      "8505872": 1797995093
     },
     "greenhouse:coinbase": {
       "8173991": 1797288263,
@@ -16011,7 +16021,8 @@
       "d39f52ad-f580-4ec1-87b0-4ae9bf9403d6": 1797948328,
       "0c0a5ea3-b922-41df-918d-87e55603bdc6": 1797991558,
       "d4cbd0d5-a472-4004-a370-7fabaa0a5724": 1797991558,
-      "f9b494dd-aeb1-462c-9136-4780f9be1190": 1797991558
+      "f9b494dd-aeb1-462c-9136-4780f9be1190": 1797991558,
+      "7734101d-08e2-4c96-8472-e6c83b11a608": 1797995109
     },
     "lever:smart-working-solutions": {
       "b54f0d60-9226-4292-b0a3-9caec516a2fd": 1797288280,
@@ -20263,7 +20274,10 @@
       "744000168671200": 1797991565,
       "744000168673352": 1797991565,
       "744000168661301": 1797991565,
-      "744000168660021": 1797991565
+      "744000168660021": 1797991565,
+      "744000168674269": 1797995117,
+      "744000168673974": 1797995117,
+      "744000168674009": 1797995117
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -26581,7 +26595,23 @@
       "/job/Boise-ID---ID1/Sr-Equipment-Supplier-Quality-Engineer_JR120712": 1797984222,
       "/job/Fab-10NX-Singapore/E5-MTS-SMTS-NAND-Design-Rule-Engineer-in-Process-Integration_JR103598": 1797985952,
       "/job/Fab-10NX-Singapore/NAND-Design-Rule-Snr-Engineer-in-PI_JR94501": 1797985952,
-      "/job/Fab-10A-Singapore/PRINCIPAL-PROGRAM-MANAGER--FABPRO-SPMO_JR120627": 1797991447
+      "/job/Fab-10A-Singapore/PRINCIPAL-PROGRAM-MANAGER--FABPRO-SPMO_JR120627": 1797991447,
+      "/job/Sanand---303A---ATSSDMOD-India/Post-Electrical-QDR-Technician_JR119293": 1797995017,
+      "/job/Sanand---303A---ATSSDMOD-India/Post-Electrical-QDR-Technician_JR119300": 1797995017,
+      "/job/Taichung---MTB-Taiwan/MTB-PWF-EQUIPMENT-ENG_JR119529": 1797995017,
+      "/job/Taichung---MTB-Taiwan/SR-ENGINEER--MTB-PWF-PROCESS-ENGINEERING_JR119600": 1797995017,
+      "/job/Taichung---MTB-Taiwan/Engineer--AUTOMATION---APC-PAE_JR120434": 1797995017,
+      "/job/Taichung---Fab-16-Taiwan/ENGINEER--OMT-PROD-STRATEGY---DELIVERY_JR119284": 1797995017,
+      "/job/Taichung---AATT-Taiwan/HBM-TnR-Shift-Process-Engineer_JR121516": 1797995017,
+      "/job/Taichung---AATT-Taiwan/HBM-TnR-Shift-Equipment-Engineer_JR121507": 1797995017,
+      "/job/Taichung---AATT-Taiwan/HBM-TnR-Shift-Process-Engineer_JR121517": 1797995017,
+      "/job/Taichung---MTB-Taiwan/MTB-PWF-EQUIPMENT-ENG_JR119528": 1797995017,
+      "/job/Miaoli---Tongluo-Taiwan/ENGINEER--F16N-HVM-PROD-SIA-Taichung-Tainan-Tongluo-Taoyuan-_JR113214": 1797995017,
+      "/job/MSB-Singapore/MSB-Senior-Assembly-Equipment-Engineer_JR118868": 1797995017,
+      "/job/Fab-10NX-Singapore/Intern---Manufacturing-Technician_JR118606": 1797995017,
+      "/job/Fab-10NX-Singapore/Intern---TECHNICIAN--PEE-ODT-CVD_JR117840": 1797995017,
+      "/job/Fab-10NX-Singapore/Intern---NAND-Product-Engineering---Probe-AI-ML_JR118401": 1797995017,
+      "/job/Fab-10NX-Singapore/ENGINEER---FAC-CHEM---GAS_JR120787": 1797995017
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
