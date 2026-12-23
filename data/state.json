@@ -1594,7 +1594,15 @@
       "210819620": 1797984098,
       "210819636": 1797984098,
       "210819647": 1797984098,
-      "210819692": 1797984098
+      "210819692": 1797984098,
+      "210776096": 1797985833,
+      "210785146": 1797985833,
+      "210815046": 1797985833,
+      "210817172": 1797985833,
+      "210818004": 1797985833,
+      "210818403": 1797985833,
+      "210818550": 1797985833,
+      "210818823": 1797985833
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -4623,7 +4631,8 @@
       "/job/New-York---New-York/Industry-Security-Executive--Financial-Services--Office-of-the-CISO_JR372429": 1797976927,
       "/job/California---San-Francisco/Software-Engineer-SMTS_JR373274": 1797980528,
       "/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Agentic-Voice_JR349580": 1797980528,
-      "/job/Georgia---Remote/Named-Account-Executive--Higher-Education_JR361787": 1797984163
+      "/job/Georgia---Remote/Named-Account-Executive--Higher-Education_JR361787": 1797984163,
+      "/job/Japan---Tokyo---Remote/Technical-Architect---MuleSoft_JR373209": 1797985892
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -12437,7 +12446,8 @@
       "ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce": 1797951832,
       "a8d42eba-34cf-4188-a5fb-0d73ea1df2cf": 1797959007,
       "985889d2-d7a7-4ca4-9e4c-946d08e14655": 1797966204,
-      "9c7ebc37-2613-428a-91ed-2111174414b5": 1797977024
+      "9c7ebc37-2613-428a-91ed-2111174414b5": 1797977024,
+      "4ffb5b40-44ea-4a69-80c9-bf015d61c8b9": 1797986038
     },
     "ashby:atlan": {
       "58b2c634-febb-40fa-9ccf-bfd67aabfd63": 1797288272,
@@ -22459,7 +22469,8 @@
       "5518018008": 1797984357,
       "5518008008": 1797984357,
       "5518016008": 1797984357,
-      "5518005008": 1797984357
+      "5518005008": 1797984357,
+      "5518026008": 1797986066
     },
     "workday:zelis/ZelisCareers": {
       "/job/Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797288293,
@@ -25384,7 +25395,11 @@
       "/job/FORT-LAUDERDALE-FL/Personal-Banker---State-Road-84-Fort-Lauderdale--FL_R-592874": 1797984118,
       "/job/SACRAMENTO-CA/Personal-Banker-Sacramento-Capital-District_R-594445": 1797984118,
       "/job/LAS-VEGAS-NM/Personal-Banker-Las-Vegas-Mills-New-Mexico_R-594205": 1797984118,
-      "/job/EUGENE-OR/Personal-Banker-Cal-Young-Road_R-581823": 1797984118
+      "/job/EUGENE-OR/Personal-Banker-Cal-Young-Road_R-581823": 1797984118,
+      "/job/FARMINGTON-UT/Branch-Manager-Mountain-View_R-594528": 1797985850,
+      "/job/HENDERSON-NV/Teller-Bilingual-Part-Time-Green-Valley-Olympic-Branch_R-590191": 1797985850,
+      "/job/VANCOUVER-WA/Senior-Premier-Banker---Vancouver-Mall_R-592634": 1797985850,
+      "/job/BRIDGEWATER-NJ/Personal-Banker-Universal-Branch-Format-Bridgewater-BranchBridgewater_R-594365": 1797985850
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -26527,7 +26542,9 @@
       "/job/Boise-ID---Main-Site/Senior-Engineer---HIG-HBM-PSE---Design-Validation_JR120384": 1797984222,
       "/job/Boise-ID---Main-Site/AI-Security-Engineer_JR115157": 1797984222,
       "/job/Boise-ID---Main-Site/Yield-Technology-Equipment-Engineer_JR120910": 1797984222,
-      "/job/Boise-ID---ID1/Sr-Equipment-Supplier-Quality-Engineer_JR120712": 1797984222
+      "/job/Boise-ID---ID1/Sr-Equipment-Supplier-Quality-Engineer_JR120712": 1797984222,
+      "/job/Fab-10NX-Singapore/E5-MTS-SMTS-NAND-Design-Rule-Engineer-in-Process-Integration_JR103598": 1797985952,
+      "/job/Fab-10NX-Singapore/NAND-Design-Rule-Snr-Engineer-in-PI_JR94501": 1797985952
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -26920,7 +26937,8 @@
       "/job/US---Rhode-Island---West-Greenwich/Instrumentation-Technician_R-265069-1": 1797984267,
       "/job/US---New-Jersey---Paterson/Specialty-Representative-Dermatology--Paterson--NJ_R-265098": 1797984267,
       "/job/US---California---Berkeley/Biopharmaceutical-Sales-Rep--Bone-Health---Berkeley--CA_R-264413": 1797984267,
-      "/job/US---California---Thousand-Oaks/Process-Development---Senior-Scientist_R-265154": 1797984267
+      "/job/US---California---Thousand-Oaks/Process-Development---Senior-Scientist_R-265154": 1797984267,
+      "/job/US---California---Thousand-Oaks/Associate--Training---Development_R-265318": 1797986000
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
