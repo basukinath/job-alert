@@ -3258,7 +3258,9 @@
       "10637233": 1798106506,
       "10634994": 1798106506,
       "10636660": 1798111800,
-      "10637288": 1798113706
+      "10637288": 1798113706,
+      "10637301": 1798120921,
+      "10637303": 1798120921
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -3340,7 +3342,9 @@
       "97336024887108294": 1798038102,
       "139733193254150854": 1798045305,
       "111837947602313926": 1798117306,
-      "103331524354417350": 1798117306
+      "103331524354417350": 1798117306,
+      "84491886533714630": 1798120921,
+      "90433703204790982": 1798120921
     },
     "greenhouse:highradius": {
       "6542907003": 1797285550,
@@ -5119,7 +5123,8 @@
       "/job/Charlotte-NC/Senior-Wealth-Advisor_164647": 1798041807,
       "/job/Wayne-PA/Cloud-Engineer--Specialist--AWS-Azure-_181679-1": 1798056155,
       "/job/Hyderabad-India/Senior-Data-Engineer--Specialist_183306": 1798110203,
-      "/job/Hyderabad-India/Data-Engineer--Specialist_183305": 1798110203
+      "/job/Hyderabad-India/Data-Engineer--Specialist_183305": 1798110203,
+      "/job/Hyderabad-India/Application-Engineer---III-IST-FAS-Servicing_179118": 1798120983
     },
     "greenhouse:arcesiumllc": {
       "5257251007": 1797288262,
@@ -6028,7 +6033,8 @@
       "8407883002": 1798092178,
       "8963292002": 1798095869,
       "8928999002": 1798106573,
-      "8998855002": 1798110242
+      "8998855002": 1798110242,
+      "8578146002": 1798121037
     },
     "greenhouse:cloudflare": {
       "8419243": 1797288262,
@@ -16006,7 +16012,8 @@
       "5086029101": 1797955545,
       "5087345101": 1797973419,
       "5087619101": 1798025561,
-      "5087344101": 1798045394
+      "5087344101": 1798045394,
+      "4988235101": 1798121057
     },
     "greenhouse:davinciderivatives": {
       "4390169101": 1797288274,
@@ -20920,7 +20927,9 @@
       "744000168892350": 1798117477,
       "744000168892159": 1798117477,
       "744000168891674": 1798117477,
-      "744000168890634": 1798117477
+      "744000168890634": 1798117477,
+      "744000168895640": 1798121076,
+      "744000168895190": 1798121076
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -22366,7 +22375,8 @@
       "744000168678599": 1798002321,
       "744000168682949": 1798009537,
       "744000168792269": 1798049033,
-      "744000168870450": 1798106654
+      "744000168870450": 1798106654,
+      "744000168898439": 1798121080
     },
     "greenhouse:anthropic": {
       "5456619008": 1797288288,
@@ -23290,7 +23300,8 @@
       "/job/Saint-Charles-MO/XMLNAME--USA--Personal-Shopper-Lead---Sam-s_R-2745171": 1797959044,
       "/job/CAN-ON-THUNDER-BAY-01166-WM-SUPERCENTER/XMLNAME--CAN--Pharmacy-Assistant-Part-Time_R-2745444": 1797984366,
       "/job/Zephyrhills-FL/XMLNAME--USA--Overnight-Stocking-Coach-near-Tampa--FL_R-2746004-1": 1798049044,
-      "/job/USA-CA-CITRUS-HEIGHTS-04799-SAMS-CLUB/XMLNAME--USA--Member-Specialist_R-2746001": 1798049044
+      "/job/USA-CA-CITRUS-HEIGHTS-04799-SAMS-CLUB/XMLNAME--USA--Member-Specialist_R-2746001": 1798049044,
+      "/job/New-Glasgow-NS/XMLNAME--CAN--Overnight-Associate_R-2746538": 1798121090
     },
     "workday:expedia/search": {
       "/job/Washington---Seattle-Campus/Software-Development-Engineer-II---Marketplace-Technology_R-111891": 1797288304,
@@ -23895,7 +23906,17 @@
       "/job/Hyderabad-India/Senior-Software-Engineer---DevOps-Expert--Officer_R-792704": 1798110150,
       "/job/Hyderabad-India/Middle-Office---Officer_R-801872": 1798110150,
       "/job/HINJEWADI-PUNE/Core-Operations--Emerging-Lead_R-801847": 1798110150,
-      "/job/Bangalore-India/Implementation-Test-Managers---Assistant-Vice-President_R-801363": 1798110150
+      "/job/Bangalore-India/Implementation-Test-Managers---Assistant-Vice-President_R-801363": 1798110150,
+      "/job/Quincy-Massachusetts/State-Street-Alpha-Transaction-Management-Implementation-Lead--Vice-President_R-795734-1": 1798120931,
+      "/job/Boston-Massachusetts/Global-Head-of-Social-Media--MD_R-799992": 1798120931,
+      "/job/HINJEWADI-PUNE/Data-Operations---Manager_R-802639-1": 1798120931,
+      "/job/HINJEWADI-PUNE/Data-Operations---Manager_R-802638": 1798120931,
+      "/job/HINJEWADI-PUNE/Data-Operations---Senior-Associate_R-802637": 1798120931,
+      "/job/HINJEWADI-PUNE/Data-Operations---Manager_R-802636": 1798120931,
+      "/job/HINJEWADI-PUNE/Core-Operations--Senior-Associate_R-799010-1": 1798120931,
+      "/job/HINJEWADI-PUNE/Data-Analysis---Assistant-Vice-President_R-796696-1": 1798120931,
+      "/job/HINJEWADI-PUNE/Data-Operations---Manager_R-796699-1": 1798120931,
+      "/job/HINJEWADI-PUNE/Data-Operations---Manager_R-802635": 1798120931
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -24215,7 +24236,10 @@
       "/job/CN---Beijing-China/Director--Consumer-Value-Proposition---Growth--China_REF090260W": 1798095774,
       "/job/CN---Shanghai-China/Senior-Director--Ecosystem-Products--China_REF090318W-1": 1798095774,
       "/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W": 1798110178,
-      "/job/IN---Bengaluru-India/Associate-Accountant--T-E-Auditor-1_REF091939W": 1798110178
+      "/job/IN---Bengaluru-India/Associate-Accountant--T-E-Auditor-1_REF091939W": 1798110178,
+      "/job/GB---Basingstoke-United-Kingdom/Software-Engineer---Developer-Platform---SRE--Open-_REF076349W": 1798120959,
+      "/job/GB---Basingstoke-United-Kingdom/Software-Engineer_REF076350W": 1798120959,
+      "/job/US---Austin-TX/Strategic-Workforce-Planning-Advisory_REF091973W": 1798120959
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -24324,7 +24348,10 @@
       "/job/Hartford-CT/Captives-Senior-Executive-Underwriter_R2627972": 1797958972,
       "/job/Brea-CA/California-Litigation-Paralegal_R2628210": 1797969827,
       "/job/London-UK/Application-Developer_R2627427": 1798034612,
-      "/job/United-States---Remote/General-Liability-Litigation-Senior-Claim-Representative-Consultant---Western---Eastern-Region_R2628225": 1798038171
+      "/job/United-States---Remote/General-Liability-Litigation-Senior-Claim-Representative-Consultant---Western---Eastern-Region_R2628225": 1798038171,
+      "/job/India-GCC-Puppalaguda-Village/Senior-Software-Engineer-AWS_R2627946": 1798120995,
+      "/job/India-GCC-Puppalaguda-Village/Senior-Software-Engineer----Data_R2627636": 1798120995,
+      "/job/India-GCC-Puppalaguda-Village/Senior-Software-Engineer---AI---Agentic-Engineering_R2627980": 1798120995
     },
     "workday:jda/JDA_Careers": {
       "/job/Monterrey/Sr-Support-Engineer-1---WMS_263138": 1797289375,
@@ -24874,7 +24901,8 @@
       "/job/Tokyo-Tokyo-Japan/Seed-Center-Member_1218858": 1798063454,
       "/job/Tokyo-Tokyo-Japan/A-PS-Project-Manager_1199358-5": 1798063454,
       "/job/Singapore-Central-Singapore-Singapore/Distribution-Project-Planning-Lead---HPE-Networking_1219067": 1798085057,
-      "/job/Bengaluru-Karntaka-India/India-Lead---Facilities-Engineering---MEP_1219698": 1798095866
+      "/job/Bengaluru-Karntaka-India/India-Lead---Facilities-Engineering---MEP_1219698": 1798095866,
+      "/job/Mumbai-Maharashtra-India/Enterprise-Architect_1208201": 1798121019
     },
     "workday:wf/WellsFargoJobs": {
       "/job/LAS-VEGAS-NV/North-Vegas-Valley-Branch-Manager_R-592732": 1797292928,
@@ -26397,7 +26425,11 @@
       "/job/CHANDLER-AZ/Personal-Banker---Dobson---Ray_R-594228": 1798081312,
       "/job/CORPUS-CHRISTI-TX/Teller-Bilingual-Part-Time-Spanish-Corpus-Christi-Alameda-and-MB_R-590174": 1798088516,
       "/job/STANWOOD-WA/Personal-Banker-Stanwood_R-594195": 1798095718,
-      "/job/MOUNT-VERNON-WA/Personal-Banker-Mount-Vernon_R-594191": 1798095718
+      "/job/MOUNT-VERNON-WA/Personal-Banker-Mount-Vernon_R-594191": 1798095718,
+      "/job/OREM-UT/Teller-Part-Time-Geneva-Orem_R-594636": 1798120915,
+      "/job/CHARLOTTE-NC/Principal-Engineer-Consumer-Technology_R-594360": 1798120915,
+      "/job/LEXINGTON-VA/Teller-Part-Time-Lexington-Branch_R-594380": 1798120915,
+      "/job/NORCROSS-GA/Teller-Part-Time-Peachtree-Corners-Branch_R-594479": 1798120915
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -26632,7 +26664,8 @@
       "/job/Jacksonville-FL/Financial-Consultant---Jacksonville--FL_2137637": 1798063330,
       "/job/Boston-MA/Target-Date-Funds---Portfolio-Manager_2139784": 1798063330,
       "/job/Boston-MA/Director--HR-Strategic-Programs_2135741": 1798063330,
-      "/job/Bangalore-Karnataka/System-Engineer---Linux-Unix---Middleware_2139972": 1798095742
+      "/job/Bangalore-Karnataka/System-Engineer---Linux-Unix---Middleware_2139972": 1798095742,
+      "/job/Boston-MA/Senior-Consultant_2140519": 1798120935
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
@@ -26847,7 +26880,9 @@
       "/job/Pune-India/Vice-President--Software-Engineering_R-296630": 1798095762,
       "/job/Lisbon-Portugal/Director-Security-Research---Investigations-Expert_R-295154": 1798110170,
       "/job/Lisbon-Portugal/Manager-Security-Evaluation-Expert_R-295153": 1798110170,
-      "/job/London-England-Angel-Lane/Senior-Security-Monitoring-and-Response-Analyst_R-278772": 1798110170
+      "/job/London-England-Angel-Lane/Senior-Security-Monitoring-and-Response-Analyst_R-278772": 1798110170,
+      "/job/Pune-India/Software-Engineer_R-290463": 1798120951,
+      "/job/Pune-India/Senior-Software-Engineer--Java-_R-289595": 1798120951
     },
     "workday:paypal/jobs": {
       "/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer---Android_R0139799": 1797292981,
@@ -27656,7 +27691,13 @@
       "/job/Hiroshima---Fab-15-Japan/Principal-Engineer--Frontend-Organizations-Central-Team--Dry-Etch-Process_JR104624": 1798095805,
       "/job/Hiroshima---Fab-15-Japan/Sr-Product-Owner--SMART-MFG---AI_JR121746": 1798095805,
       "/job/Fab-10NX-Singapore/Intern---Yield-Enhancement-Lab-Technician_JR118412": 1798110198,
-      "/job/Fab-10NX-Singapore/Intern---Manufacturing-PVD_JR118877": 1798110198
+      "/job/Fab-10NX-Singapore/Intern---Manufacturing-PVD_JR118877": 1798110198,
+      "/job/Hiroshima---Fab-15-Japan/SR-FE-SUPPLIER-MANAGER--MATERIALS-II_JR119854-1": 1798120978,
+      "/job/Hashimoto-Japan/DRAM-Array-Layout---AI-Automation-Engineer_JR121276-1": 1798120978,
+      "/job/Hiroshima---Fab-15-Japan/Engineer--Advanced-Mask-Development---Resolution-Enhancement-Technologies_JR121272": 1798120978,
+      "/job/Hiroshima---Fab-15-Japan/Senior-Staff-Engineer--HIG-HBM-Product-System-Engineering--Media-Health-Manufacturing-_JR121284-1": 1798120978,
+      "/job/Hashimoto-Japan/LPDDR-Layout-Design-Engineer_JR121442": 1798120978,
+      "/job/Hashimoto-Japan/LPDDR-Layout-Design-Engineer_JR121441": 1798120978
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -32523,6 +32564,62 @@
         [
           "Recruiters at Arcesium",
           "https://www.linkedin.com/search/results/people/?keywords=Arcesium%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Google",
+      "when": "24 Dec, 02:02 PM",
+      "job": {
+        "id": "84491886533714630",
+        "title": "Software Engineering Manager II, Google Cloud",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/84491886533714630-software-engineering-manager-ii-google-cloud",
+        "age_h": 0.4146711575,
+        "precision": "time",
+        "text": null,
+        "min_years": 2
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Google%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Google",
+          "https://www.linkedin.com/search/results/people/?keywords=Google%20java%20India"
+        ],
+        [
+          "Recruiters at Google",
+          "https://www.linkedin.com/search/results/people/?keywords=Google%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Google",
+      "when": "24 Dec, 02:02 PM",
+      "job": {
+        "id": "90433703204790982",
+        "title": "Senior Software Engineer, Full Stack",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/90433703204790982-senior-software-engineer-full-stack",
+        "age_h": 0.9080045136111111,
+        "precision": "time",
+        "text": null,
+        "min_years": 1
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Google%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Google",
+          "https://www.linkedin.com/search/results/people/?keywords=Google%20java%20India"
+        ],
+        [
+          "Recruiters at Google",
+          "https://www.linkedin.com/search/results/people/?keywords=Google%20recruiter%20India"
         ]
       ]
     }
