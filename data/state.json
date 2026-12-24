@@ -1763,7 +1763,9 @@
       "210819508": 1798070492,
       "210819641": 1798070492,
       "210819703": 1798070492,
-      "210819718": 1798070492
+      "210819718": 1798070492,
+      "210806594": 1798071819,
+      "210816403": 1798071819
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -6595,7 +6597,8 @@
       "8484836": 1798009499,
       "8510106": 1798030993,
       "8508389": 1798038225,
-      "8278702": 1798041858
+      "8278702": 1798041858,
+      "8510561": 1798071982
     },
     "greenhouse:twilio": {
       "8316035": 1797288262,
@@ -17689,7 +17692,9 @@
       "a419f833-613c-4530-9c34-bcd578cd27c3": 1798005909,
       "6acf26c2-3d22-42a4-8e32-f39a958673d7": 1798034712,
       "86b35d0d-8475-4a51-8feb-f07c18251f12": 1798045399,
-      "782b0e3d-7ad3-46c9-98e2-d12af7710083": 1798063479
+      "782b0e3d-7ad3-46c9-98e2-d12af7710083": 1798063479,
+      "b01db220-69a4-4185-ada3-43a86acda6c6": 1798071997,
+      "046e0795-a31d-4436-8cd2-e02b764e36b1": 1798071997
     },
     "ashby:redis": {
       "d6bbd442-7068-478b-9621-2d7d6cc1e7f7": 1797288280,
@@ -26201,7 +26206,13 @@
       "/job/PHOENIX-AZ/Personal-Banker---Ahwatukee_R-594225": 1798070509,
       "/job/LOS-ANGELES-CA/Branch-Operations-Associate-Manager_R-593925": 1798070509,
       "/job/SAINT-GEORGE-UT/Teller-Part-Time-Red-Cliffs-Mall_R-593303": 1798070509,
-      "/job/ANCHORAGE-AK/Senior-Premier-Banker-Denali_R-586679": 1798070509
+      "/job/ANCHORAGE-AK/Senior-Premier-Banker-Denali_R-586679": 1798070509,
+      "/job/STUDIO-CITY-CA/Roving-Personal-Banker-Ventura-Corridor_R-594441": 1798071836,
+      "/job/FREMONT-CA/Relationship-Banker-Mission-880_R-594707": 1798071836,
+      "/job/RUIDOSO-NM/Teller-Ruidoso_R-592071": 1798071836,
+      "/job/ALBUQUERQUE-NM/Teller-Part-Time-North-Fourth_R-593995": 1798071836,
+      "/job/RUIDOSO-NM/Teller-Part-Time-Ruidoso-New-Mexico_R-594202-1": 1798071836,
+      "/job/ALBUQUERQUE-NM/Teller-Part-Time-North-Fourth_R-593994": 1798071836
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
