@@ -2625,7 +2625,8 @@
       "348184": 1798095721,
       "355081": 1798095721,
       "353312": 1798106502,
-      "353422": 1798106502
+      "353422": 1798106502,
+      "354258": 1798110139
     },
     "amazon": {
       "10628172": 1797285549,
@@ -5106,7 +5107,9 @@
       "/job/Hyderabad-India/Application-Engineer---III_182618": 1798027391,
       "/job/Malvern-PA/Investment-Strategy-Analyst_184713-1": 1798034600,
       "/job/Charlotte-NC/Senior-Wealth-Advisor_164647": 1798041807,
-      "/job/Wayne-PA/Cloud-Engineer--Specialist--AWS-Azure-_181679-1": 1798056155
+      "/job/Wayne-PA/Cloud-Engineer--Specialist--AWS-Azure-_181679-1": 1798056155,
+      "/job/Hyderabad-India/Senior-Data-Engineer--Specialist_183306": 1798110203,
+      "/job/Hyderabad-India/Data-Engineer--Specialist_183305": 1798110203
     },
     "greenhouse:arcesiumllc": {
       "5257251007": 1797288262,
@@ -5155,7 +5158,8 @@
       "5319947007": 1797933791,
       "5265328007": 1797941058,
       "5334364007": 1797948248,
-      "5332917007": 1798005895
+      "5332917007": 1798005895,
+      "4853118007": 1798110242
     },
     "greenhouse:databricks": {
       "8805655002": 1797288262,
@@ -6013,7 +6017,8 @@
       "8982361002": 1798085062,
       "8407883002": 1798092178,
       "8963292002": 1798095869,
-      "8928999002": 1798106573
+      "8928999002": 1798106573,
+      "8998855002": 1798110242
     },
     "greenhouse:cloudflare": {
       "8419243": 1797288262,
@@ -8815,7 +8820,8 @@
       "8995010002": 1798067069,
       "8987043002": 1798085063,
       "8986983002": 1798085063,
-      "8993714002": 1798106574
+      "8993714002": 1798106574,
+      "8998729002": 1798110243
     },
     "greenhouse:zscaler": {
       "5280084007": 1797288263,
@@ -9542,7 +9548,8 @@
       "8354828": 1797318262,
       "7270099": 1797483785,
       "8493823": 1797861807,
-      "8484654": 1798034686
+      "8484654": 1798034686,
+      "6703420": 1798110244
     },
     "greenhouse:agoda": {
       "8129477": 1797288263,
@@ -12884,7 +12891,8 @@
       "bc8d96ce-77fe-43df-8a40-312dd9de0300": 1798023894,
       "6e9ec91b-2502-432a-a9e5-8949b5fbc374": 1798038245,
       "3aa4159f-3132-416d-b46c-9e8a198c3810": 1798048982,
-      "a9b98428-32d2-4c3f-8e60-733ab7524a6a": 1798052524
+      "a9b98428-32d2-4c3f-8e60-733ab7524a6a": 1798052524,
+      "896c7fd4-7eb4-4d61-95f5-4b9d07502f52": 1798110248
     },
     "ashby:atlan": {
       "58b2c634-febb-40fa-9ccf-bfd67aabfd63": 1797288272,
@@ -14518,7 +14526,8 @@
       "5088393101": 1798085072,
       "5088388101": 1798085072,
       "5088009101": 1798099404,
-      "5074443101": 1798103002
+      "5074443101": 1798103002,
+      "5088017101": 1798110250
     },
     "greenhouse:jfrog": {
       "7480202": 1797288273,
@@ -15044,7 +15053,8 @@
       "5082733101": 1797998657,
       "5006172101": 1798016586,
       "5057452101": 1798023897,
-      "5087444101": 1798041881
+      "5087444101": 1798041881,
+      "5088401101": 1798110250
     },
     "greenhouse:toast": {
       "8031372": 1797288274,
@@ -18417,7 +18427,8 @@
       "744000168705989": 1798020244,
       "744000168702172": 1798020244,
       "744000168700864": 1798020244,
-      "744000168758931": 1798038265
+      "744000168758931": 1798038265,
+      "744000168877585": 1798110257
     },
     "smartrecruiters:experian": {
       "744000167032789": 1797288283,
@@ -20885,7 +20896,8 @@
       "744000168868808": 1798106650,
       "744000168868559": 1798106650,
       "744000168867999": 1798106650,
-      "744000168867859": 1798106650
+      "744000168867859": 1798106650,
+      "744000168876720": 1798110263
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -23854,7 +23866,13 @@
       "/job/Boston-Massachusetts/Software-Engineering---Development--Off_R-802570-1": 1798066936,
       "/job/Boston-Massachusetts/Software-Engineering---Development--AVP_R-802453-1": 1798066936,
       "/job/Boston-Massachusetts/Software-Engineering---Development--AVP_R-802327": 1798066936,
-      "/job/HINJEWADI-PUNE/Corporate-Banking-Operations--Team-Lead_R-801307": 1798095737
+      "/job/HINJEWADI-PUNE/Corporate-Banking-Operations--Team-Lead_R-801307": 1798095737,
+      "/job/HINJEWADI-PUNE/Data-Operations---Manager_R-796726-1": 1798110150,
+      "/job/Mumbai-India/Corporate-Actions--Emerging-Lead_R-797751": 1798110150,
+      "/job/Hyderabad-India/Senior-Software-Engineer---DevOps-Expert--Officer_R-792704": 1798110150,
+      "/job/Hyderabad-India/Middle-Office---Officer_R-801872": 1798110150,
+      "/job/HINJEWADI-PUNE/Core-Operations--Emerging-Lead_R-801847": 1798110150,
+      "/job/Bangalore-India/Implementation-Test-Managers---Assistant-Vice-President_R-801363": 1798110150
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -24172,7 +24190,9 @@
       "/job/CN---Shanghai-China/Director--Consumer-Marketing--China_REF091000W": 1798095774,
       "/job/CN---Beijing-China/Director--Solution-Architecture---Rewards---Benefits-Platforms--China_REF090404W": 1798095774,
       "/job/CN---Beijing-China/Director--Consumer-Value-Proposition---Growth--China_REF090260W": 1798095774,
-      "/job/CN---Shanghai-China/Senior-Director--Ecosystem-Products--China_REF090318W-1": 1798095774
+      "/job/CN---Shanghai-China/Senior-Director--Ecosystem-Products--China_REF090318W-1": 1798095774,
+      "/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W": 1798110178,
+      "/job/IN---Bengaluru-India/Associate-Accountant--T-E-Auditor-1_REF091939W": 1798110178
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -24385,7 +24405,8 @@
       "/job/Hyderabad/Lead-Software-Engineer_263888": 1798088643,
       "/job/Hyderabad/Staff-Software-Engineer-I_263886-1": 1798088643,
       "/job/Hyderabad/Staff-Software-Engineer-I_263887": 1798095847,
-      "/job/Hyderabad/QA-Architect---PD_263889": 1798095847
+      "/job/Hyderabad/QA-Architect---PD_263889": 1798095847,
+      "/job/Hyderabad/Staff-Engineer----Security--Cloud-Security-_264099": 1798110226
     },
     "workday:ssctech/ssctechnologies": {
       "/job/Maharashtra-Navi-Mumbai/Hiring-Private-Equity-Accounting-Professionals-_R46445": 1797289379,
@@ -26800,7 +26821,10 @@
       "/job/St-Leonards-Australia/Director--Product-Management--Security-Solutions--Australasia_R-294827-1": 1798084953,
       "/job/St-Leonards-Australia/Specialist--Product-Management_R-296323": 1798084953,
       "/job/Singapore/Director--Product-Management_R-296034": 1798084953,
-      "/job/Pune-India/Vice-President--Software-Engineering_R-296630": 1798095762
+      "/job/Pune-India/Vice-President--Software-Engineering_R-296630": 1798095762,
+      "/job/Lisbon-Portugal/Director-Security-Research---Investigations-Expert_R-295154": 1798110170,
+      "/job/Lisbon-Portugal/Manager-Security-Evaluation-Expert_R-295153": 1798110170,
+      "/job/London-England-Angel-Lane/Senior-Security-Monitoring-and-Response-Analyst_R-278772": 1798110170
     },
     "workday:paypal/jobs": {
       "/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer---Android_R0139799": 1797292981,
@@ -27607,7 +27631,9 @@
       "/job/Hyderabad---Phoenix-Aquila-India/SR-ENGINEER--DATA_JR120905-1": 1798095805,
       "/job/Hyderabad---Phoenix-Aquila-India/SR-ENGINEER--DATA_JR120909": 1798095805,
       "/job/Hiroshima---Fab-15-Japan/Principal-Engineer--Frontend-Organizations-Central-Team--Dry-Etch-Process_JR104624": 1798095805,
-      "/job/Hiroshima---Fab-15-Japan/Sr-Product-Owner--SMART-MFG---AI_JR121746": 1798095805
+      "/job/Hiroshima---Fab-15-Japan/Sr-Product-Owner--SMART-MFG---AI_JR121746": 1798095805,
+      "/job/Fab-10NX-Singapore/Intern---Yield-Enhancement-Lab-Technician_JR118412": 1798110198,
+      "/job/Fab-10NX-Singapore/Intern---Manufacturing-PVD_JR118877": 1798110198
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -27650,7 +27676,8 @@
       "/job/Hyderabad-Knowledge-Park-Tower-2/Software-Engineer-IV_168553": 1797875814,
       "/job/Hyderabad-Knowledge-Park-Tower-2/DevOps-Engineer_164608-1": 1797875814,
       "/job/Hyderabad-Knowledge-Park-Tower-2/Data-Engineer_168689": 1798009432,
-      "/job/Hyderabad-Knowledge-City-LTC/Senior-Technical-Application-Specialist_168717": 1798023790
+      "/job/Hyderabad-Knowledge-City-LTC/Senior-Technical-Application-Specialist_168717": 1798023790,
+      "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Machine-Learning---AI-Engineer_159702": 1798110207
     },
     "workday:amgen/Careers": {
       "/job/US---Rhode-Island---West-Greenwich/Associate-Manufacturing---Nights--D-shift-_R-264524": 1797293025,
@@ -28029,7 +28056,10 @@
       "/job/US---Ohio---New-Albany/Senior-Manufacturing-Process-Technician--12-hour-shifts-6am-6pm-_R-215518": 1798063430,
       "/job/US---Massachusetts---Cambridge/Process-Development-Associate---Scaleup-Lab-Pilot-Plant_R-265510": 1798067041,
       "/job/China---Beijing/District-Manager-CV-Beijing_R-265516": 1798081435,
-      "/job/Taiwan---Taipei/XMLNAME--Sr--Product-Manager---Cardiovascular--GMBU_R-265512": 1798095842
+      "/job/Taiwan---Taipei/XMLNAME--Sr--Product-Manager---Cardiovascular--GMBU_R-265512": 1798095842,
+      "/job/India---Hyderabad/Data-Science-Senior-Manager---Computational-Chemistry_R-264148": 1798110222,
+      "/job/India---Hyderabad/Data-Science-Senior-Manager---Computational-Chemistry_R-264145": 1798110222,
+      "/job/India---Hyderabad/Data-Scientist---Computational-Chemistry_R-264147": 1798110222
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
@@ -28088,7 +28118,8 @@
       "/job/Sydney-New-South-Wales/Risk-Management-Analyst_REQ_49822": 1798095935,
       "/job/Murarrie-Queensland/Installation---Commissioning-Technician_REQ_49742": 1798095935,
       "/job/Murarrie-Queensland/Field-Service-Technician_REQ_50574": 1798095935,
-      "/job/Murarrie-Queensland/Installation---Commissioning-Technician_REQ_50327": 1798095935
+      "/job/Murarrie-Queensland/Installation---Commissioning-Technician_REQ_50327": 1798095935,
+      "/job/Brisbane-Queensland/Operational-Service-Delivery-Manager_REQ_50471": 1798110269
     }
   },
   "details": {
@@ -32415,6 +32446,60 @@
         [
           "Recruiters at Blue Yonder",
           "https://www.linkedin.com/search/results/people/?keywords=Blue%20Yonder%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "State Street",
+      "when": "24 Dec, 11:02 AM",
+      "job": {
+        "id": "/job/Hyderabad-India/Senior-Software-Engineer---DevOps-Expert--Officer_R-792704",
+        "title": "Senior Software Engineer - DevOps Expert, Officer",
+        "location": "Hyderabad, India",
+        "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Hyderabad-India/Senior-Software-Engineer---DevOps-Expert--Officer_R-792704",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=State%20Street%20NIT%20Calicut"
+        ],
+        [
+          "Javas at State Street",
+          "https://www.linkedin.com/search/results/people/?keywords=State%20Street%20java%20India"
+        ],
+        [
+          "Recruiters at State Street",
+          "https://www.linkedin.com/search/results/people/?keywords=State%20Street%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Arcesium",
+      "when": "24 Dec, 11:04 AM",
+      "job": {
+        "id": "4853118007",
+        "title": "Software Engineer - Test Engineering",
+        "location": "Hyderabad, Gurugram",
+        "url": "https://job-boards.greenhouse.io/arcesiumllc/jobs/4853118007",
+        "age_h": 10247.008740592499,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Arcesium%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Arcesium",
+          "https://www.linkedin.com/search/results/people/?keywords=Arcesium%20java%20India"
+        ],
+        [
+          "Recruiters at Arcesium",
+          "https://www.linkedin.com/search/results/people/?keywords=Arcesium%20recruiter%20India"
         ]
       ]
     }
