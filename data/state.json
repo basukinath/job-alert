@@ -1757,7 +1757,13 @@
       "210819714": 1798066892,
       "210819848": 1798066892,
       "210819858": 1798066892,
-      "210819882": 1798066892
+      "210819882": 1798066892,
+      "210782958": 1798070492,
+      "210817996": 1798070492,
+      "210819508": 1798070492,
+      "210819641": 1798070492,
+      "210819703": 1798070492,
+      "210819718": 1798070492
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2604,7 +2610,11 @@
       "355380": 1798059695,
       "355113": 1798059695,
       "346005": 1798066912,
-      "355197": 1798066912
+      "355197": 1798066912,
+      "352013": 1798070511,
+      "355368": 1798070511,
+      "355385": 1798070511,
+      "355183": 1798070511
     },
     "amazon": {
       "10628172": 1797285549,
@@ -7119,7 +7129,8 @@
       "8511390": 1798038225,
       "8472418": 1798041858,
       "8397966": 1798045372,
-      "8498492": 1798059773
+      "8498492": 1798059773,
+      "8050396": 1798070658
     },
     "greenhouse:mongodb": {
       "8462940": 1797288262,
@@ -26184,7 +26195,13 @@
       "/job/SEATTLE-WA/Associate-Personal-Banker--SAFE-_R-593517": 1798066909,
       "/job/DALLAS-TX/Personal-Banker-Casa-Linda_R-594597": 1798066909,
       "/job/MADISON-SD/Personal-Banker-Madison_R-585110": 1798066909,
-      "/job/RENO-NV/Teller-Part-Time-Reno-NV_R-594499": 1798066909
+      "/job/RENO-NV/Teller-Part-Time-Reno-NV_R-594499": 1798066909,
+      "/job/PALM-DESERT-CA/Teller-Palm-Desert_R-585761": 1798070509,
+      "/job/RUIDOSO-NM/Teller-Ruidoso-New-Mexico_R-594204": 1798070509,
+      "/job/PHOENIX-AZ/Personal-Banker---Ahwatukee_R-594225": 1798070509,
+      "/job/LOS-ANGELES-CA/Branch-Operations-Associate-Manager_R-593925": 1798070509,
+      "/job/SAINT-GEORGE-UT/Teller-Part-Time-Red-Cliffs-Mall_R-593303": 1798070509,
+      "/job/ANCHORAGE-AK/Senior-Premier-Banker-Denali_R-586679": 1798070509
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
