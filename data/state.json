@@ -2632,7 +2632,9 @@
       "355307": 1798113701,
       "352544": 1798117303,
       "352545": 1798117303,
-      "351963": 1798124505
+      "351963": 1798124505,
+      "354928": 1798128118,
+      "355411": 1798128118
     },
     "amazon": {
       "10628172": 1797285549,
@@ -15482,7 +15484,8 @@
       "8501851": 1798063470,
       "8501853": 1798063470,
       "8402957": 1798124598,
-      "8508589": 1798124598
+      "8508589": 1798124598,
+      "8395672": 1798128234
     },
     "greenhouse:chargepoint": {
       "8969193002": 1797288274,
@@ -16163,7 +16166,8 @@
       "0763f69c-e551-4d45-bd3b-91df3260d8ff": 1797915848,
       "0658cab9-40ab-47fa-8398-65de860d9b37": 1797937478,
       "d582410c-99e8-4789-9dc1-48b472ae4f15": 1798038255,
-      "f86f2514-0af3-455d-886b-a56aba13fb7e": 1798038255
+      "f86f2514-0af3-455d-886b-a56aba13fb7e": 1798038255,
+      "fcc01381-def4-4d4c-9bcc-b4091f73e547": 1798128238
     },
     "lever:linkedin": {
       "5a4596c4-11c4-4852-821d-33dc3b529012": 1797288277,
@@ -20938,7 +20942,9 @@
       "744000168891674": 1798117477,
       "744000168890634": 1798117477,
       "744000168895640": 1798121076,
-      "744000168895190": 1798121076
+      "744000168895190": 1798121076,
+      "744000168905649": 1798128257,
+      "744000168904912": 1798128257
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -23925,7 +23931,8 @@
       "/job/HINJEWADI-PUNE/Core-Operations--Senior-Associate_R-799010-1": 1798120931,
       "/job/HINJEWADI-PUNE/Data-Analysis---Assistant-Vice-President_R-796696-1": 1798120931,
       "/job/HINJEWADI-PUNE/Data-Operations---Manager_R-796699-1": 1798120931,
-      "/job/HINJEWADI-PUNE/Data-Operations---Manager_R-802635": 1798120931
+      "/job/HINJEWADI-PUNE/Data-Operations---Manager_R-802635": 1798120931,
+      "/job/Mumbai-India/Middle-Office---Manager_R-801525": 1798128130
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -24248,7 +24255,8 @@
       "/job/IN---Bengaluru-India/Associate-Accountant--T-E-Auditor-1_REF091939W": 1798110178,
       "/job/GB---Basingstoke-United-Kingdom/Software-Engineer---Developer-Platform---SRE--Open-_REF076349W": 1798120959,
       "/job/GB---Basingstoke-United-Kingdom/Software-Engineer_REF076350W": 1798120959,
-      "/job/US---Austin-TX/Strategic-Workforce-Planning-Advisory_REF091973W": 1798120959
+      "/job/US---Austin-TX/Strategic-Workforce-Planning-Advisory_REF091973W": 1798120959,
+      "/job/CO---Bogota-Colombia/Finance-Analyst_REF090973W": 1798128159
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -26438,7 +26446,19 @@
       "/job/OREM-UT/Teller-Part-Time-Geneva-Orem_R-594636": 1798120915,
       "/job/CHARLOTTE-NC/Principal-Engineer-Consumer-Technology_R-594360": 1798120915,
       "/job/LEXINGTON-VA/Teller-Part-Time-Lexington-Branch_R-594380": 1798120915,
-      "/job/NORCROSS-GA/Teller-Part-Time-Peachtree-Corners-Branch_R-594479": 1798120915
+      "/job/NORCROSS-GA/Teller-Part-Time-Peachtree-Corners-Branch_R-594479": 1798120915,
+      "/job/ATLANTA-GA/Registered-Client-Associate_R-594120": 1798128116,
+      "/job/OMAHA-NE/Personal-Banker-52nd---Ames-Omaha_R-591987": 1798128116,
+      "/job/MILL-CREEK-WA/Personal-Banker-Cascadia-District_R-594698": 1798128116,
+      "/job/MIAMI-GARDENS-FL/Teller-Country-Club_R-585948-1": 1798128116,
+      "/job/COLORADO-SPRINGS-CO/Teller-Colorado-Springs-South_R-594626": 1798128116,
+      "/job/HENDERSON-NV/Personal-Banker-South-Vegas-Valley_R-594737": 1798128116,
+      "/job/JACKSONVILLE-BEACH-FL/Relationship-Banker-Jacksonville-Beach_R-594718": 1798128116,
+      "/job/AVON-CO/Personal-Banker-Avon-Chapel-Square--Avon--CO_R-590078-1": 1798128116,
+      "/job/LINCOLN-NE/Teller-Part-Time-Pioneers_R-589734": 1798128116,
+      "/job/LEXINGTON-SC/Senior-Premier-Banker-Lexington-Main_R-587724": 1798128116,
+      "/job/GLENDALE-AZ/Personal-Banker-67th-Ave---Bell_R-594701-1": 1798128116,
+      "/job/ASHEVILLE-NC/Personal-Banker-Asheville-North_R-593913": 1798128116
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -27114,7 +27134,13 @@
       "/job/Chicago-Illinois-United-States-of-America/Sr-Data-Scientist_R0139877": 1798063374,
       "/job/Chicago-Illinois-United-States-of-America/Risk-Strategy-Manager---First-Party-Fraud-and-Abuse_R0139876": 1798063374,
       "/job/San-Jose-California-United-States-of-America/Staff-Database-Engineer_R0139107": 1798066985,
-      "/job/Chennai-Tamil-Nadu-India/Staff-Data-Scientist_R0138621": 1798095786
+      "/job/Chennai-Tamil-Nadu-India/Staff-Data-Scientist_R0138621": 1798095786,
+      "/job/Guatemala-Virtual/Java-Backend-Engineer_R0139750": 1798128167,
+      "/job/Guatemala-Virtual/Java-Backend-Engineer_R0139756": 1798128167,
+      "/job/Guatemala-Virtual/Java-Backend-Engineer_R0139746": 1798128167,
+      "/job/Guatemala-Virtual/Java-Backend-Engineer_R0139753": 1798128167,
+      "/job/Guatemala-Virtual/Java-Backend-Engineer_R0139754": 1798128167,
+      "/job/Paris-France/Manager--Performance-Marketing_R0138997-1": 1798128167
     },
     "workday:micron/External": {
       "/job/Hsinchu-Taiwan/Staff-ASIC-Product-Engineer_JR119958": 1797293000,
@@ -32629,6 +32655,33 @@
         [
           "Recruiters at Google",
           "https://www.linkedin.com/search/results/people/?keywords=Google%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Toast",
+      "when": "24 Dec, 04:03 PM",
+      "job": {
+        "id": "8395672",
+        "title": "Software Engineer II, Backend",
+        "location": "Remote - Canada",
+        "url": "https://careers.toasttab.com/jobs?gh_jid=8395672",
+        "age_h": 0.6819312461111111,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Toast%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Toast",
+          "https://www.linkedin.com/search/results/people/?keywords=Toast%20java%20India"
+        ],
+        [
+          "Recruiters at Toast",
+          "https://www.linkedin.com/search/results/people/?keywords=Toast%20recruiter%20India"
         ]
       ]
     }
