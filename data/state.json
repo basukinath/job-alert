@@ -2618,7 +2618,8 @@
       "352013": 1798070511,
       "355368": 1798070511,
       "355385": 1798070511,
-      "355183": 1798070511
+      "355183": 1798070511,
+      "355401": 1798081315
     },
     "amazon": {
       "10628172": 1797285549,
@@ -6601,7 +6602,8 @@
       "8510106": 1798030993,
       "8508389": 1798038225,
       "8278702": 1798041858,
-      "8510561": 1798071982
+      "8510561": 1798071982,
+      "8510984": 1798081462
     },
     "greenhouse:twilio": {
       "8316035": 1797288262,
@@ -20786,7 +20788,10 @@
       "744000168809989": 1798059801,
       "744000168809014": 1798059801,
       "744000168840149": 1798077896,
-      "744000168830326": 1798077896
+      "744000168830326": 1798077896,
+      "744000168851519": 1798081491,
+      "744000168851469": 1798081491,
+      "744000168851189": 1798081491
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -21529,7 +21534,8 @@
       "744000168760606": 1798038275,
       "744000168755424": 1798038275,
       "744000168769656": 1798041906,
-      "744000168805170": 1798056243
+      "744000168805170": 1798056243,
+      "744000168850679": 1798081493
     },
     "smartrecruiters:valuelabs": {
       "111917501": 1797288286
@@ -23265,7 +23271,8 @@
       "/job/Washington---Seattle-Campus/Sr-Product-Manager--EG-Advertising---Travel-Supply-Campaigns_R-111036": 1797966238,
       "/job/Washington---Seattle-Campus/Senior-Manager--Payment-Strategy---Planning_R-111496": 1797980675,
       "/job/Australia---Sydney/Senior-Manager-Government---Corporate-Affairs-ANZ_R-112245": 1798020268,
-      "/job/Washington---Seattle-Campus/Senior-Marketing-Finance-Manager_R-111499": 1798049046
+      "/job/Washington---Seattle-Campus/Senior-Marketing-Finance-Manager_R-111499": 1798049046,
+      "/job/China---Shanghai/Account-Manager--Shanghai-_R-111573": 1798081508
     },
     "workday:postman/careers": {
       "/job/NYC-NY-US/Frontier-AI-Engineer_JR1000136": 1797288308,
@@ -24053,7 +24060,9 @@
       "/job/US---Austin-TX/Sr-SW-Engineer_REF092010W": 1798063362,
       "/job/US---Austin-TX/Sr-Data-SW-Engineer_REF091859W": 1798063362,
       "/job/US---Austin-TX/Sr-SW-Engineer---DevOps_REF091874W": 1798063362,
-      "/job/US---Foster-City-CA/Vice-President--North-America-Principal-Economist_REF092056W": 1798063362
+      "/job/US---Foster-City-CA/Vice-President--North-America-Principal-Economist_REF092056W": 1798063362,
+      "/job/CN---Beijing-China/Senior-Manager--Revenue-Operations--Mainland-China_REF090447W": 1798081367,
+      "/job/SG---Singapore/Manager_REF090812W": 1798081367
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -26218,7 +26227,11 @@
       "/job/RUIDOSO-NM/Teller-Ruidoso_R-592071": 1798071836,
       "/job/ALBUQUERQUE-NM/Teller-Part-Time-North-Fourth_R-593995": 1798071836,
       "/job/RUIDOSO-NM/Teller-Part-Time-Ruidoso-New-Mexico_R-594202-1": 1798071836,
-      "/job/ALBUQUERQUE-NM/Teller-Part-Time-North-Fourth_R-593994": 1798071836
+      "/job/ALBUQUERQUE-NM/Teller-Part-Time-North-Fourth_R-593994": 1798071836,
+      "/job/NEW-YORK-NY/Securities-Trading-Program-Analyst---Cash-Equities-Trading_R-593799": 1798081312,
+      "/job/CENTENNIAL-CO/Teller-Part-Time-Dry-Creek_R-594460": 1798081312,
+      "/job/LILBURN-GA/Teller-Part-Time-Lilburn-Crossing_R-594166-1": 1798081312,
+      "/job/CHANDLER-AZ/Personal-Banker---Dobson---Ray_R-594228": 1798081312
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -27454,7 +27467,12 @@
       "/job/Boise-ID---ID1/New-College-Grad---PCVD-Process-Engineer_JR121680": 1798063393,
       "/job/Boise-ID---Main-Site/Engineering-Execution-Manager--EEM-_JR121480": 1798063393,
       "/job/Manassas-VA----Fab-6/Equipment-Maintenance-Technician_JR121460": 1798063393,
-      "/job/Boise-ID---ID1/CMP-Process-Engineer_JR115196-1": 1798063393
+      "/job/Boise-ID---ID1/CMP-Process-Engineer_JR115196-1": 1798063393,
+      "/job/Fab-10NX-Singapore/Engineer--Product-Integration-Engineering--PIE-_JR121721": 1798081399,
+      "/job/Fab-10NX-Singapore/Engineer--Product-Integration-Engineering--ADTS-_JR121717": 1798081399,
+      "/job/Fab-10NX-Singapore/F10-Probe-Manufacturing-Manager_JR115719": 1798081399,
+      "/job/Taichung---Fab-16-Taiwan/Senior---Staff---Principal-Engineer--GMEE-Fab-PEE_JR121692": 1798081399,
+      "/job/Fab-10NX-Singapore/Intern---Manufacturing-Dry-Etch-Technician_JR118941": 1798081399
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -27874,7 +27892,8 @@
       "/job/Canada---Mississauga/Senior-Marketing-Manager--Rare-Disease_R-265284-1": 1798063430,
       "/job/Canada---Alberta/Account-Development-Representative--General-Medicine--Calgary--Southern-Alberta-_R-265415-1": 1798063430,
       "/job/US---Ohio---New-Albany/Senior-Manufacturing-Process-Technician--12-hour-shifts-6am-6pm-_R-215518": 1798063430,
-      "/job/US---Massachusetts---Cambridge/Process-Development-Associate---Scaleup-Lab-Pilot-Plant_R-265510": 1798067041
+      "/job/US---Massachusetts---Cambridge/Process-Development-Associate---Scaleup-Lab-Pilot-Plant_R-265510": 1798067041,
+      "/job/China---Beijing/District-Manager-CV-Beijing_R-265516": 1798081435
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
