@@ -9192,7 +9192,8 @@
       "5331427007": 1797962712,
       "5331429007": 1797962712,
       "5333748007": 1797991532,
-      "5316968007": 1798016574
+      "5316968007": 1798016574,
+      "5330774007": 1798088667
     },
     "greenhouse:harnessinc": {
       "5088981007": 1797288263,
@@ -20804,7 +20805,8 @@
       "744000168852929": 1798085086,
       "744000168852739": 1798085086,
       "744000168852409": 1798085086,
-      "744000168852369": 1798085086
+      "744000168852369": 1798085086,
+      "744000168854089": 1798088695
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -24079,7 +24081,11 @@
       "/job/SG---Singapore/Client-Consulting-Director_REF090842W-1": 1798084965,
       "/job/SG---Singapore/Senior--Client-Consulting-Manager--VCA-_REF091579W": 1798084965,
       "/job/SG---Singapore/Senior-Director--Credit-Expansion-Lead--VCA_REF091454W": 1798084965,
-      "/job/SG---Singapore/Client-Consulting-Senior-Manager_REF091578W": 1798084965
+      "/job/SG---Singapore/Client-Consulting-Senior-Manager_REF091578W": 1798084965,
+      "/job/SG---Singapore/Senior-Sales-Manager--Visa-Direct_REF091085W": 1798088571,
+      "/job/SG---Singapore/Sr-Director--Head-of-Visa-Direct--Singapore--Malaysia--Thailand--SMT-_REF091086W-2": 1798088571,
+      "/job/SG---Singapore/Head-of-Acquirer-Practice--SEA_REF082054W-1": 1798088571,
+      "/job/SG---Singapore/Program-Director--Client-Consulting_REF091565W": 1798088571
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -24285,7 +24291,12 @@
       "/job/IND---Coimbatore-708/Technical-Consultant-Int---OMS-Functional-support_263649": 1797926632,
       "/job/Bangalore/Lead-Software-Engineer---Java-Full-stack_263716": 1797930220,
       "/job/Barcelona/Inside-Sales-Intern_264053": 1797962689,
-      "/job/Monterrey/Sr-Collections-Specialist_264162": 1798056175
+      "/job/Monterrey/Sr-Collections-Specialist_264162": 1798056175,
+      "/job/Hyderabad/Software-Engineer_263944": 1798088643,
+      "/job/Hyderabad/Sr-QA-Architect---PD_263943": 1798088643,
+      "/job/Bangalore/Lead-Analyst-Security-Engineer_263575": 1798088643,
+      "/job/Hyderabad/Lead-Software-Engineer_263888": 1798088643,
+      "/job/Hyderabad/Staff-Software-Engineer-I_263886-1": 1798088643
     },
     "workday:ssctech/ssctechnologies": {
       "/job/Maharashtra-Navi-Mumbai/Hiring-Private-Equity-Accounting-Professionals-_R46445": 1797289379,
@@ -26249,7 +26260,8 @@
       "/job/NEW-YORK-NY/Securities-Trading-Program-Analyst---Cash-Equities-Trading_R-593799": 1798081312,
       "/job/CENTENNIAL-CO/Teller-Part-Time-Dry-Creek_R-594460": 1798081312,
       "/job/LILBURN-GA/Teller-Part-Time-Lilburn-Crossing_R-594166-1": 1798081312,
-      "/job/CHANDLER-AZ/Personal-Banker---Dobson---Ray_R-594228": 1798081312
+      "/job/CHANDLER-AZ/Personal-Banker---Dobson---Ray_R-594228": 1798081312,
+      "/job/CORPUS-CHRISTI-TX/Teller-Bilingual-Part-Time-Spanish-Corpus-Christi-Alameda-and-MB_R-590174": 1798088516
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -27493,7 +27505,9 @@
       "/job/Fab-10NX-Singapore/Engineer--Product-Integration-Engineering--ADTS-_JR121717": 1798081399,
       "/job/Fab-10NX-Singapore/F10-Probe-Manufacturing-Manager_JR115719": 1798081399,
       "/job/Taichung---Fab-16-Taiwan/Senior---Staff---Principal-Engineer--GMEE-Fab-PEE_JR121692": 1798081399,
-      "/job/Fab-10NX-Singapore/Intern---Manufacturing-Dry-Etch-Technician_JR118941": 1798081399
+      "/job/Fab-10NX-Singapore/Intern---Manufacturing-Dry-Etch-Technician_JR118941": 1798081399,
+      "/job/Taichung---MTB-Taiwan/MTB-ASSY-MRDA-EQUIPMENT-ENGINEER_JR121658-1": 1798088603,
+      "/job/Fab-10NX-Singapore/Engineer--Test-Solutions_JR120316": 1798088603
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -32184,6 +32198,87 @@
         [
           "Recruiters at Wells Fargo",
           "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Blue Yonder",
+      "when": "24 Dec, 05:04 AM",
+      "job": {
+        "id": "/job/Hyderabad/Software-Engineer_263944",
+        "title": "Software Engineer",
+        "location": "Hyderabad",
+        "url": "https://jda.wd5.myworkdayjobs.com/JDA_Careers/job/Hyderabad/Software-Engineer_263944",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Blue%20Yonder%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Blue Yonder",
+          "https://www.linkedin.com/search/results/people/?keywords=Blue%20Yonder%20java%20India"
+        ],
+        [
+          "Recruiters at Blue Yonder",
+          "https://www.linkedin.com/search/results/people/?keywords=Blue%20Yonder%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Blue Yonder",
+      "when": "24 Dec, 05:04 AM",
+      "job": {
+        "id": "/job/Hyderabad/Lead-Software-Engineer_263888",
+        "title": "Lead Software Engineer",
+        "location": "Hyderabad",
+        "url": "https://jda.wd5.myworkdayjobs.com/JDA_Careers/job/Hyderabad/Lead-Software-Engineer_263888",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Blue%20Yonder%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Blue Yonder",
+          "https://www.linkedin.com/search/results/people/?keywords=Blue%20Yonder%20java%20India"
+        ],
+        [
+          "Recruiters at Blue Yonder",
+          "https://www.linkedin.com/search/results/people/?keywords=Blue%20Yonder%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Blue Yonder",
+      "when": "24 Dec, 05:04 AM",
+      "job": {
+        "id": "/job/Hyderabad/Staff-Software-Engineer-I_263886-1",
+        "title": "Staff Software Engineer I",
+        "location": "Hyderabad",
+        "url": "https://jda.wd5.myworkdayjobs.com/JDA_Careers/job/Hyderabad/Staff-Software-Engineer-I_263886-1",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Blue%20Yonder%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Blue Yonder",
+          "https://www.linkedin.com/search/results/people/?keywords=Blue%20Yonder%20java%20India"
+        ],
+        [
+          "Recruiters at Blue Yonder",
+          "https://www.linkedin.com/search/results/people/?keywords=Blue%20Yonder%20recruiter%20India"
         ]
       ]
     }
