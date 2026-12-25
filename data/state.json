@@ -2648,7 +2648,9 @@
       "355162": 1798156921,
       "355164": 1798156921,
       "354794": 1798164148,
-      "354792": 1798164148
+      "354792": 1798164148,
+      "355402": 1798167714,
+      "355416": 1798167714
     },
     "amazon": {
       "10628172": 1797285549,
@@ -20970,7 +20972,16 @@
       "744000168904912": 1798128257,
       "744000168922728": 1798160610,
       "744000168957475": 1798164278,
-      "744000168954829": 1798164278
+      "744000168954829": 1798164278,
+      "744000168962939": 1798167854,
+      "744000168962899": 1798167854,
+      "744000168962859": 1798167854,
+      "744000168962819": 1798167854,
+      "744000168962719": 1798167854,
+      "744000168962619": 1798167854,
+      "744000168962299": 1798167854,
+      "744000168962209": 1798167854,
+      "744000168962179": 1798167854
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -32764,6 +32775,34 @@
         [
           "Recruiters at Toast",
           "https://www.linkedin.com/search/results/people/?keywords=Toast%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Oracle",
+      "when": "25 Dec, 03:01 AM",
+      "job": {
+        "id": "355402",
+        "title": "Principal Platform Software Engineer",
+        "location": "BENGALURU, KARNATAKA, India | HYDERABAD, TELANGANA, India",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355402",
+        "age_h": 24.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Oracle%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Oracle",
+          "https://www.linkedin.com/search/results/people/?keywords=Oracle%20java%20India"
+        ],
+        [
+          "Recruiters at Oracle",
+          "https://www.linkedin.com/search/results/people/?keywords=Oracle%20recruiter%20India"
         ]
       ]
     }
