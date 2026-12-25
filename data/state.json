@@ -21072,7 +21072,9 @@
       "744000168970669": 1798189388,
       "744000168972329": 1798193057,
       "744000168972189": 1798193057,
-      "744000168972089": 1798193057
+      "744000168972089": 1798193057,
+      "744000168972919": 1798196667,
+      "744000168972879": 1798196667
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -24065,7 +24067,9 @@
       "/job/Mumbai-India/Middle-Office---Manager_R-801525": 1798128130,
       "/job/Hangzhou-China/Operations-Portfolio-Management--SrAssc_R-802632-2": 1798174929,
       "/job/HINJEWADI-PUNE/Core-Operations--Officer_R-799009-1": 1798178529,
-      "/job/Sacramento-California/Private-Equity--Fund-Accounting---Administration--Officer_R-802644": 1798185708
+      "/job/Sacramento-California/Private-Equity--Fund-Accounting---Administration--Officer_R-802644": 1798185708,
+      "/job/Hangzhou-China/Alpha-Operations-Portfolio-Management--Assc1_R-802646": 1798196524,
+      "/job/Hangzhou-China/Alpha-Portfolio-Readiness--SrAssc_R-802645": 1798196524
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -27910,7 +27914,8 @@
       "/job/Hashimoto-Japan/LPDDR-Layout-Design-Engineer_JR121441": 1798120978,
       "/job/Boise-ID---Main-Site/Strategic-University-Partnerships-Director---Micron-Research-Labs_JR121458": 1798149745,
       "/job/Boise-ID---Main-Site/CMP-Process-Development-Engineer_JR117484": 1798149745,
-      "/job/Boise-ID---Main-Site/Engineer--DRAM--Advanced-DRAM-and-EM-Device-Cell-Technology_JR102268": 1798156983
+      "/job/Boise-ID---Main-Site/Engineer--DRAM--Advanced-DRAM-and-EM-Device-Cell-Technology_JR102268": 1798156983,
+      "/job/Hiroshima---Fab-15-Japan/---_JR121783": 1798196555
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
