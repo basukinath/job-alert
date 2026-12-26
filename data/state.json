@@ -21105,7 +21105,10 @@
       "744000169002729": 1798275821,
       "744000169002689": 1798275821,
       "744000169002659": 1798275821,
-      "744000169004679": 1798286606
+      "744000169004679": 1798286606,
+      "744000169005489": 1798290201,
+      "744000169005169": 1798290201,
+      "744000169004999": 1798290201
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -23479,7 +23482,8 @@
       "/job/CAN-ON-THUNDER-BAY-01166-WM-SUPERCENTER/XMLNAME--CAN--Pharmacy-Assistant-Part-Time_R-2745444": 1797984366,
       "/job/Zephyrhills-FL/XMLNAME--USA--Overnight-Stocking-Coach-near-Tampa--FL_R-2746004-1": 1798049044,
       "/job/USA-CA-CITRUS-HEIGHTS-04799-SAMS-CLUB/XMLNAME--USA--Member-Specialist_R-2746001": 1798049044,
-      "/job/New-Glasgow-NS/XMLNAME--CAN--Overnight-Associate_R-2746538": 1798121090
+      "/job/New-Glasgow-NS/XMLNAME--CAN--Overnight-Associate_R-2746538": 1798121090,
+      "/job/CAN-NS-HALIFAX-03138-WM-SUPERCENTER/XMLNAME--CAN--Overnight-Associate_R-2746873": 1798290226
     },
     "workday:expedia/search": {
       "/job/Washington---Seattle-Campus/Software-Development-Engineer-II---Marketplace-Technology_R-111891": 1797288304,
