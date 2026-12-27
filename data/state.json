@@ -3379,7 +3379,8 @@
       "10628174": 1798308101,
       "10632684": 1798311700,
       "10637650": 1798383708,
-      "10637651": 1798384956
+      "10637651": 1798384956,
+      "10637652": 1798390904
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -25218,7 +25219,9 @@
       "/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2": 1798135383,
       "/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541-1": 1798135383,
       "/job/Bristol-Avon-United-Kingdom/Pricing-Lead---Custom_1217630": 1798135383,
-      "/job/Mississauga-Ontario-Canada/Customer-Success-Manager_1219189": 1798149785
+      "/job/Mississauga-Ontario-Canada/Customer-Success-Manager_1219189": 1798149785,
+      "/job/Chippewa-Falls-Wisconsin-United-States-of-America/Mechanical-Technician_1219629-1": 1798390962,
+      "/job/Chippewa-Falls-Wisconsin-United-States-of-America/Industrial-Engineer_1219627": 1798390962
     },
     "workday:wf/WellsFargoJobs": {
       "/job/LAS-VEGAS-NV/North-Vegas-Valley-Branch-Manager_R-592732": 1797292928,
@@ -27029,7 +27032,8 @@
       "/job/Boston-MA/Target-Date-Funds---Portfolio-Manager_2139784": 1798063330,
       "/job/Boston-MA/Director--HR-Strategic-Programs_2135741": 1798063330,
       "/job/Bangalore-Karnataka/System-Engineer---Linux-Unix---Middleware_2139972": 1798095742,
-      "/job/Boston-MA/Senior-Consultant_2140519": 1798120935
+      "/job/Boston-MA/Senior-Consultant_2140519": 1798120935,
+      "/job/Durham-NC/VP--Autonomous-Operations_2137803-1": 1798390909
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
