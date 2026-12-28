@@ -1866,7 +1866,10 @@
       "210819966": 1798437698,
       "210819348": 1798439923,
       "210819436": 1798439923,
-      "210812781": 1798441303
+      "210812781": 1798441303,
+      "210789446": 1798444890,
+      "210818688": 1798444890,
+      "210819964": 1798444890
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -3408,7 +3411,9 @@
       "10637686": 1798434095,
       "10637700": 1798439928,
       "10637699": 1798439928,
-      "10637701": 1798439928
+      "10637701": 1798439928,
+      "10637714": 1798444897,
+      "10637702": 1798444897
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -3493,7 +3498,8 @@
       "103331524354417350": 1798117306,
       "84491886533714630": 1798120921,
       "90433703204790982": 1798120921,
-      "131764895048704710": 1798124510
+      "131764895048704710": 1798124510,
+      "87605845197497030": 1798444897
     },
     "greenhouse:highradius": {
       "6542907003": 1797285550,
@@ -11876,7 +11882,9 @@
       "e184b67a-5aad-4a55-b27d-9d9c1ee4f83b": 1797491134,
       "304e4b71-20d4-4dc1-ada3-42704198be95": 1797577426,
       "9205b29b-1f94-46b9-93b9-585cb0aebcd9": 1798009504,
-      "e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a": 1798099395
+      "e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a": 1798099395,
+      "d1aa34f0-3db4-4ba0-bf2b-896bc77f2b1d": 1798444962,
+      "3601cbe1-9945-4b56-bd38-be35dbe68ee2": 1798444962
     },
     "lever:paytm": {
       "33107df9-3a98-4aef-b5b1-a99185fe1358": 1797288270,
@@ -12628,7 +12636,8 @@
       "6000000001673735": 1798272223,
       "6000000001673760": 1798282975,
       "6000000001673864": 1798434163,
-      "6000000001673869": 1798437770
+      "6000000001673869": 1798437770,
+      "6000000001673997": 1798444966
     },
     "ashby:snowflake": {
       "57131f28-cdf8-4776-aa87-8f9339e494ab": 1797288272,
@@ -21349,7 +21358,20 @@
       "744000169075761": 1798440008,
       "744000169079149": 1798441423,
       "744000169078639": 1798441423,
-      "744000169078059": 1798441423
+      "744000169078059": 1798441423,
+      "744000169084444": 1798444990,
+      "744000169084329": 1798444990,
+      "744000169084239": 1798444990,
+      "744000169083684": 1798444990,
+      "744000169083860": 1798444990,
+      "744000169083620": 1798444990,
+      "744000169083339": 1798444990,
+      "744000169081895": 1798444990,
+      "744000169082939": 1798444990,
+      "744000169082381": 1798444990,
+      "744000169081809": 1798444990,
+      "744000169079849": 1798444990,
+      "744000169079289": 1798444990
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -24686,7 +24708,8 @@
       "/job/PH---Pasay-Philippines---Manila/Client-Care-Associate--Acceptance-Support--Authorizenet-_REF092104W": 1798434112,
       "/job/PH---Pasay-Philippines---Manila/Service-Experience-Analyst_REF092111W": 1798437721,
       "/job/PH---Pasay-Philippines---Manila/Sr-Manager--Service-Experience_REF092107W": 1798437721,
-      "/job/IN---Bengaluru-India/Sr-Software-Engineer--3--years--Golang--Event-Driven-_REF091962W": 1798439945
+      "/job/IN---Bengaluru-India/Sr-Software-Engineer--3--years--Golang--Event-Driven-_REF091962W": 1798439945,
+      "/job/IN---Mumbai-India/Director--Cyber-Risk-Practice-India-and-South-Asia_REF092060W": 1798444914
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -24905,7 +24928,8 @@
       "/job/Hyderabad/Staff-Software-Engineer-I_263887": 1798095847,
       "/job/Hyderabad/QA-Architect---PD_263889": 1798095847,
       "/job/Hyderabad/Staff-Engineer----Security--Cloud-Security-_264099": 1798110226,
-      "/job/Dallas/Sr-Director--Professional-Services-SalesOp_264155-1": 1798437753
+      "/job/Dallas/Sr-Director--Professional-Services-SalesOp_264155-1": 1798437753,
+      "/job/Pune---BYDS/Sr-Java-Developer---BYDS_262434-1": 1798444946
     },
     "workday:ssctech/ssctechnologies": {
       "/job/Maharashtra-Navi-Mumbai/Hiring-Private-Equity-Accounting-Professionals-_R46445": 1797289379,
@@ -25358,7 +25382,8 @@
       "/job/Mississauga-Ontario-Canada/Customer-Success-Manager_1219189": 1798149785,
       "/job/Chippewa-Falls-Wisconsin-United-States-of-America/Mechanical-Technician_1219629-1": 1798390962,
       "/job/Chippewa-Falls-Wisconsin-United-States-of-America/Industrial-Engineer_1219627": 1798390962,
-      "/job/Schiphol-Rijk-Netherlands/Enterprise-Account-Manager-for-Manufacturing_1210757": 1798408951
+      "/job/Schiphol-Rijk-Netherlands/Enterprise-Account-Manager-for-Manufacturing_1210757": 1798408951,
+      "/job/Bengaluru-Karntaka-India/Software-Developer_1220172": 1798444954
     },
     "workday:wf/WellsFargoJobs": {
       "/job/LAS-VEGAS-NV/North-Vegas-Valley-Branch-Manager_R-592732": 1797292928,
@@ -26939,7 +26964,9 @@
       "/job/Bengaluru-India/Senior-Institutional-Investment-Operations-Representative_R-593023": 1798434088,
       "/job/ATLANTA-GA/Senior-Premier-Banker-City-of-Atlanta-District_R-590990": 1798437699,
       "/job/ATLANTA-GA/Personal-Banker-Bilingual-Clairmont-Briarcliff_R-594092": 1798437699,
-      "/job/Bengaluru-India/Senior-Commercial-Lending-Servicing-Representative---Loan-Syndication--Loan-Servicing--Loan-Trade-Settlements--Loan-IQ_R-584369-1": 1798437699
+      "/job/Bengaluru-India/Senior-Commercial-Lending-Servicing-Representative---Loan-Syndication--Loan-Servicing--Loan-Trade-Settlements--Loan-IQ_R-584369-1": 1798437699,
+      "/job/IRVINE-CA/Lead-Commercial-Banking-Relationship-Manager_R-594417": 1798444892,
+      "/job/SAN-FRANCISCO-CA/Renewable-Energy---Environmental-Finance-Analyst_R-592447": 1798444892
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -27395,7 +27422,8 @@
       "/job/London-England-Angel-Lane/Senior-Security-Monitoring-and-Response-Analyst_R-278772": 1798110170,
       "/job/Pune-India/Software-Engineer_R-290463": 1798120951,
       "/job/Pune-India/Senior-Software-Engineer--Java-_R-289595": 1798120951,
-      "/job/Taipei-Taiwan/Consultant--AI-Platform-Implementation_R-297091-1": 1798423332
+      "/job/Taipei-Taiwan/Consultant--AI-Platform-Implementation_R-297091-1": 1798423332,
+      "/job/Tokyo-Japan/Consultant--Growth-Marketing_R-297053": 1798444910
     },
     "workday:paypal/jobs": {
       "/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer---Android_R0139799": 1797292981,
@@ -28669,7 +28697,13 @@
       "/job/China---Shanghai/Business-Development-Manager_R-265536": 1798185757,
       "/job/Algeria---Algiers/CW--Value--Access---Pricing--Sr-Manager--Maghreb---_R-265628": 1798293750,
       "/job/Morocco---Cassablanca/Sr-Biopharmaceutical-Rep_R-265627": 1798293750,
-      "/job/Japan---Tokyo/Contract-Development-and-Manufacturing-Manager_R-264831-9": 1798434140
+      "/job/Japan---Tokyo/Contract-Development-and-Manufacturing-Manager_R-264831-9": 1798434140,
+      "/job/China---Lishui/Biopharmaceutical-Rep-Combo-Lishui_R-265593": 1798444942,
+      "/job/China---Beijing/Biopharmaceutical-Rep-Repatha-Beijing_R-264548": 1798444942,
+      "/job/China---Shanghai/Biopharmaceutical-Rep--Prolia--Shanghai_R-263789": 1798444942,
+      "/job/China---Wenzhou/Biopharmaceutical-Rep-Prolia-Wenzhou_R-264534": 1798444942,
+      "/job/China---Hangzhou/Biopharmaceutical-Rep-Prolia-Hangzhou_R-265592": 1798444942,
+      "/job/China---Ningbo/Biopharmaceutical-Rep-Prolia-Ningbo_R-265590": 1798444942
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
@@ -33222,6 +33256,34 @@
         [
           "Recruiters at Oracle",
           "https://www.linkedin.com/search/results/people/?keywords=Oracle%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "JPMorgan Chase",
+      "when": "28 Dec, 08:01 AM",
+      "job": {
+        "id": "210819964",
+        "title": "Lead Software Engineer - Java, AWS",
+        "location": "Hyderabad, Telangana, India | Bengaluru, Karnataka, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819964",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20NIT%20Calicut"
+        ],
+        [
+          "Javas at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20java%20India"
+        ],
+        [
+          "Recruiters at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
         ]
       ]
     }
