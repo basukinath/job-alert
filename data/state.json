@@ -1882,7 +1882,10 @@
       "210817957": 1798459291,
       "210819763": 1798459291,
       "210819972": 1798459291,
-      "210819977": 1798459291
+      "210819977": 1798459291,
+      "210819573": 1798462890,
+      "210819601": 1798462890,
+      "210819796": 1798462890
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -3448,7 +3451,8 @@
       "10637176": 1798455703,
       "10637177": 1798455703,
       "10637178": 1798455703,
-      "10637179": 1798455703
+      "10637179": 1798455703,
+      "10637788": 1798462895
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -5171,7 +5175,8 @@
       "/job/Japan---Tokyo/Policy-Senior-Lead_JR370467": 1798160513,
       "/job/Taiwan---Remote/Manager--Tableau_JR371573-1": 1798182117,
       "/job/Thailand---Bangkok/Named-Account-Executive---Enterprise_JR373444": 1798448504,
-      "/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736": 1798459311
+      "/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736": 1798459311,
+      "/job/India---Bangalore/Manager--Technical-Consulting--Slack_JR363642": 1798462904
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -12691,7 +12696,10 @@
       "6000000001673997": 1798444966,
       "6000000001674117": 1798448569,
       "6000000001674091": 1798448569,
-      "6000000001674224": 1798455794
+      "6000000001674224": 1798455794,
+      "6000000001674320": 1798463005,
+      "6000000001674308": 1798463005,
+      "6000000001674302": 1798463005
     },
     "ashby:snowflake": {
       "57131f28-cdf8-4776-aa87-8f9339e494ab": 1797288272,
@@ -19277,7 +19285,13 @@
       "744000168891539": 1798117472,
       "744000168898779": 1798124610,
       "744000169078819": 1798441413,
-      "744000169106209": 1798459404
+      "744000169106209": 1798459404,
+      "744000169108599": 1798463024,
+      "744000169108349": 1798463024,
+      "744000169108099": 1798463024,
+      "744000169107809": 1798463024,
+      "744000169107114": 1798463024,
+      "744000169107309": 1798463024
     },
     "smartrecruiters:boschgroup": {
       "744000167039714": 1797288285,
@@ -21462,7 +21476,16 @@
       "744000169105379": 1798459423,
       "744000169105129": 1798459423,
       "744000169104919": 1798459423,
-      "744000169102948": 1798459423
+      "744000169102948": 1798459423,
+      "744000169110839": 1798463027,
+      "744000169110309": 1798463027,
+      "744000169110269": 1798463027,
+      "744000169109629": 1798463027,
+      "744000169109211": 1798463027,
+      "744000169108640": 1798463027,
+      "744000169107672": 1798463027,
+      "744000169107909": 1798463027,
+      "744000169106900": 1798463027
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -27760,7 +27783,8 @@
       "/job/Shanghai-China/Software-Engineer-Intern_R0138873": 1798441328,
       "/job/Bangalore-Karnataka-India/Senior-Software-Engineer_R0138472": 1798452115,
       "/job/Chennai-Tamil-Nadu-India/Staff-Machine-Learning-Engineer_R0139559-1": 1798459323,
-      "/job/Bangalore-Karnataka-India/Sr-Recruiter_R0138298": 1798459323
+      "/job/Bangalore-Karnataka-India/Sr-Recruiter_R0138298": 1798459323,
+      "/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139729": 1798462916
     },
     "workday:micron/External": {
       "/job/Hsinchu-Taiwan/Staff-ASIC-Product-Engineer_JR119958": 1797293000,
@@ -28809,7 +28833,8 @@
       "/job/China---Shanghai/Biopharmaceutical-Rep--Prolia--Shanghai_R-263789": 1798444942,
       "/job/China---Wenzhou/Biopharmaceutical-Rep-Prolia-Wenzhou_R-264534": 1798444942,
       "/job/China---Hangzhou/Biopharmaceutical-Rep-Prolia-Hangzhou_R-265592": 1798444942,
-      "/job/China---Ningbo/Biopharmaceutical-Rep-Prolia-Ningbo_R-265590": 1798444942
+      "/job/China---Ningbo/Biopharmaceutical-Rep-Prolia-Ningbo_R-265590": 1798444942,
+      "/job/United-States---Remote/Senior-Associate-Paralegal--Patent-Operations_R-257118-1": 1798462941
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
