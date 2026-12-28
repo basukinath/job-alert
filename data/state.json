@@ -1910,7 +1910,10 @@
       "210819818": 1798484489,
       "210819824": 1798484489,
       "210819828": 1798484489,
-      "210820028": 1798484489
+      "210820028": 1798484489,
+      "210804353": 1798488086,
+      "210817604": 1798488086,
+      "210819825": 1798488086
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -3573,7 +3576,8 @@
       "131764895048704710": 1798124510,
       "87605845197497030": 1798444897,
       "78186638319985350": 1798466503,
-      "133756746261766854": 1798466503
+      "133756746261766854": 1798466503,
+      "116457030310339270": 1798488112
     },
     "greenhouse:highradius": {
       "6542907003": 1797285550,
@@ -12320,7 +12324,9 @@
       "744000168299699": 1797883449,
       "744000168700409": 1798016580,
       "744000168800351": 1798052522,
-      "744000168800479": 1798052522
+      "744000168800479": 1798052522,
+      "744000169163329": 1798488204,
+      "744000169162769": 1798488204
     },
     "smartrecruiters:phonepelimited": {
       "1000000000008622": 1797288272,
@@ -13257,7 +13263,8 @@
       "8463448": 1797339805,
       "8474075": 1797361425,
       "8509591": 1797991550,
-      "7396663": 1798056205
+      "7396663": 1798056205,
+      "8517579": 1798488206
     },
     "greenhouse:turing": {
       "6128357004": 1797288272,
@@ -24107,7 +24114,8 @@
       "/job/USA---CA---Palo-Alto/Director--AI-Advisory_JR100900": 1797288312,
       "/job/USA---CA---Palo-Alto/Director--AI-Advisory_JR101159": 1797288312,
       "/job/USA---NY---New-York/Senior-Sales-Director_JR101210-1": 1797288312,
-      "/job/USA---TX---Remote/Global-Account-Director--GSI-Partners_JR101233": 1797314713
+      "/job/USA---TX---Remote/Global-Account-Director--GSI-Partners_JR101233": 1797314713,
+      "/job/USA---CA---Palo-Alto/Senior-Director--Sales---Customer-Service-AI_JR101053": 1798488278
     },
     "workday:statestreet/Global": {
       "/job/Quincy-Massachusetts/T26-8654---Infrastructure-Engineering--VP_R-800845-1": 1797289311,
@@ -24576,7 +24584,8 @@
       "/job/Irvine-California/Middle-Office-Operations--Senior-Associate_R-791663": 1798473711,
       "/job/Sacramento-California/Institutional-Sales-Consultant--VP-II---State-Street-Investment-Management_R-799869-1": 1798473711,
       "/job/Boston-Massachusetts/Senior-Analyst--Registration---Disclosures--AVP---State-Street-Investment-Management_R-802630": 1798473711,
-      "/job/Quincy-Massachusetts/ETF-Settlements--Officer_R-800159": 1798477308
+      "/job/Quincy-Massachusetts/ETF-Settlements--Officer_R-800159": 1798477308,
+      "/job/Boston-Massachusetts/Global-Client-Operating-Officer--GCOO---MD_R-802655-1": 1798488113
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -24922,7 +24931,8 @@
       "/job/US---San-Francisco-CA/Director--Strategic-Supplier-Acceptance-Market-Development_REF092085W-1": 1798473726,
       "/job/US---Austin-TX/Senior-Consultant--Client-Success_REF091798W": 1798484516,
       "/job/CO---Bogota-Colombia/Sr-Consultant--Implementation_REF091829W": 1798484516,
-      "/job/IN---Bengaluru-India/Sr-Director--Java-Python--Cloud-Platform-Engineering--Reliability--GenAI---18--years---experience-_REF092081W": 1798484516
+      "/job/IN---Bengaluru-India/Sr-Director--Java-Python--Cloud-Platform-Engineering--Reliability--GenAI---18--years---experience-_REF092081W": 1798484516,
+      "/job/US---Miami-FL/Sr-Manager-Performance---Market-Intelligence_REF090821W-1": 1798488133
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -25037,7 +25047,8 @@
       "/job/India-GCC-Puppalaguda-Village/Senior-Software-Engineer----Data_R2627636": 1798120995,
       "/job/India-GCC-Puppalaguda-Village/Senior-Software-Engineer---AI---Agentic-Engineering_R2627980": 1798120995,
       "/job/India-GCC-Puppalaguda-Village/Director_R2628237": 1798434136,
-      "/job/India-GCC-Puppalaguda-Village/IND-Staff-Engineer--Infrastructure---Windows-Platform-Engineer_R2627298": 1798466544
+      "/job/India-GCC-Puppalaguda-Village/IND-Staff-Engineer--Infrastructure---Windows-Platform-Engineer_R2627298": 1798466544,
+      "/job/Hartford-CT/Long-Term-Disability-Analyst_R2628164": 1798488157
     },
     "workday:jda/JDA_Careers": {
       "/job/Monterrey/Sr-Support-Engineer-1---WMS_263138": 1797289375,
@@ -27207,7 +27218,75 @@
       "/job/NORTON-VA/Personal-Banker-Norton-Branch_R-593067": 1798473703,
       "/job/IRVINE-CA/Executive-Director--Agency-Loan-Originator_R-594812": 1798473703,
       "/job/POMPTON-PLAINS-NJ/Personal-Banker-Pequannock_R-587558": 1798473703,
-      "/job/Hyderabad-India/Associate-Fraud---Claims-Operations-Representative_R-594176": 1798473703
+      "/job/Hyderabad-India/Associate-Fraud---Claims-Operations-Representative_R-594176": 1798473703,
+      "/job/FRISCO-TX/Personal-Banker-Preston---Main_R-594633": 1798488106,
+      "/job/DENISON-IA/Personal-Banker-Denison_R-590149": 1798488106,
+      "/job/KATONAH-NY/Senior-Branch-Premier-Banker-Katonah_R-594216-1": 1798488106,
+      "/job/FRISCO-TX/Personal-Banker-Dallas-North-Tollway---Eldorado_R-594629": 1798488106,
+      "/job/CHARLOTTE-NC/Senior-Product-Manager_R-593105": 1798488106,
+      "/job/WINSTON-SALEM-NC/Personal-Banker-Winston-Salem-East_R-592302": 1798488106,
+      "/job/ORLANDO-FL/Branch-Manager-East-Metro-Orlando-FL-District_R-594725": 1798488106,
+      "/job/SILVER-SPRING-MD/Senior-Premier-Banker-Georgia-Avenue-Branch_R-586326": 1798488106,
+      "/job/CHARLOTTE-NC/Senior-Lead-AI-Teammate-Solutions-Consultant--Executive-Director_R-593675": 1798488106,
+      "/job/CHARLOTTE-NC/Lead-Java-Software-Engineer--Fixed-Income-Spread-Technology_R-579042": 1798488106,
+      "/job/SAN-ANGELO-TX/Teller-Part-Time-20-Hours-San-Angelo-West_R-594734": 1798488106,
+      "/job/SAN-ANGELO-TX/Teller-Part-Time-25-Hours-San-Angelo-West_R-594735": 1798488106,
+      "/job/OMAHA-NE/Relationship-Banker-Omaha-District_R-591424": 1798488106,
+      "/job/IRVING-TX/Senior-Software-engineer---Python_R-590370": 1798488106,
+      "/job/PERSONAL-BANKER---PRINCE-WILLIAM-NORTH_R-594871": 1798488106,
+      "/job/TAMPA-FL/Branch-operations-Coordinator-Horizon-Park_R-594335-1": 1798488106,
+      "/job/CHARLOTTE-NC/Escalations-Representative_R-592516-1": 1798488106,
+      "/job/CHESTERFIELD-VA/Roving-Personal-Banker---Metro-Richmond-District_R-586565": 1798488106,
+      "/job/CHESAPEAKE-VA/Teller-Churchland-Western-Branch_R-590286": 1798488106,
+      "/job/SARASOTA-FL/Senior-Premier-Banker-Sarasota_R-588197": 1798488106,
+      "/job/SURPRISE-AZ/Teller-Reems-and-Waddell_R-594754": 1798488106,
+      "/job/KAYSVILLE-UT/Personal-Banker-Kaysville_R-594257": 1798488106,
+      "/job/JACKSONVILLE-FL/Personal-Banker-Deerwood-Jacksonville-FL_R-593875": 1798488106,
+      "/job/BEAUFORT-NC/Personal-Banker---Beaufort-Oak-Beaufort--NC_R-594763": 1798488106,
+      "/job/SELDEN-NY/Associate-Bank-Financial-Advisor--LO-_R-592354": 1798488106,
+      "/job/SAN-FRANCISCO-CA/Senior-API-Developer_R-577927": 1798488106,
+      "/job/CROTON-ON-HUDSON-NY/Personal-Banker-Croton_R-591350": 1798488106,
+      "/job/TAGUIG-CITY-00/R-588303-Customer-Service-Representative--Global-Treasury-Management---National-Servicing-Group-_R-593933": 1798488106,
+      "/job/WEAVERVILLE-NC/Teller-Weaverville_R-594516": 1798488106,
+      "/job/GARLAND-TX/Teller-Part-Time-Jupiter-and-Buckingham_R-594729": 1798488106,
+      "/job/TAGUIG-CITY-00/Customer-Service-Representative--Global-Payments---Liquidity---Technical-Support_R-593820": 1798488106,
+      "/job/Bengaluru-India/Senior-Institutional-Investment-Operations-Specialist_R-592842": 1798488106,
+      "/job/SHRUB-OAK-NY/Personal-Banker-Shrub-Oak_R-591782": 1798488106,
+      "/job/RANCHO-CUCAMONGA-CA/Teller-Part-Time-Highland-and-Daycreek_R-594697": 1798488106,
+      "/job/MAGNA-UT/Bilingual-Personal-Banker-North-Central-UT_R-589899-1": 1798488106,
+      "/job/HIALEAH-FL/Personal-Banker-Westland-Hialeah--FL_R-593951": 1798488106,
+      "/job/ATLANTIC-BEACH-FL/Teller-Part-Time-Atlantic-Beach_R-594719": 1798488106,
+      "/job/MIAMI-FL/Personal-Banker-Bilingual-Spanish-Calle-Ocho-Miami-FL_R-594854-1": 1798488106,
+      "/job/FAIRBANKS-AK/Relationship-Banker-University_R-590211": 1798488106,
+      "/job/OCALA-FL/Teller-Part-Time-Canopy-Oaks_R-594717": 1798488106,
+      "/job/ISELIN-NJ/Lead-Java-Software-Engineer---Fixed-Income-Spread-Technology_R-594743": 1798488106,
+      "/job/PEMBROKE-PINES-FL/Personal-Banker-Hollybrook-Pembroke-Pines--FL_R-594570": 1798488106,
+      "/job/BELLEVIEW-FL/Teller-Part-Time--Belleview_R-594716": 1798488106,
+      "/job/BLUE-BELL-PA/Senior-Premier-Banker-Blue-Bell_R-594052-1": 1798488106,
+      "/job/EATONTOWN-NJ/Personal-Banker-Eatontown-Branch_R-594494-1": 1798488106,
+      "/job/WAPPINGERS-FALLS-NY/Personal-Banker-Wappingers-Falls_R-588921": 1798488106,
+      "/job/PERSONAL-BANKER---PRINCE-WILLIAM-NORTH_R-580666": 1798488106,
+      "/job/GREENSBORO-NC/Personal-Banker-Brassfield-Branch_R-594851": 1798488106,
+      "/job/POMPANO-BEACH-FL/Personal-Banker-Bilingual-Spanish-Preferred-Sample-Road--Pompano-Beach-FL_R-594847": 1798488106,
+      "/job/CONCORD-CA/Senior-Infrastructure-Engineer_R-591464": 1798488106,
+      "/job/GREEN-BAY-WI/Roving-Personal-Banker-Green-Bay-WI_R-594358": 1798488106,
+      "/job/HUNTINGTON-PARK-CA/CA-WA-Community-Mortgage-Bank-Sales-Consultant--SAFE---Bilingual-Spanish_R-594657": 1798488106,
+      "/job/BEVERLY-HILLS-CA/Private-Mortgage-Banking-Associate-Manager--SAFE-_R-594660": 1798488106,
+      "/job/LOS-ANGELES-CA/CA-WA-Community-Mortgage-Bank-Sales-Consultant--SAFE---Bilingual-Spanish_R-594658": 1798488106,
+      "/job/BEVERLY-HILLS-CA/CA-WA-Mortgage-Retails-Sales-Consultant--SAFE-_R-594656": 1798488106,
+      "/job/PASADENA-CA/Community-Mortgage-Bank-Sales-Consultant--SAFE-_R-594654": 1798488106,
+      "/job/Bengaluru-India/Commercial-Loan-Closing-Associate_R-567048-1": 1798488106,
+      "/job/BURBANK-CA/Mortgage-Retail-Sales-Consultant--SAFE-_R-594651": 1798488106,
+      "/job/LOS-ANGELES-CA/Mortgage-Retail-Sales-Consultant--SAFE-_R-594653": 1798488106,
+      "/job/PASADENA-CA/Mortgage-Retail-Sales-Consultant--SAFE-_R-594652": 1798488106,
+      "/job/CHARLOTTE-NC/Senior-Lead-Credit-Risk-Officer---Auto-Servicing-and-Collections_R-584644": 1798488106,
+      "/job/POMONA-CA/CA-WA-Community-Mortgage-Bank-Sales-CONSULTANT--SAFE---Bilingual-Spanish_R-594649": 1798488106,
+      "/job/IRVINE-CA/CA-WA-Private-Mortgage-Banking-Associate-Manager_R-594650": 1798488106,
+      "/job/IRVINE-CA/CA-WA-Mortgage-Retail-Sales-Consultant_R-594645-1": 1798488106,
+      "/job/IRVINE-CA/CA-WA-Private-Mortgage-Banker--SAFE-_R-594646": 1798488106,
+      "/job/EDEN-NC/Personal-Banker-Eden-Branch_R-591895": 1798488106,
+      "/job/LA-HABRA-CA/CA-WA-Community-Mortgage-Bank-Sales-Consultant--SAFE--Bilingual-Spanish_R-594647": 1798488106,
+      "/job/COLUMBIA-SC/Business-Banker--LO----Columbia--SC_R-592321": 1798488106
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -27448,7 +27527,10 @@
       "/job/Boston-MA/Senior-Manager--Annuity-Product-Management_2132136": 1798434100,
       "/job/Cincinnati-OH/Wealth-Planner---Cincinnati--OH_2139982": 1798470108,
       "/job/Westlake-TX/Senior-Associate--Global-Financial-Controls-CoE_2139383": 1798473714,
-      "/job/Jersey-City-NJ/Analyst--Corporate-Actions_2137124": 1798473714
+      "/job/Jersey-City-NJ/Analyst--Corporate-Actions_2137124": 1798473714,
+      "/job/Wayne-NJ/Regional-Brokerage-Consultant_2139596": 1798488117,
+      "/job/Westlake-TX/Senior-Cloud-Platform-Engineer--Code-Quality-Platforms_2137265": 1798488117,
+      "/job/Boston-MA/Senior-Manager--Meetings---Events_2132104": 1798488117
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
@@ -28508,7 +28590,11 @@
       "/job/Hiroshima---Fab-15-Japan/---_JR121783": 1798196555,
       "/job/Longmont-MAX--Office-CO/Staff-Electrical-Failure-Analysis-Engineer---Storage-Systems_JR116879": 1798243359,
       "/job/San-Jose-CA/Principal-Design-Engineer_JR102632": 1798419723,
-      "/job/Fab-10NX-Singapore/INTERN---F10-MFG-PHOTO_JR119424": 1798434119
+      "/job/Fab-10NX-Singapore/INTERN---F10-MFG-PHOTO_JR119424": 1798434119,
+      "/job/Boise-ID---Main-Site/Analytical-Chemist_JR111815": 1798488140,
+      "/job/Boise-ID---Main-Site/DRAM-Design-Verification-Engineer_JR120917-1": 1798488140,
+      "/job/Boise-ID---ID1/Intern---CMOS-Process-Integration_JR114110": 1798488140,
+      "/job/San-Jose-CA/New-College-Grad--Engineer--Memory-Innovation--CMBU-_JR121172": 1798488140
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -28960,7 +29046,9 @@
       "/job/China---Hangzhou/Biopharmaceutical-Rep-Prolia-Hangzhou_R-265592": 1798444942,
       "/job/China---Ningbo/Biopharmaceutical-Rep-Prolia-Ningbo_R-265590": 1798444942,
       "/job/United-States---Remote/Senior-Associate-Paralegal--Patent-Operations_R-257118-1": 1798462941,
-      "/job/US---Ohio---Cincinnati/Account-Manager-Specialty-Account-Manager---TAVNEOS--Rare-Disease----Cincinnati--OH_R-260442": 1798477356
+      "/job/US---Ohio---Cincinnati/Account-Manager-Specialty-Account-Manager---TAVNEOS--Rare-Disease----Cincinnati--OH_R-260442": 1798477356,
+      "/job/US---North-Carolina---Holly-Springs/Senior-Process-Engineer-_R-248680": 1798488161,
+      "/job/US---Massachusetts---Boston/Field-Reimbursement-Manager---New-England_R-255769-1": 1798488161
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
@@ -33601,6 +33689,60 @@
         [
           "Recruiters at Amazon",
           "https://www.linkedin.com/search/results/people/?keywords=Amazon%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Wells Fargo",
+      "when": "28 Dec, 08:01 PM",
+      "job": {
+        "id": "/job/IRVING-TX/Senior-Software-engineer---Python_R-590370",
+        "title": "Senior Software engineer - Python",
+        "location": "3 Locations",
+        "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/IRVING-TX/Senior-Software-engineer---Python_R-590370",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Wells Fargo",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20java%20India"
+        ],
+        [
+          "Recruiters at Wells Fargo",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Wells Fargo",
+      "when": "28 Dec, 08:01 PM",
+      "job": {
+        "id": "/job/ISELIN-NJ/Lead-Java-Software-Engineer---Fixed-Income-Spread-Technology_R-594743",
+        "title": "Lead Java Software Engineer | Fixed Income Spread Technology",
+        "location": "2 Locations",
+        "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/ISELIN-NJ/Lead-Java-Software-Engineer---Fixed-Income-Spread-Technology_R-594743",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Wells Fargo",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20java%20India"
+        ],
+        [
+          "Recruiters at Wells Fargo",
+          "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20recruiter%20India"
         ]
       ]
     }
