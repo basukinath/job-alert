@@ -1885,7 +1885,12 @@
       "210819977": 1798459291,
       "210819573": 1798462890,
       "210819601": 1798462890,
-      "210819796": 1798462890
+      "210819796": 1798462890,
+      "210815898": 1798470092,
+      "210817062": 1798470092,
+      "210819500": 1798470092,
+      "210819857": 1798470092,
+      "210820082": 1798470092
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2784,7 +2789,9 @@
       "354416": 1798448493,
       "354947": 1798448493,
       "349532": 1798452091,
-      "344626": 1798455699
+      "344626": 1798455699,
+      "355423": 1798470099,
+      "355425": 1798470099
     },
     "amazon": {
       "10628172": 1797285549,
@@ -3452,7 +3459,8 @@
       "10637177": 1798455703,
       "10637178": 1798455703,
       "10637179": 1798455703,
-      "10637788": 1798462895
+      "10637788": 1798462895,
+      "10637798": 1798470102
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -8753,7 +8761,8 @@
       "8500889": 1797951824,
       "8443104": 1797958995,
       "8369424": 1797966192,
-      "8499679": 1797966192
+      "8499679": 1797966192,
+      "8507283": 1798470166
     },
     "greenhouse:gitlab": {
       "8955474002": 1797288263,
@@ -14915,7 +14924,8 @@
       "8401885": 1798452166,
       "8512733": 1798455796,
       "8512732": 1798455796,
-      "8512737": 1798466648
+      "8512737": 1798466648,
+      "8516929": 1798470178
     },
     "greenhouse:fastly": {
       "8105433": 1797288273,
@@ -21502,7 +21512,8 @@
       "744000169114789": 1798466670,
       "744000169114279": 1798466670,
       "744000169113719": 1798466670,
-      "744000169113149": 1798466670
+      "744000169113149": 1798466670,
+      "744000169122262": 1798470210
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -24510,7 +24521,8 @@
       "/job/Hangzhou-China/Alpha-Portfolio-Readiness--SrAssc_R-802645": 1798196524,
       "/job/Hangzhou-China/Alternative-Ops-Fund-Accounting--Senior-Associate_R-799445": 1798426903,
       "/job/Munich-Germany/SSBI-IT-Outsourcing---Oversight-Manager--Vice-President_R-802624": 1798455704,
-      "/job/Quincy-Massachusetts/VP---Sr-Application-Developer_R-789687": 1798466504
+      "/job/Quincy-Massachusetts/VP---Sr-Application-Developer_R-789687": 1798466504,
+      "/job/Irvine-California/Middle-Office-Operations--Officer_R-800745": 1798470104
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -24891,7 +24903,8 @@
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Sr-Engineer--Software-Quality-Engineer---India_101882": 1797602632,
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Sr-Engineer--Software-Quality-Engineer---India_101881": 1797602632,
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Engineer--Java-Full-Stack_100937": 1797829337,
-      "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Technology-Services_101963": 1797840144
+      "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Technology-Services_101963": 1797840144,
+      "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Java-Full-Stack-Technical-Lead--Individual-Contributor-_100580": 1798470140
     },
     "workday:thehartford/Careers_External": {
       "/job/United-States---Remote/Consultant-Performance-Analytics---General-Liability_R2627627": 1797289367,
@@ -27348,7 +27361,8 @@
       "/job/Bangalore-Karnataka/System-Engineer---Linux-Unix---Middleware_2139972": 1798095742,
       "/job/Boston-MA/Senior-Consultant_2140519": 1798120935,
       "/job/Durham-NC/VP--Autonomous-Operations_2137803-1": 1798390909,
-      "/job/Boston-MA/Senior-Manager--Annuity-Product-Management_2132136": 1798434100
+      "/job/Boston-MA/Senior-Manager--Annuity-Product-Management_2132136": 1798434100,
+      "/job/Cincinnati-OH/Wealth-Planner---Cincinnati--OH_2139982": 1798470108
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
@@ -27806,7 +27820,8 @@
       "/job/Bangalore-Karnataka-India/Senior-Software-Engineer_R0138472": 1798452115,
       "/job/Chennai-Tamil-Nadu-India/Staff-Machine-Learning-Engineer_R0139559-1": 1798459323,
       "/job/Bangalore-Karnataka-India/Sr-Recruiter_R0138298": 1798459323,
-      "/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139729": 1798462916
+      "/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139729": 1798462916,
+      "/job/San-Jose-California-United-States-of-America/Manager--Machine-Learning-Engineering_R0139453": 1798470124
     },
     "workday:micron/External": {
       "/job/Hsinchu-Taiwan/Staff-ASIC-Product-Engineer_JR119958": 1797293000,
@@ -33437,6 +33452,33 @@
         [
           "Recruiters at JPMorgan Chase",
           "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Nationwide",
+      "when": "28 Dec, 03:02 PM",
+      "job": {
+        "id": "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Java-Full-Stack-Technical-Lead--Individual-Contributor-_100580",
+        "title": "Java Full Stack Technical Lead (Individual Contributor)",
+        "location": "",
+        "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career_India/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Java-Full-Stack-Technical-Lead--Individual-Contributor-_100580",
+        "age_h": null,
+        "precision": "time",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Nationwide",
+          "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20java%20India"
+        ],
+        [
+          "Recruiters at Nationwide",
+          "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20recruiter%20India"
         ]
       ]
     }
