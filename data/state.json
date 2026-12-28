@@ -5195,7 +5195,8 @@
       "/job/Taiwan---Remote/Manager--Tableau_JR371573-1": 1798182117,
       "/job/Thailand---Bangkok/Named-Account-Executive---Enterprise_JR373444": 1798448504,
       "/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736": 1798459311,
-      "/job/India---Bangalore/Manager--Technical-Consulting--Slack_JR363642": 1798462904
+      "/job/India---Bangalore/Manager--Technical-Consulting--Slack_JR363642": 1798462904,
+      "/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1": 1798477320
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -8775,7 +8776,8 @@
       "8443104": 1797958995,
       "8369424": 1797966192,
       "8499679": 1797966192,
-      "8507283": 1798470166
+      "8507283": 1798470166,
+      "8508391": 1798477376
     },
     "greenhouse:gitlab": {
       "8955474002": 1797288263,
@@ -24543,7 +24545,8 @@
       "/job/Irvine-California/Middle-Office-Operations--Officer_R-800745": 1798470104,
       "/job/Irvine-California/Middle-Office-Operations--Senior-Associate_R-791663": 1798473711,
       "/job/Sacramento-California/Institutional-Sales-Consultant--VP-II---State-Street-Investment-Management_R-799869-1": 1798473711,
-      "/job/Boston-Massachusetts/Senior-Analyst--Registration---Disclosures--AVP---State-Street-Investment-Management_R-802630": 1798473711
+      "/job/Boston-Massachusetts/Senior-Analyst--Registration---Disclosures--AVP---State-Street-Investment-Management_R-802630": 1798473711,
+      "/job/Quincy-Massachusetts/ETF-Settlements--Officer_R-800159": 1798477308
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -28921,7 +28924,8 @@
       "/job/China---Wenzhou/Biopharmaceutical-Rep-Prolia-Wenzhou_R-264534": 1798444942,
       "/job/China---Hangzhou/Biopharmaceutical-Rep-Prolia-Hangzhou_R-265592": 1798444942,
       "/job/China---Ningbo/Biopharmaceutical-Rep-Prolia-Ningbo_R-265590": 1798444942,
-      "/job/United-States---Remote/Senior-Associate-Paralegal--Patent-Operations_R-257118-1": 1798462941
+      "/job/United-States---Remote/Senior-Associate-Paralegal--Patent-Operations_R-257118-1": 1798462941,
+      "/job/US---Ohio---Cincinnati/Account-Manager-Specialty-Account-Manager---TAVNEOS--Rare-Disease----Cincinnati--OH_R-260442": 1798477356
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
@@ -29140,6 +29144,11 @@
       "y": 7,
       "loc": "Boston, Massachusetts | Quincy, Massachusetts",
       "t": 1798066936
+    },
+    "workday:salesforce/External_Career_Site|/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1": {
+      "y": 10,
+      "loc": "California - San Francisco | Washington - Seattle | New York - New York",
+      "t": 1798477320
     }
   },
   "alerts": [
