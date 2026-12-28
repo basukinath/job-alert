@@ -1897,7 +1897,11 @@
       "210819853": 1798473694,
       "210819862": 1798473694,
       "210819865": 1798473694,
-      "210819984": 1798473694
+      "210819984": 1798473694,
+      "210818573": 1798480888,
+      "210818745": 1798480888,
+      "210819605": 1798480888,
+      "210819845": 1798480888
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2799,7 +2803,9 @@
       "344626": 1798455699,
       "355423": 1798470099,
       "355425": 1798470099,
-      "354658": 1798473705
+      "354658": 1798473705,
+      "355421": 1798480895,
+      "355422": 1798480895
     },
     "amazon": {
       "10628172": 1797285549,
@@ -3469,7 +3475,8 @@
       "10637179": 1798455703,
       "10637788": 1798462895,
       "10637798": 1798470102,
-      "10637819": 1798473709
+      "10637819": 1798473709,
+      "10637688": 1798480898
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -9483,7 +9490,8 @@
       "5333748007": 1797991532,
       "5316968007": 1798016574,
       "5330774007": 1798088667,
-      "5298621007": 1798092179
+      "5298621007": 1798092179,
+      "5324366007": 1798480961
     },
     "greenhouse:harnessinc": {
       "5088981007": 1797288263,
@@ -15164,7 +15172,9 @@
       "6304071004": 1797937476,
       "6304453004": 1797959010,
       "6306215004": 1798052526,
-      "6284466004": 1798056207
+      "6284466004": 1798056207,
+      "6306955004": 1798481007,
+      "6306952004": 1798481007
     },
     "greenhouse:nice": {
       "5040488101": 1797288273,
@@ -21533,7 +21543,9 @@
       "744000169114279": 1798466670,
       "744000169113719": 1798466670,
       "744000169113149": 1798466670,
-      "744000169122262": 1798470210
+      "744000169122262": 1798470210,
+      "744000169154480": 1798481032,
+      "744000169154339": 1798481032
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -23793,7 +23805,8 @@
       "5516474008": 1798300993,
       "5519906008": 1798308210,
       "5519911008": 1798311799,
-      "5519901008": 1798319011
+      "5519901008": 1798319011,
+      "5520359008": 1798481037
     },
     "workday:zelis/ZelisCareers": {
       "/job/Remote/Director--Infrastructure---Security-Delivery_JR111529": 1797288293,
@@ -23828,7 +23841,8 @@
       "/job/US-MA-Boston/Senior-Director--Payment-Integrity-Concept---Ideation_JR112162": 1797959039,
       "/job/US-CA-Remote/Software-Engineer_JR112147": 1797973450,
       "/job/US-GA-Atlanta/Workday-Financials-Senior-Manager_JR111900-1": 1798049038,
-      "/job/India-Hyderabad/Accountant-II_JR110737-2": 1798095938
+      "/job/India-Hyderabad/Accountant-II_JR110737-2": 1798095938,
+      "/job/US-FL-Remote/Senior-Quality-Assurance-Engineer_JR112157": 1798481042
     },
     "workday:walmart/WalmartExternal": {
       "/job/USA-MO-KANSAS-CITY-06247-SAMS-CLUB/Tire---Battery-Technician---Automotive_R-2738808": 1797288298,
@@ -33538,6 +33552,34 @@
         [
           "Recruiters at Nationwide",
           "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Amazon",
+      "when": "28 Dec, 06:01 PM",
+      "job": {
+        "id": "10637688",
+        "title": "Software Development Engineer - II",
+        "location": "Hyderabad, Telangana, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10637688/software-development-engineer-ii",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": 2
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20java%20India"
+        ],
+        [
+          "Recruiters at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20recruiter%20India"
         ]
       ]
     }
