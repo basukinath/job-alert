@@ -1913,7 +1913,11 @@
       "210820028": 1798484489,
       "210804353": 1798488086,
       "210817604": 1798488086,
-      "210819825": 1798488086
+      "210819825": 1798488086,
+      "210819715": 1798491699,
+      "210819854": 1798491699,
+      "210820170": 1798491699,
+      "210820179": 1798491699
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2817,7 +2821,8 @@
       "355425": 1798470099,
       "354658": 1798473705,
       "355421": 1798480895,
-      "355422": 1798480895
+      "355422": 1798480895,
+      "354791": 1798491718
     },
     "amazon": {
       "10628172": 1797285549,
@@ -5216,7 +5221,8 @@
       "/job/Thailand---Bangkok/Named-Account-Executive---Enterprise_JR373444": 1798448504,
       "/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736": 1798459311,
       "/job/India---Bangalore/Manager--Technical-Consulting--Slack_JR363642": 1798462904,
-      "/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1": 1798477320
+      "/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1": 1798477320,
+      "/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1": 1798491729
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -25048,7 +25054,8 @@
       "/job/India-GCC-Puppalaguda-Village/Senior-Software-Engineer---AI---Agentic-Engineering_R2627980": 1798120995,
       "/job/India-GCC-Puppalaguda-Village/Director_R2628237": 1798434136,
       "/job/India-GCC-Puppalaguda-Village/IND-Staff-Engineer--Infrastructure---Windows-Platform-Engineer_R2627298": 1798466544,
-      "/job/Hartford-CT/Long-Term-Disability-Analyst_R2628164": 1798488157
+      "/job/Hartford-CT/Long-Term-Disability-Analyst_R2628164": 1798488157,
+      "/job/Hartford-CT/Agile-Product-Owner_R2628205": 1798491765
     },
     "workday:jda/JDA_Careers": {
       "/job/Monterrey/Sr-Support-Engineer-1---WMS_263138": 1797289375,
@@ -27286,7 +27293,10 @@
       "/job/IRVINE-CA/CA-WA-Private-Mortgage-Banker--SAFE-_R-594646": 1798488106,
       "/job/EDEN-NC/Personal-Banker-Eden-Branch_R-591895": 1798488106,
       "/job/LA-HABRA-CA/CA-WA-Community-Mortgage-Bank-Sales-Consultant--SAFE--Bilingual-Spanish_R-594647": 1798488106,
-      "/job/COLUMBIA-SC/Business-Banker--LO----Columbia--SC_R-592321": 1798488106
+      "/job/COLUMBIA-SC/Business-Banker--LO----Columbia--SC_R-592321": 1798488106,
+      "/job/SAN-ANTONIO-TX/Senior-District-Manager-Greater-San-Antonio-East_R-593661": 1798491716,
+      "/job/SANTA-FE-NM/Personal-Banker--Cerrillos-Branch--Santa-Fe--NM_R-587763-1": 1798491716,
+      "/job/CHESHIRE-CT/Senior-Branch-Premier-Banker-Capital-District_R-594885": 1798491716
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -27753,7 +27763,8 @@
       "/job/Tokyo-Japan/Manager--SME-Channel-Distribution-Specialist-Sales--Japan_R-297062": 1798448509,
       "/job/Vienna-Austria/Product-Manager-Identity-Solutions_R-292803": 1798459315,
       "/job/Toronto-Canada/Senior-Managing-Consultant--Advisors---Consulting-Services--Strategy---Transformation---P-L-Optimization-SME_R-279185": 1798484508,
-      "/job/OFallon-Missouri/Lead-Software-Engineer_R-295586": 1798484508
+      "/job/OFallon-Missouri/Lead-Software-Engineer_R-295586": 1798484508,
+      "/job/Mexico-City-Mexico/Director--Product-Management_R-296750": 1798491733
     },
     "workday:paypal/jobs": {
       "/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer---Android_R0139799": 1797292981,
@@ -27991,7 +28002,10 @@
       "/job/Chennai-Tamil-Nadu-India/Staff-Machine-Learning-Engineer_R0139559-1": 1798459323,
       "/job/Bangalore-Karnataka-India/Sr-Recruiter_R0138298": 1798459323,
       "/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139729": 1798462916,
-      "/job/San-Jose-California-United-States-of-America/Manager--Machine-Learning-Engineering_R0139453": 1798470124
+      "/job/San-Jose-California-United-States-of-America/Manager--Machine-Learning-Engineering_R0139453": 1798470124,
+      "/job/Chicago-Illinois-United-States-of-America/Software-Engineer_R0139943": 1798491745,
+      "/job/San-Jose-California-United-States-of-America/Sr-Credit-Strategy-Manager_R0139785": 1798491745,
+      "/job/San-Jose-California-United-States-of-America/Credit-Strategy-Manager_R0139786": 1798491745
     },
     "workday:micron/External": {
       "/job/Hsinchu-Taiwan/Staff-ASIC-Product-Engineer_JR119958": 1797293000,
@@ -28594,7 +28608,9 @@
       "/job/Boise-ID---Main-Site/Analytical-Chemist_JR111815": 1798488140,
       "/job/Boise-ID---Main-Site/DRAM-Design-Verification-Engineer_JR120917-1": 1798488140,
       "/job/Boise-ID---ID1/Intern---CMOS-Process-Integration_JR114110": 1798488140,
-      "/job/San-Jose-CA/New-College-Grad--Engineer--Memory-Innovation--CMBU-_JR121172": 1798488140
+      "/job/San-Jose-CA/New-College-Grad--Engineer--Memory-Innovation--CMBU-_JR121172": 1798488140,
+      "/job/Boise-ID---Main-Site/Principal-Engineer--FG-SAP-AI-Business-Analyst_JR118843": 1798491748,
+      "/job/Boise-ID---Main-Site/Intern---RDA-Application-Engineer_JR115353": 1798491748
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
