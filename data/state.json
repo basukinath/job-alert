@@ -2002,7 +2002,11 @@
       "210781323": 1798578090,
       "210782938": 1798578090,
       "210820236": 1798578090,
-      "210820285": 1798578090
+      "210820285": 1798578090,
+      "210805922": 1798581690,
+      "210811383": 1798581690,
+      "210814656": 1798581690,
+      "210816695": 1798581690
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -5369,7 +5373,8 @@
       "/job/Ireland---Dublin/Fin-Account-Executive_JR373905-1": 1798570916,
       "/job/India---Bangalore/Director--Technical-Consulting---FSC-Cloud-and--Financial-Services_JR371259": 1798570916,
       "/job/California---San-Francisco/Senior-Forward-Deployed-Engineer_JR373887": 1798574515,
-      "/job/Ireland---Dublin/Senior-Manager--Sales-Development_JR373906": 1798574515
+      "/job/Ireland---Dublin/Senior-Manager--Sales-Development_JR373906": 1798574515,
+      "/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085": 1798581720
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -9671,7 +9676,9 @@
       "5300689007": 1798549408,
       "5323888007": 1798560190,
       "5339170007": 1798570967,
-      "5339172007": 1798570967
+      "5339172007": 1798570967,
+      "5339180007": 1798581826,
+      "5239544007": 1798581826
     },
     "greenhouse:harnessinc": {
       "5088981007": 1797288263,
@@ -21880,7 +21887,8 @@
       "744000169238708": 1798556646,
       "744000169250657": 1798560226,
       "744000169268319": 1798567495,
-      "744000169266559": 1798567495
+      "744000169266559": 1798567495,
+      "744000169288339": 1798581875
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -25277,7 +25285,9 @@
       "/job/PL---Warsaw-Poland/Application-Support-Associate_REF089818W": 1798560143,
       "/job/PL---Warsaw-Poland/Senior-Manager--Infrastructure---Platform-Operations_REF090228W": 1798560143,
       "/job/US---Bellevue-WA/Data-Scientist----Senior-Consultant-Level_REF090760W": 1798578140,
-      "/job/BR---So-Paulo-Brazil/Senior-Manager-3_REF087937W-1": 1798578140
+      "/job/BR---So-Paulo-Brazil/Senior-Manager-3_REF087937W-1": 1798578140,
+      "/job/US---Foster-City-CA/Sr-Financial-Analyst_REF092148W": 1798581732,
+      "/job/US---San-Francisco-CA/Sr-Director--Acceptance-Risk---Security-Solutions-Management--North-America_REF090681W": 1798581732
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -25402,7 +25412,8 @@
       "/job/India-GCC-Puppalaguda-Village/IND-Staff-Business-Data-Analyst_R2626909": 1798552947,
       "/job/India-GCC-Puppalaguda-Village/IND-Lead-Software-Engineer_R2626569": 1798552947,
       "/job/San-Antonio-TX/Small-Business-Sales--Sr-Administrative-Assistant_R2628152": 1798578180,
-      "/job/Chicago-IL/Specialist--Reinsurance-Accounting-Operations_R2628172": 1798578180
+      "/job/Chicago-IL/Specialist--Reinsurance-Accounting-Operations_R2628172": 1798578180,
+      "/job/Hartford-CT--Home-Office/Director-Strategic-Market-Insights--Employee-Benefits_R2627987-1": 1798581776
     },
     "workday:jda/JDA_Careers": {
       "/job/Monterrey/Sr-Support-Engineer-1---WMS_263138": 1797289375,
@@ -28519,7 +28530,17 @@
       "/job/San-Jose-California-United-States-of-America/Sr-Staff-Software-Engineer_R0136383-1": 1798578155,
       "/job/Central-Singapore-Singapore/CBT_R0137383": 1798578155,
       "/job/San-Jose-California-United-States-of-America/Head-of-Xoom-Servicing--Product_R0139363": 1798578155,
-      "/job/New-York-City-New-York-United-States-of-America/Director--Enterprise-Quality-team_R0137899": 1798578155
+      "/job/New-York-City-New-York-United-States-of-America/Director--Enterprise-Quality-team_R0137899": 1798578155,
+      "/job/New-York-City-New-York-United-States-of-America/Software-Engineer--Backend-Python_R0139265": 1798581751,
+      "/job/Tokyo-Tokyo-Prefecture-Japan/Fraud-Operations-Agent_R0137253": 1798581751,
+      "/job/Tokyo-Tokyo-Prefecture-Japan/Platform-Engineer_R0138542": 1798581751,
+      "/job/San-Jose-California-United-States-of-America/Sr-Analyst--Business-Operations_R0137883": 1798581751,
+      "/job/Tokyo-Tokyo-Prefecture-Japan/Senior-Data-Engineer_R0137022": 1798581751,
+      "/job/Tokyo-Tokyo-Prefecture-Japan/Content-Marketing-Specialist_R0138408": 1798581751,
+      "/job/Tokyo-Tokyo-Prefecture-Japan/Manager--Internal-Controls_R0137171-1": 1798581751,
+      "/job/San-Jose-California-United-States-of-America/Sr-Manager--Corporate-Strategy_R0137898": 1798581751,
+      "/job/San-Jose-California-United-States-of-America/Sr-Director--Legal-Transformation-Portfolio-Mgmt_R0137788": 1798581751,
+      "/job/Tokyo-Tokyo-Prefecture-Japan/Systems-Engineer_R0137490": 1798581751
     },
     "workday:micron/External": {
       "/job/Hsinchu-Taiwan/Staff-ASIC-Product-Engineer_JR119958": 1797293000,
@@ -29142,7 +29163,9 @@
       "/job/San-Jose-CA/Sales-Development-Representative_JR121486": 1798578164,
       "/job/Richardson-TX/Senior-Digital-Design-Engineer--HBM_JR119967": 1798578164,
       "/job/Boise-ID---Main-Site/Staff-Data-Scientist--AI-for-Business-Functions_JR106946": 1798578164,
-      "/job/Longmont-MAX--Office-CO/Staff-Security-Firmware-Engineer_JR117280": 1798578164
+      "/job/Longmont-MAX--Office-CO/Staff-Security-Firmware-Engineer_JR117280": 1798578164,
+      "/job/Boise-ID---Main-Site/New-College-Grad---Dry-Etch-Process-Engineer_JR115572": 1798581759,
+      "/job/Boise-ID---ID1/New-College-Grad---Diffusion-Process-Engineer_JR121816": 1798581759
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -34503,6 +34526,33 @@
         "title": "Sr Staff Backend Engineer - Venmo Identity",
         "location": "2 Locations",
         "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Sr-Staff-Software-Engineer_R0136383-1",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=PayPal%20NIT%20Calicut"
+        ],
+        [
+          "Javas at PayPal",
+          "https://www.linkedin.com/search/results/people/?keywords=PayPal%20java%20India"
+        ],
+        [
+          "Recruiters at PayPal",
+          "https://www.linkedin.com/search/results/people/?keywords=PayPal%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "PayPal",
+      "when": "29 Dec, 10:02 PM",
+      "job": {
+        "id": "/job/New-York-City-New-York-United-States-of-America/Software-Engineer--Backend-Python_R0139265",
+        "title": "Software Engineer, iOS",
+        "location": "2 Locations",
+        "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer--Backend-Python_R0139265",
         "age_h": 0.0,
         "precision": "day",
         "text": null
