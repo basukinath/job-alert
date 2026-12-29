@@ -1921,7 +1921,14 @@
       "210803536": 1798495285,
       "210808466": 1798495285,
       "210792122": 1798498901,
-      "210820138": 1798498901
+      "210820138": 1798498901,
+      "210818890": 1798506084,
+      "210818925": 1798506084,
+      "210819193": 1798506084,
+      "210819195": 1798506084,
+      "210819268": 1798506084,
+      "210819507": 1798506084,
+      "210819497": 1798506084
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -5229,7 +5236,8 @@
       "/job/India---Bangalore/Manager--Technical-Consulting--Slack_JR363642": 1798462904,
       "/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1": 1798477320,
       "/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1": 1798491729,
-      "/job/Illinois---Chicago/Sales-Development-Representative--Nonprofit--Early-Career-_JR371338-1": 1798502551
+      "/job/Illinois---Chicago/Sales-Development-Representative--Nonprofit--Early-Career-_JR371338-1": 1798502551,
+      "/job/California---San-Francisco/Principal-Product-Designer--3rd-Party-Connections---Productivity_JR373318": 1798506116
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -6913,7 +6921,8 @@
       "8278702": 1798041858,
       "8510561": 1798071982,
       "8510984": 1798081462,
-      "8511152": 1798423379
+      "8511152": 1798423379,
+      "8518255": 1798506171
     },
     "greenhouse:twilio": {
       "8316035": 1797288262,
@@ -27335,7 +27344,11 @@
       "/job/DEVON-PA/Teller-Part-Time-Valley-Forge_R-590402-1": 1798502537,
       "/job/MIAMI-FL/Teller-Sunset_R-594779": 1798502537,
       "/job/PORT-LAVACA-TX/Personal-Banker-Port-Lavaca-TX_R-594904": 1798502537,
-      "/job/BAKERSFIELD-CA/Associate-Financial-Advisor_R-594848": 1798502537
+      "/job/BAKERSFIELD-CA/Associate-Financial-Advisor_R-594848": 1798502537,
+      "/job/ARLINGTON-TN/Teller-Part-Time-Bartlett-East_R-590344": 1798506101,
+      "/job/SEA-GIRT-NJ/Personal-Banker-Southern-Monmouth-District_R-594917": 1798506101,
+      "/job/PHILLIPSBURG-NJ/Relationship-Banker-Phillipsburg_R-594733-1": 1798506101,
+      "/job/HILLSBOROUGH-NJ/Branch-Manager-Raritan-Valley-District_R-594218": 1798506101
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
