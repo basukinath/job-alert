@@ -1938,7 +1938,11 @@
       "210818974": 1798524086,
       "210819219": 1798524086,
       "210819281": 1798524086,
-      "210816563": 1798527689
+      "210816563": 1798527689,
+      "210819028": 1798531287,
+      "210819982": 1798531287,
+      "210820255": 1798531287,
+      "210820259": 1798531287
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2846,7 +2850,9 @@
       "354791": 1798491718,
       "355420": 1798502539,
       "355429": 1798513144,
-      "352584": 1798524106
+      "352584": 1798524106,
+      "352830": 1798531307,
+      "353522": 1798531307
     },
     "amazon": {
       "10628172": 1797285549,
@@ -19424,7 +19430,8 @@
       "744000169107809": 1798463024,
       "744000169107114": 1798463024,
       "744000169107309": 1798463024,
-      "744000169188009": 1798520573
+      "744000169188009": 1798520573,
+      "744000169196989": 1798531396
     },
     "smartrecruiters:boschgroup": {
       "744000167039714": 1797288285,
@@ -21666,7 +21673,12 @@
       "744000169191759": 1798527813,
       "744000169190990": 1798527813,
       "744000169191579": 1798527813,
-      "744000169191329": 1798527813
+      "744000169191329": 1798527813,
+      "744000169197289": 1798531399,
+      "744000169196714": 1798531399,
+      "744000169196039": 1798531399,
+      "744000169195179": 1798531399,
+      "744000169194899": 1798531399
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -25035,7 +25047,8 @@
       "/job/IN---Bengaluru-India/Sr-Director--Java-Python--Cloud-Platform-Engineering--Reliability--GenAI---18--years---experience-_REF092081W": 1798484516,
       "/job/US---Miami-FL/Sr-Manager-Performance---Market-Intelligence_REF090821W-1": 1798488133,
       "/job/PH---Makati-Philippines/Sr-Manager--Product_REF091892W": 1798513168,
-      "/job/IN---Bengaluru-India/Senior-Financial-Analyst_REF091377W": 1798513168
+      "/job/IN---Bengaluru-India/Senior-Financial-Analyst_REF091377W": 1798513168,
+      "/job/SG---Singapore/Senior-Finance-Manager_REF091649W-1": 1798531332
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -25154,7 +25167,8 @@
       "/job/Hartford-CT/Long-Term-Disability-Analyst_R2628164": 1798488157,
       "/job/Hartford-CT/Agile-Product-Owner_R2628205": 1798491765,
       "/job/Brea-CA/Staff-or-Senior-Staff-Attorney--Workers--Compensation_R2628227": 1798495352,
-      "/job/Brea-CA/Staff-or-Senior-Staff-Attorney--Insurance-Defense_R2628213": 1798495352
+      "/job/Brea-CA/Staff-or-Senior-Staff-Attorney--Insurance-Defense_R2628213": 1798495352,
+      "/job/India-GCC-Puppalaguda-Village/IND-Senior-Associate---Engineer_R2628238": 1798531360
     },
     "workday:jda/JDA_Careers": {
       "/job/Monterrey/Sr-Support-Engineer-1---WMS_263138": 1797289375,
@@ -27428,7 +27442,9 @@
       "/job/KEY-BISCAYNE-FL/Personal-Banker-Key-Biscayne-FL_R-591322-1": 1798513142,
       "/job/RAPID-CITY-SD/Teller-Rapid-City_R-592140": 1798516909,
       "/job/KAYENTA-AZ/Personal-Banker--Kayenta--AZ_R-579963": 1798524103,
-      "/job/KEY-WEST-FL/Personal-Banker-Gulfside-Key-West-FL_R-592298": 1798524103
+      "/job/KEY-WEST-FL/Personal-Banker-Gulfside-Key-West-FL_R-592298": 1798524103,
+      "/job/Bengaluru-India/Securities-Operations-Specialist_R-594253": 1798531304,
+      "/job/Bengaluru-India/Lead-Software-Engineer--DevOps--GenAI--Python-Automation-_R-592200": 1798531304
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -28798,7 +28814,8 @@
       "/job/Hyderabad-Knowledge-City-LTC/Senior-Technical-Application-Specialist_168717": 1798023790,
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Machine-Learning---AI-Engineer_159702": 1798110207,
       "/job/Hyderabad-Knowledge-Park-Tower-2/Lead-Technical-Application-Specialist_168629": 1798448529,
-      "/job/Hyderabad-Knowledge-Park-Tower-2/Technical-Application-Specialist_168626": 1798448529
+      "/job/Hyderabad-Knowledge-Park-Tower-2/Technical-Application-Specialist_168626": 1798448529,
+      "/job/Hyderabad-Knowledge-Park-Tower-2/Principal-Engineer_160579-1": 1798531353
     },
     "workday:amgen/Careers": {
       "/job/US---Rhode-Island---West-Greenwich/Associate-Manufacturing---Nights--D-shift-_R-264524": 1797293025,
@@ -33934,6 +33951,33 @@
         [
           "Recruiters at Salesforce",
           "https://www.linkedin.com/search/results/people/?keywords=Salesforce%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Lloyds Technology Centre",
+      "when": "29 Dec, 08:02 AM",
+      "job": {
+        "id": "/job/Hyderabad-Knowledge-Park-Tower-2/Principal-Engineer_160579-1",
+        "title": "Lead Software Engineer",
+        "location": "Hyderabad Knowledge Park Tower 2",
+        "url": "https://lbg.wd3.myworkdayjobs.com/Lloyds_Technology_Centre/job/Hyderabad-Knowledge-Park-Tower-2/Principal-Engineer_160579-1",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Lloyds%20Technology%20Centre%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Lloyds Technology Centre",
+          "https://www.linkedin.com/search/results/people/?keywords=Lloyds%20Technology%20Centre%20java%20India"
+        ],
+        [
+          "Recruiters at Lloyds Technology Centre",
+          "https://www.linkedin.com/search/results/people/?keywords=Lloyds%20Technology%20Centre%20recruiter%20India"
         ]
       ]
     }
