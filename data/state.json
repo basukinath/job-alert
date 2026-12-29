@@ -1970,7 +1970,14 @@
       "210820085": 1798556499,
       "210820123": 1798556499,
       "210820149": 1798556499,
-      "210820254": 1798556499
+      "210820254": 1798556499,
+      "210800611": 1798560091,
+      "210808487": 1798560091,
+      "210810185": 1798560091,
+      "210819061": 1798560091,
+      "210819976": 1798560091,
+      "210820277": 1798560091,
+      "210820298": 1798560091
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -3669,7 +3676,8 @@
       "116457030310339270": 1798488112,
       "117933536987488966": 1798545717,
       "114727361080894150": 1798545717,
-      "93304682683736774": 1798552898
+      "93304682683736774": 1798552898,
+      "110122606383768262": 1798560114
     },
     "greenhouse:highradius": {
       "6542907003": 1797285550,
@@ -5321,7 +5329,8 @@
       "/job/Denmark---Copenhagen/Territory-Account-Executive----NGO-Mid-Market--DK---NOR-_JR372092": 1798547769,
       "/job/Switzerland---Lausanne/Named-Account-Executive--NGO-Nonprofit--Switzerland_JR372098-1": 1798547769,
       "/job/Switzerland---Zurich/Solution-Engineer--Agentforce-Operations---Zurich---Geneva_JR370356": 1798556533,
-      "/job/New-York---New-York/Chief-of-Staff_JR373886": 1798556533
+      "/job/New-York---New-York/Chief-of-Staff_JR373886": 1798556533,
+      "/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1": 1798560130
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -9619,7 +9628,8 @@
       "5324366007": 1798480961,
       "5336490007": 1798495405,
       "5324348007": 1798534962,
-      "5300689007": 1798549408
+      "5300689007": 1798549408,
+      "5323888007": 1798560190
     },
     "greenhouse:harnessinc": {
       "5088981007": 1797288263,
@@ -13530,7 +13540,9 @@
       "5513527008": 1798095880,
       "5517071008": 1798437771,
       "5520026008": 1798538590,
-      "5520023008": 1798538590
+      "5520023008": 1798538590,
+      "5518295008": 1798560197,
+      "5520048008": 1798560197
     },
     "greenhouse:netskope": {
       "8078752": 1797288273,
@@ -21816,7 +21828,8 @@
       "744000169238918": 1798556646,
       "744000169236803": 1798556646,
       "744000169238808": 1798556646,
-      "744000169238708": 1798556646
+      "744000169238708": 1798556646,
+      "744000169250657": 1798560226
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -24842,7 +24855,9 @@
       "/job/Hyderabad-India/Oracle-ERP-Consultant---Senior-Associate_R-792865": 1798538514,
       "/job/Bangalore-India/Access-Management---Vice-President_R-797754": 1798538514,
       "/job/Seoul-Korea/FX-Operations--Associate-2_R-801061": 1798545722,
-      "/job/Bangalore-India/Middle-Office---Assistant-Vice-President_R-797689": 1798545722
+      "/job/Bangalore-India/Middle-Office---Assistant-Vice-President_R-797689": 1798545722,
+      "/job/Quincy-Massachusetts/AWS-Cloud-Product-Manager--Vice-President_R-789199": 1798560119,
+      "/job/Quincy-Massachusetts/AI-Security-Automation-Engineer-Officer_R-794581": 1798560119
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -25196,7 +25211,12 @@
       "/job/SG---Singapore/Senior-Director--Commercial-and-Money-Movement-Solutions--CMS---Client-Services_REF092033W-1": 1798538534,
       "/job/CN---Beijing-China/Director--Government-Affairs_REF092151W-1": 1798545742,
       "/job/US---Atlanta-GA/Director--Issuing-Solutions-Sales-Executive---Fintech_REF091860W": 1798556545,
-      "/job/PE---Lima-Peru/Sr-Marketing-Manager_REF091189W": 1798556545
+      "/job/PE---Lima-Peru/Sr-Marketing-Manager_REF091189W": 1798556545,
+      "/job/US---Austin-TX/Business-Development-Associate_REF092099W": 1798560143,
+      "/job/PL---Warsaw-Poland/Associate-Systems-Application-Analyst_REF089808W": 1798560143,
+      "/job/PL---Warsaw-Poland/Systems-Application-Analyst_REF089815W": 1798560143,
+      "/job/PL---Warsaw-Poland/Application-Support-Associate_REF089818W": 1798560143,
+      "/job/PL---Warsaw-Poland/Senior-Manager--Infrastructure---Platform-Operations_REF090228W": 1798560143
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -27615,7 +27635,20 @@
       "/job/Bengaluru-India/Senior-Securities-Operations-Representative_R-593205": 1798556516,
       "/job/Bengaluru-India/Senior-Securities-Operations-Representative_R-593185": 1798556516,
       "/job/ROANOKE-VA/Branch-Manager-Greater-Roanoke-District---Roanoke-Christiansburg-Blacksburg-Area_R-594739": 1798556516,
-      "/job/UNION-CITY-GA/Personal-Banker-Shannon-Mall_R-594897": 1798556516
+      "/job/UNION-CITY-GA/Personal-Banker-Shannon-Mall_R-594897": 1798556516,
+      "/job/LUBBOCK-TX/Teller-Part-Time-50th-and-Quaker_R-594853-1": 1798560108,
+      "/job/CHINO-HILLS-CA/Teller-Part-Time-Chino-Hills_R-590619": 1798560108,
+      "/job/DALLAS-TX/Teller-Bilingual-Part-Time-Coit-and-635-and-MB_R-594893-1": 1798560108,
+      "/job/SAN-ANTONIO-TX/Associate-Account-Resolution-Representative---Bilingual--Spanish-English-_R-591825": 1798560108,
+      "/job/LAKELAND-FL/Senior-Premier-Banker-Polk-Highlands-District_R-591366": 1798560108,
+      "/job/WICHITA-FALLS-TX/Branch-Operations-Manager-Kell_R-594750": 1798560108,
+      "/job/PROVO-UT/Personal-Banker-BYU_R-593607": 1798560108,
+      "/job/SUNNY-ISLES-BEACH-FL/Business-Banker--LO----Sunny-Isles-Beach--FL_R-594836": 1798560108,
+      "/job/HOUSTON-TX/Personal-Banker-San-Felipe---Garrettson_R-592919": 1798560108,
+      "/job/SARASOTA-FL/Business-Banker--LO----Bee-Ridge--FL_R-594831": 1798560108,
+      "/job/PHILADELPHIA-PA/Associate-Operations-Processor_R-589879": 1798560108,
+      "/job/PHILADELPHIA-PA/Associate-Operations-Processor_R-589887": 1798560108,
+      "/job/CLAYTON-NC/Teller-Bilingual-Clayton_R-587674": 1798560108
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -27862,7 +27895,9 @@
       "/job/Boston-MA/Senior-Manager--Meetings---Events_2132104": 1798488117,
       "/job/Galway-Ireland/Senior-Engineer---Cloud-Data-Platforms_2140409-1": 1798549324,
       "/job/Dublin-Ireland/Security-Operations-Manager_2139366-1": 1798549324,
-      "/job/Galway-Ireland/Senior-Software-Engineer_2139525-2": 1798556525
+      "/job/Galway-Ireland/Senior-Software-Engineer_2139525-2": 1798556525,
+      "/job/Westlake-TX/Lead-Retirement-Administrator--Center-of-Excellence---Fidelity-Workplace-Consulting_2139419": 1798560123,
+      "/job/Merrimack-NH/Principal-Full-Stack-Software-Engineer_2128587": 1798560123
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
@@ -28945,7 +28980,10 @@
       "/job/Sanand---303A---ATSSDMOD-India/Test-Engineering-Manager_JR113720": 1798516947,
       "/job/Sanand---303A---ATSSDMOD-India/Senior-Test-Process-Engineering-Manager_JR113714": 1798516947,
       "/job/Sanand---303A---ATSSDMOD-India/Test-Process-Engineering-Manager_JR113724": 1798516947,
-      "/job/Fab-10NX-Singapore/PRINCIPAL-CSM--FE-PRO-GLOBAL-SPARES_JR120603": 1798538546
+      "/job/Fab-10NX-Singapore/PRINCIPAL-CSM--FE-PRO-GLOBAL-SPARES_JR120603": 1798538546,
+      "/job/MSB-Singapore/Intern---Automation-Technician_JR120083": 1798560154,
+      "/job/Fab-10NX-Singapore/Intern---Metrology---Real-Time-Defects-Analysis-Technician_JR118976": 1798560154,
+      "/job/Fab-10NX-Singapore/Intern---Metrology---Real-Time-Defects-Analysis-Technician_JR118981": 1798560154
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -34184,6 +34222,34 @@
         [
           "Recruiters at Model N",
           "https://www.linkedin.com/search/results/people/?keywords=Model%20N%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Google",
+      "when": "29 Dec, 04:01 PM",
+      "job": {
+        "id": "110122606383768262",
+        "title": "Senior Software Engineer, Security and Privacy",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/110122606383768262-senior-software-engineer-security-and-privacy",
+        "age_h": 0.9041895644444445,
+        "precision": "time",
+        "text": null,
+        "min_years": 1
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Google%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Google",
+          "https://www.linkedin.com/search/results/people/?keywords=Google%20java%20India"
+        ],
+        [
+          "Recruiters at Google",
+          "https://www.linkedin.com/search/results/people/?keywords=Google%20recruiter%20India"
         ]
       ]
     }
