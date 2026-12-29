@@ -1950,7 +1950,13 @@
       "210801970": 1798538492,
       "210800523": 1798542093,
       "210819826": 1798542093,
-      "210820264": 1798542093
+      "210820264": 1798542093,
+      "210820117": 1798547730,
+      "210820143": 1798547730,
+      "210820152": 1798547730,
+      "210820161": 1798547730,
+      "210820164": 1798547730,
+      "210820177": 1798547730
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -5290,7 +5296,11 @@
       "/job/Illinois---Chicago/Sales-Development-Representative--Nonprofit--Early-Career-_JR371338-1": 1798502551,
       "/job/California---San-Francisco/Principal-Product-Designer--3rd-Party-Connections---Productivity_JR373318": 1798506116,
       "/job/India---Hyderabad/MTS-SMTS-LMTS--Software-Engineer_JR345413": 1798527715,
-      "/job/Norway---Oslo/Sr-Account-Executive---Retail---FMCG---Oslo_JR373877": 1798542107
+      "/job/Norway---Oslo/Sr-Account-Executive---Retail---FMCG---Oslo_JR373877": 1798542107,
+      "/job/Sweden---Stockholm/Enterprise-AE--Data-Foundation---Stockholm_JR368069": 1798547769,
+      "/job/Sweden---Stockholm/Sr-Enterprise-AE---Data-Foundation---Sweden_JR367749": 1798547769,
+      "/job/Denmark---Copenhagen/Territory-Account-Executive----NGO-Mid-Market--DK---NOR-_JR372092": 1798547769,
+      "/job/Switzerland---Lausanne/Named-Account-Executive--NGO-Nonprofit--Switzerland_JR372098-1": 1798547769
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -7513,7 +7523,8 @@
       "8397966": 1798045372,
       "8498492": 1798059773,
       "8050396": 1798070658,
-      "8512465": 1798077857
+      "8512465": 1798077857,
+      "8506507": 1798547830
     },
     "greenhouse:mongodb": {
       "8462940": 1797288262,
@@ -21752,7 +21763,11 @@
       "744000169212319": 1798542255,
       "744000169211649": 1798542255,
       "744000169218839": 1798545865,
-      "744000169218029": 1798545865
+      "744000169218029": 1798545865,
+      "744000169225739": 1798547873,
+      "744000169225109": 1798547873,
+      "744000169224165": 1798547873,
+      "744000169224109": 1798547873
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -27533,7 +27548,8 @@
       "/job/Bengaluru-India/Lending-Operations-Manager_R-594396": 1798538508,
       "/job/Bengaluru-India/Securities-Operations-Associate_R-593368": 1798545713,
       "/job/Bengaluru-India/Securities-Operations-Representative_R-593356": 1798545713,
-      "/job/Bengaluru-India/Associate-Fraud---Claims-Operations-Representative_R-592049": 1798545713
+      "/job/Bengaluru-India/Associate-Fraud---Claims-Operations-Representative_R-592049": 1798545713,
+      "/job/CHARLOTTESVILLE-VA/Personal-Banker---Charlottesville--VA-Area_R-594921": 1798547747
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
