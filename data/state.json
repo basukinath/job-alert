@@ -27776,7 +27776,17 @@
       "/job/PORTLAND-TX/Teller-Part-Time-Portland-Town-Center_R-588125": 1798578107,
       "/job/EAGLE-ID/Senior-Branch-Premier-Banker---Eagle--ID_R-590027": 1798578107,
       "/job/SEQUIM-WA/Relationship-Banker-Sequim_R-594872": 1798578107,
-      "/job/KELLER-TX/Personal-Banker-Bilingual-Spanish-North-Tarrant---Beach_R-594895": 1798578107
+      "/job/KELLER-TX/Personal-Banker-Bilingual-Spanish-North-Tarrant---Beach_R-594895": 1798578107,
+      "/job/COLUMBIA-SC/Teller-Part-Time-Columbia-Dentsville_R-584741": 1798582485,
+      "/job/ONALASKA-WI/Senior-Premier-Banker-Onalaska_R-594995-1": 1798582485,
+      "/job/ALEXANDRIA-VA/Personal-Banker-Bilingual-Cooper-Center_R-594966": 1798582485,
+      "/job/ALEXANDRIA-VA/Personal-Banker-Bilingual-Del-Ray_R-594965": 1798582485,
+      "/job/CHESAPEAKE-VA/Teller-Part-Time-VA-Greenbrier-Market-Center_R-590306": 1798582485,
+      "/job/ARLINGTON-VA/Personal-Banker-Lee-Glebe_R-594964": 1798582485,
+      "/job/ARLINGTON-VA/Personal-Banker-Barcroft_R-594962": 1798582485,
+      "/job/MEDIA-PA/Branch-Banking-Management-Military-Apprentice--SAFE--Delaware-County--PA_R-594956": 1798582485,
+      "/job/PALM-SPRINGS-CA/Teller-The-Springs_R-594866": 1798582485,
+      "/job/FORT-WORTH-TX/Personal-Banker-Hillsboro-TX-Mira-Vista_R-592608": 1798582485
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -28540,7 +28550,8 @@
       "/job/Tokyo-Tokyo-Prefecture-Japan/Manager--Internal-Controls_R0137171-1": 1798581751,
       "/job/San-Jose-California-United-States-of-America/Sr-Manager--Corporate-Strategy_R0137898": 1798581751,
       "/job/San-Jose-California-United-States-of-America/Sr-Director--Legal-Transformation-Portfolio-Mgmt_R0137788": 1798581751,
-      "/job/Tokyo-Tokyo-Prefecture-Japan/Systems-Engineer_R0137490": 1798581751
+      "/job/Tokyo-Tokyo-Prefecture-Japan/Systems-Engineer_R0137490": 1798581751,
+      "/job/San-Jose-California-United-States-of-America/Head-of-Growth--Xoom_R0139904": 1798582535
     },
     "workday:micron/External": {
       "/job/Hsinchu-Taiwan/Staff-ASIC-Product-Engineer_JR119958": 1797293000,
@@ -29622,7 +29633,8 @@
       "/job/US---North-Carolina---Holly-Springs/Senior-Process-Engineer-_R-248680": 1798488161,
       "/job/US---Massachusetts---Boston/Field-Reimbursement-Manager---New-England_R-255769-1": 1798488161,
       "/job/United-States---Remote/Global-Marketing-Sr-Mgr--Obesity-and-Related-Conditions_R-263571-1": 1798556577,
-      "/job/US---North-Carolina---Holly-Springs/Mgr--Maintenance-I_R-255052": 1798578184
+      "/job/US---North-Carolina---Holly-Springs/Mgr--Maintenance-I_R-255052": 1798578184,
+      "/job/US---North-Carolina---Holly-Springs/Senior-Manager--Reliability-Engineering---Work-Management_R-258893": 1798582563
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
