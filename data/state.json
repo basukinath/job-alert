@@ -2009,7 +2009,9 @@
       "210816695": 1798581690,
       "210819653": 1798585308,
       "210819934": 1798585308,
-      "210820169": 1798585308
+      "210820169": 1798585308,
+      "210814693": 1798588891,
+      "210820239": 1798588891
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2926,7 +2928,8 @@
       "351417": 1798556518,
       "355435": 1798567301,
       "355441": 1798570896,
-      "339238": 1798574499
+      "339238": 1798574499,
+      "355434": 1798588902
     },
     "amazon": {
       "10628172": 1797285549,
@@ -5380,7 +5383,8 @@
       "/job/India---Bangalore/Director--Technical-Consulting---FSC-Cloud-and--Financial-Services_JR371259": 1798570916,
       "/job/California---San-Francisco/Senior-Forward-Deployed-Engineer_JR373887": 1798574515,
       "/job/Ireland---Dublin/Senior-Manager--Sales-Development_JR373906": 1798574515,
-      "/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085": 1798581720
+      "/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085": 1798581720,
+      "/job/Portugal---Lisbon/Principal-Solution-Engineer_JR373923": 1798588918
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -5535,7 +5539,8 @@
       "/job/Malvern-PA/Compliance-Director--Sales---Client-Engagement-Compliance_183140-1": 1798473738,
       "/job/Scottsdale-AZ/Certified-Financial-Advisor_183502": 1798473738,
       "/job/Malvern-PA/Certified-Financial-Advisor_183507": 1798473738,
-      "/job/DallasFt-Worth-TX/Manager--Financial-Advisors_184872": 1798578168
+      "/job/DallasFt-Worth-TX/Manager--Financial-Advisors_184872": 1798578168,
+      "/job/USA---Virtual--Nationwide/AI-Security-Discovery---Detection-Manager_184805": 1798588938
     },
     "greenhouse:arcesiumllc": {
       "5257251007": 1797288262,
@@ -6451,7 +6456,8 @@
       "8974241002": 1798124584,
       "8999628002": 1798124584,
       "8910828002": 1798452155,
-      "8977382002": 1798585378
+      "8977382002": 1798585378,
+      "8872880002": 1798588988
     },
     "greenhouse:cloudflare": {
       "8419243": 1797288262,
@@ -18360,7 +18366,8 @@
       "782b0e3d-7ad3-46c9-98e2-d12af7710083": 1798063479,
       "b01db220-69a4-4185-ada3-43a86acda6c6": 1798071997,
       "046e0795-a31d-4436-8cd2-e02b764e36b1": 1798071997,
-      "3b20d48a-a3a9-47cd-8f59-7a87d00e7e23": 1798146205
+      "3b20d48a-a3a9-47cd-8f59-7a87d00e7e23": 1798146205,
+      "f05882b9-9e4c-403a-84ce-3afc0a4c55ca": 1798589013
     },
     "ashby:redis": {
       "d6bbd442-7068-478b-9621-2d7d6cc1e7f7": 1797288280,
