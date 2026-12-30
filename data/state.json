@@ -2037,7 +2037,14 @@
       "210819492": 1798639302,
       "210804272": 1798642892,
       "210816458": 1798642892,
-      "210819450": 1798642892
+      "210819450": 1798642892,
+      "210782285": 1798646486,
+      "210786390": 1798646486,
+      "210820324": 1798646486,
+      "210820327": 1798646486,
+      "210820349": 1798646486,
+      "210820354": 1798646486,
+      "210820421": 1798646486
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -2961,7 +2968,8 @@
       "354911": 1798632110,
       "355440": 1798632110,
       "355343": 1798632110,
-      "345320": 1798642894
+      "345320": 1798642894,
+      "355446": 1798646493
     },
     "amazon": {
       "10628172": 1797285549,
@@ -5432,7 +5440,9 @@
       "/job/Portugal---Lisbon/Principal-Solution-Engineer_JR373923": 1798588918,
       "/job/India---Bangalore/Data-Engineering-SMTS_JR373946-1": 1798606939,
       "/job/New-York---New-York-City-Metro---Remote/Qualified-Solution-Engineer_JR343815": 1798624926,
-      "/job/Finland---Espoo/Account-Executive---Public-Sector-Finland_JR371733": 1798635715
+      "/job/Finland---Espoo/Account-Executive---Public-Sector-Finland_JR371733": 1798635715,
+      "/job/Illinois---Chicago/REWS-Data-Insights-Manager_JR372222": 1798646508,
+      "/job/Israel---Tel-Aviv/Senior-Algorithm-Engineer--Optimization-Engineering_JR373868-1": 1798646508
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -15149,7 +15159,8 @@
       "5088454101": 1798538591,
       "5088459101": 1798538591,
       "5055550101": 1798545840,
-      "5089966101": 1798625018
+      "5089966101": 1798625018,
+      "5085260101": 1798646607
     },
     "greenhouse:jfrog": {
       "7480202": 1797288273,
@@ -24364,7 +24375,8 @@
       "/job/US-GA-Atlanta/Workday-Financials-Senior-Manager_JR111900-1": 1798049038,
       "/job/India-Hyderabad/Accountant-II_JR110737-2": 1798095938,
       "/job/US-FL-Remote/Senior-Quality-Assurance-Engineer_JR112157": 1798481042,
-      "/job/US-GA-Atlanta/Senior-Security-Operations-Center--SOC--Analyst_JR111210": 1798563836
+      "/job/US-GA-Atlanta/Senior-Security-Operations-Center--SOC--Analyst_JR111210": 1798563836,
+      "/job/Remote/Systems-Engineer-Infrastructure-Operations-Engineer_JR112107": 1798646641
     },
     "workday:walmart/WalmartExternal": {
       "/job/USA-MO-KANSAS-CITY-06247-SAMS-CLUB/Tire---Battery-Technician---Automotive_R-2738808": 1797288298,
@@ -28250,7 +28262,14 @@
       "/job/Boston-MA/DeFi-Quant-Developer_2132276": 1798578120,
       "/job/100-New-Millennium-Way-Bldg-2-Durham-NC/Senior-Systems-Analyst_2135461": 1798578120,
       "/job/Bangalore-Karnataka/Software-Engineer_2139439-2": 1798632122,
-      "/job/Smithfield-RI/Senior-Manager--General-Brokerage-Operations_2139089": 1798639315
+      "/job/Smithfield-RI/Senior-Manager--General-Brokerage-Operations_2139089": 1798639315,
+      "/job/Boston-MA/Principal-Quant-Developer_2125021-1": 1798646501,
+      "/job/200-Seaport-Blvd-Boston-MA/Principal-Quant-Developer_2135942": 1798646501,
+      "/job/Boston-MA/Principal-Quant-Developer_2136428": 1798646501,
+      "/job/Merrimack-NH/Senior-Quantitative-Developer_2132011-1": 1798646501,
+      "/job/Boston-MA/Principal-Quant-Developer_2125211": 1798646501,
+      "/job/Durham-NC/Senior-DevOps-Engineer_2132112": 1798646501,
+      "/job/The-Villages-FL/Financial-Representative---The-Villages--FL_2135780-1": 1798646501
     },
     "workday:mastercard/CorporateCareers": {
       "/job/New-York-City-New-York/NAM-Marketing---Media-Buying-Center-Lead_R-295922": 1797292965,
