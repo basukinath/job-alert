@@ -17108,7 +17108,8 @@
       "7734101d-08e2-4c96-8472-e6c83b11a608": 1797995109,
       "7509ad25-77a7-4141-b991-cca5e1171448": 1798423395,
       "77ed511d-73b1-4aad-b806-f364a5cdd28e": 1798441398,
-      "d3870eb9-9743-4502-a202-f108c2ac92ba": 1798495431
+      "d3870eb9-9743-4502-a202-f108c2ac92ba": 1798495431,
+      "80ffdf38-b4ab-4130-a2cf-be643c99b220": 1798596249
     },
     "lever:smart-working-solutions": {
       "b54f0d60-9226-4292-b0a3-9caec516a2fd": 1797288280,
@@ -21904,7 +21905,14 @@
       "744000169250657": 1798560226,
       "744000169268319": 1798567495,
       "744000169266559": 1798567495,
-      "744000169288339": 1798581875
+      "744000169288339": 1798581875,
+      "744000169341989": 1798596255,
+      "744000169339278": 1798596255,
+      "744000169337034": 1798596255,
+      "744000169335614": 1798596255,
+      "744000169327276": 1798596255,
+      "744000169323084": 1798596255,
+      "744000169323627": 1798596255
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -25303,7 +25311,8 @@
       "/job/US---Bellevue-WA/Data-Scientist----Senior-Consultant-Level_REF090760W": 1798578140,
       "/job/BR---So-Paulo-Brazil/Senior-Manager-3_REF087937W-1": 1798578140,
       "/job/US---Foster-City-CA/Sr-Financial-Analyst_REF092148W": 1798581732,
-      "/job/US---San-Francisco-CA/Sr-Director--Acceptance-Risk---Security-Solutions-Management--North-America_REF090681W": 1798581732
+      "/job/US---San-Francisco-CA/Sr-Director--Acceptance-Risk---Security-Solutions-Management--North-America_REF090681W": 1798581732,
+      "/job/US---Foster-City-CA/Staff-Software-Engineer_REF092044W-1": 1798596164
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -27802,7 +27811,19 @@
       "/job/ARLINGTON-VA/Personal-Banker-Barcroft_R-594962": 1798582485,
       "/job/MEDIA-PA/Branch-Banking-Management-Military-Apprentice--SAFE--Delaware-County--PA_R-594956": 1798582485,
       "/job/PALM-SPRINGS-CA/Teller-The-Springs_R-594866": 1798582485,
-      "/job/FORT-WORTH-TX/Personal-Banker-Hillsboro-TX-Mira-Vista_R-592608": 1798582485
+      "/job/FORT-WORTH-TX/Personal-Banker-Hillsboro-TX-Mira-Vista_R-592608": 1798582485,
+      "/job/CHICAGO-IL/Personal-Banker-Bronzeville-Chicago-IL_R-589700": 1798596104,
+      "/job/FONTANA-CA/Personal-Banker-Sierra-Crossroads_R-594115": 1798596104,
+      "/job/WINSTON-SALEM-NC/Branch-Manager-Winston-Salem-District_R-589068": 1798596104,
+      "/job/DOWNEY-CA/Personal-Banker-Bilingual-Spanish_R-594522": 1798596104,
+      "/job/CARTERSVILLE-GA/Teller-Part-Time-Cartersville_R-594877": 1798596104,
+      "/job/BAYONNE-NJ/Personal-Banker---Bayonne-Branch_R-592239": 1798596104,
+      "/job/PHILADELPHIA-PA/Bilingual-Personal-Banker-One---Olney-Branch_R-594058": 1798596104,
+      "/job/OMAHA-NE/Teller-Omaha-West_R-594849": 1798596104,
+      "/job/PHILADELPHIA-PA/Bilingual-Personal-Banking-Allegheny-Branch_R-593807": 1798596104,
+      "/job/CHESAPEAKE-VA/Roving-Personal-Banker-Virginia-Beach-District_R-593831": 1798596104,
+      "/job/PHILADELPHIA-PA/Bilingual-Personal-Banking-Nicetown-Branch_R-593850": 1798596104,
+      "/job/MIDLOTHIAN-VA/Senior-Premier-Banker---Harbour-Pointe_R-594998": 1798596104
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -28567,7 +28588,8 @@
       "/job/San-Jose-California-United-States-of-America/Sr-Manager--Corporate-Strategy_R0137898": 1798581751,
       "/job/San-Jose-California-United-States-of-America/Sr-Director--Legal-Transformation-Portfolio-Mgmt_R0137788": 1798581751,
       "/job/Tokyo-Tokyo-Prefecture-Japan/Systems-Engineer_R0137490": 1798581751,
-      "/job/San-Jose-California-United-States-of-America/Head-of-Growth--Xoom_R0139904": 1798582535
+      "/job/San-Jose-California-United-States-of-America/Head-of-Growth--Xoom_R0139904": 1798582535,
+      "/job/San-Jose-California-United-States-of-America/Regional-Growth-Lead--Xoom---Asia_R0139905": 1798596180
     },
     "workday:micron/External": {
       "/job/Hsinchu-Taiwan/Staff-ASIC-Product-Engineer_JR119958": 1797293000,
@@ -29192,7 +29214,9 @@
       "/job/Boise-ID---Main-Site/Staff-Data-Scientist--AI-for-Business-Functions_JR106946": 1798578164,
       "/job/Longmont-MAX--Office-CO/Staff-Security-Firmware-Engineer_JR117280": 1798578164,
       "/job/Boise-ID---Main-Site/New-College-Grad---Dry-Etch-Process-Engineer_JR115572": 1798581759,
-      "/job/Boise-ID---ID1/New-College-Grad---Diffusion-Process-Engineer_JR121816": 1798581759
+      "/job/Boise-ID---ID1/New-College-Grad---Diffusion-Process-Engineer_JR121816": 1798581759,
+      "/job/Fab-10A-Singapore/HR-Applied-AI-Engineer_JR117948": 1798596188,
+      "/job/Manassas-VA----Fab-6/Intern---Supply-Management-Analyst_JR116339": 1798596188
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
