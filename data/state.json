@@ -2095,7 +2095,9 @@
       "210820485": 1798664492,
       "210790049": 1798668097,
       "210792607": 1798668097,
-      "210806778": 1798668097
+      "210806778": 1798668097,
+      "210812348": 1798671697,
+      "210820542": 1798671697
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -3959,7 +3961,8 @@
       "5515245008": 1798041854,
       "5519497008": 1798056186,
       "5414835008": 1798437761,
-      "5517834008": 1798563771
+      "5517834008": 1798563771,
+      "5521772008": 1798671763
     },
     "greenhouse:globalhealthcareexchangeinc": {
       "4730895005": 1797285550,
@@ -5508,7 +5511,8 @@
       "/job/California---San-Francisco/Senior-Corporate-Counsel--Corporate---Securities_JR373114-1": 1798650120,
       "/job/Illinois---Chicago/Account-Executive--Small-Business--Non-Profit_JR373972": 1798657323,
       "/job/New-York---Remote/Customer-Success-Manager--Senior-Manager_JR373889": 1798664509,
-      "/job/Colorado---Denver/Customer-Success-Manager--Contentful_JR372393": 1798668115
+      "/job/Colorado---Denver/Customer-Success-Manager--Contentful_JR372393": 1798668115,
+      "/job/California---San-Francisco/Software-Engineering-SMTS_JR357622": 1798671715
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -14775,7 +14779,8 @@
       "4558240009": 1798473805,
       "4566109009": 1798498977,
       "4536598009": 1798556608,
-      "4563424009": 1798628579
+      "4563424009": 1798628579,
+      "4555815009": 1798671789
     },
     "greenhouse:figma": {
       "6280374004": 1797288273,
@@ -16206,7 +16211,9 @@
       "8518090": 1798498977,
       "8506376": 1798567457,
       "8502302": 1798567457,
-      "8502172": 1798567457
+      "8502172": 1798567457,
+      "8522666": 1798671790,
+      "8522662": 1798671790
     },
     "greenhouse:chargepoint": {
       "8969193002": 1797288274,
@@ -22152,7 +22159,8 @@
       "744000169378189": 1798628599,
       "744000169393519": 1798635851,
       "744000169390779": 1798635851,
-      "744000169398759": 1798639480
+      "744000169398759": 1798639480,
+      "744000169451979": 1798671815
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -24692,7 +24700,8 @@
       "/job/Austin-TX-US/Senior-Fullstack-Engineer---Codegen_JR1000011": 1797288308,
       "/job/NYC-NY-US/Software-Engineer---Fern_JR1000037": 1797288308,
       "/job/NYC-NY-US/Senior-Engineering-Manager_JR1000169": 1797361501,
-      "/job/Bangalore-India/Staff-Engineer_JR1000195": 1797530652
+      "/job/Bangalore-India/Staff-Engineer_JR1000195": 1797530652,
+      "/job/Hyderabad-India/Senior-Engineer--IAM_JR1000041": 1798671835
     },
     "workday:uniphore/Uniphore": {
       "/job/USA---CA---Palo-Alto/VP-Product-Marketing_JR101268": 1797288312,
