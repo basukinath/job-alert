@@ -2082,7 +2082,17 @@
       "210819688": 1798660884,
       "210819794": 1798660884,
       "210820030": 1798660884,
-      "210820221": 1798660884
+      "210820221": 1798660884,
+      "210793569": 1798664492,
+      "210794617": 1798664492,
+      "210818904": 1798664492,
+      "210819851": 1798664492,
+      "210820212": 1798664492,
+      "210820232": 1798664492,
+      "210820237": 1798664492,
+      "210820240": 1798664492,
+      "210820360": 1798664492,
+      "210820485": 1798664492
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -5493,7 +5503,8 @@
       "/job/California---San-Francisco/Senior-Software-Engineer--Data-Infrastructure_JR365639-1": 1798650120,
       "/job/New-York---New-York/Solution-Engineer--Pre-Sales----All-Levels_JR317953": 1798650120,
       "/job/California---San-Francisco/Senior-Corporate-Counsel--Corporate---Securities_JR373114-1": 1798650120,
-      "/job/Illinois---Chicago/Account-Executive--Small-Business--Non-Profit_JR373972": 1798657323
+      "/job/Illinois---Chicago/Account-Executive--Small-Business--Non-Profit_JR373972": 1798657323,
+      "/job/New-York---Remote/Customer-Success-Manager--Senior-Manager_JR373889": 1798664509
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -9092,7 +9103,8 @@
       "8507283": 1798470166,
       "8508391": 1798477376,
       "8512461": 1798520553,
-      "8501893": 1798556594
+      "8501893": 1798556594,
+      "7137624": 1798664560
     },
     "greenhouse:gitlab": {
       "8955474002": 1797288263,
@@ -9812,7 +9824,8 @@
       "5321993007": 1798610601,
       "5330873007": 1798617796,
       "5330869007": 1798617796,
-      "5330871007": 1798617796
+      "5330871007": 1798617796,
+      "5339174007": 1798664560
     },
     "greenhouse:harnessinc": {
       "5088981007": 1797288263,
@@ -18548,7 +18561,8 @@
       "4477881f-f7a8-4866-8f69-3d03e9905568": 1797288280,
       "23df5acd-39b7-4b75-83bf-a04a9a175670": 1797288280,
       "dc980e8a-2aa6-4bc3-8813-e59c6839028a": 1797858218,
-      "c80f2820-1ef0-4383-9426-0aff938ab2b1": 1797926693
+      "c80f2820-1ef0-4383-9426-0aff938ab2b1": 1797926693,
+      "ededc449-9c8b-4822-9165-16e816e62ba1": 1798664589
     },
     "ashby:elevenlabs": {
       "c7d59014-b918-4c15-ae33-79f5c9f2cf9f": 1797288280,
@@ -24530,7 +24544,8 @@
       "/job/Saint-Charles-MO/XMLNAME--USA--Tire---Battery-Technician---Automotive-PT_R-2749674": 1798639494,
       "/job/CAN-ON-FORT-FRANCES-05806-WAL-MART/XMLNAME--CAN--Fashion-Associate_R-2749952": 1798653921,
       "/job/Keene-NH/XMLNAME--USA--Asset-Protection-Operations-Coach_R-2748581-1": 1798661078,
-      "/job/Covington-LA/XMLNAME--USA--Member-Specialist_R-2750092": 1798661078
+      "/job/Covington-LA/XMLNAME--USA--Member-Specialist_R-2750092": 1798661078,
+      "/job/CAN-QC-KIRKLAND-03044-WM-SUPERCENTER/XMLNAME--CAN--Prpos-au-traitement-des-commandes-OMNI_R-2750130": 1798664610
     },
     "workday:expedia/search": {
       "/job/Washington---Seattle-Campus/Software-Development-Engineer-II---Marketplace-Technology_R-111891": 1797288304,
