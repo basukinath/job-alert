@@ -2017,7 +2017,9 @@
       "210819196": 1798610485,
       "210820066": 1798610485,
       "210820071": 1798612310,
-      "210817971": 1798614087
+      "210817971": 1798614087,
+      "210820439": 1798617688,
+      "210820440": 1798617688
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -3640,7 +3642,8 @@
       "10639046": 1798606922,
       "10639047": 1798606922,
       "10639045": 1798606922,
-      "10639043": 1798606922
+      "10639043": 1798606922,
+      "10639065": 1798617710
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -9709,7 +9712,10 @@
       "5339180007": 1798581826,
       "5239544007": 1798581826,
       "5321995007": 1798610601,
-      "5321993007": 1798610601
+      "5321993007": 1798610601,
+      "5330873007": 1798617796,
+      "5330869007": 1798617796,
+      "5330871007": 1798617796
     },
     "greenhouse:harnessinc": {
       "5088981007": 1797288263,
@@ -15221,7 +15227,8 @@
       "8516920": 1798538591,
       "8516927": 1798538591,
       "8330463": 1798556608,
-      "8345825": 1798556608
+      "8345825": 1798556608,
+      "8516918": 1798617805
     },
     "greenhouse:fastly": {
       "8105433": 1797288273,
@@ -19071,7 +19078,9 @@
       "744000169352909": 1798599868,
       "744000169352419": 1798599868,
       "744000169352029": 1798599868,
-      "744000169353009": 1798603430
+      "744000169353009": 1798603430,
+      "744000169360549": 1798617816,
+      "744000169360209": 1798617816
     },
     "smartrecruiters:experian": {
       "744000167032789": 1797288283,
@@ -21975,7 +21984,9 @@
       "744000169358629": 1798612466,
       "744000169358298": 1798612466,
       "744000169357939": 1798612466,
-      "744000169357869": 1798612466
+      "744000169357869": 1798612466,
+      "744000169360036": 1798617821,
+      "744000169360049": 1798617821
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -25014,7 +25025,8 @@
       "/job/Boston-Massachusetts/People-Analytics-Analyst--Assistant-Vice-President_R-789294-3": 1798578116,
       "/job/Boston-Massachusetts/Agile-Coach--Officer--Transformation-Management-Office-_R-802664": 1798578116,
       "/job/Boston-Massachusetts/Agile-Coach--Vice-President--Transformation-Management-Office-_R-802663": 1798578116,
-      "/job/Bangalore-India/Corporate-Audit---Global-Delivery--Managing-Director_R-802633": 1798610512
+      "/job/Bangalore-India/Corporate-Audit---Global-Delivery--Managing-Director_R-802633": 1798610512,
+      "/job/Bangalore-India/Gen-AI-Quality-Engineer---Senior-Manager_R-802548": 1798617711
     },
     "workday:visa/Visa": {
       "/job/US---Denver-CO/Senior-Manager---Data-Center-Operations_REF089585W-1": 1797289343,
@@ -25619,7 +25631,8 @@
       "/job/IND---Coimbatore-708/Senior-Support-Manager--Cloud-Applications--SaaS-_263647-1": 1798524168,
       "/job/Bangalore/Sr-Project-Manager---Consulting--TMS-WMS-_263240-1": 1798524168,
       "/job/Pune---BY/Performance-Engineer----Performance-Testing--JMeter--Load-Runner--API-Performance---Java-JVM_262446": 1798545778,
-      "/job/Bangalore/Lead-Software-Engineer---PLSQL--Unix-Batch-Scripting---Node-JS_262313": 1798556581
+      "/job/Bangalore/Lead-Software-Engineer---PLSQL--Unix-Batch-Scripting---Node-JS_262313": 1798556581,
+      "/job/Hyderabad/Lead-Software-Engineer---Workday-Prism-and-Accounting-Center_260519": 1798617783
     },
     "workday:ssctech/ssctechnologies": {
       "/job/Maharashtra-Navi-Mumbai/Hiring-Private-Equity-Accounting-Professionals-_R46445": 1797289379,
@@ -26078,7 +26091,8 @@
       "/job/Bengaluru-Karntaka-India/Cloud-and-SDN-developer_1219035": 1798448553,
       "/job/Bengaluru-Karntaka-India/Cloud-Developer_1219525": 1798448553,
       "/job/Hong-Kong-Hong-Kong-Island-Hong-Kong/HPEFS-Inside-sales_1219444": 1798509782,
-      "/job/Prague-Praha-Czech-Republic/HPE-Networking-Digital-Sales-Representative-with-German_1220010-2": 1798545787
+      "/job/Prague-Praha-Czech-Republic/HPE-Networking-Digital-Sales-Representative-with-German_1220010-2": 1798545787,
+      "/job/Beijing-Beijing-China/Japan-Pricing-Analyst_1206612": 1798617792
     },
     "workday:wf/WellsFargoJobs": {
       "/job/LAS-VEGAS-NV/North-Vegas-Valley-Branch-Manager_R-592732": 1797292928,
@@ -34722,6 +34736,61 @@
         [
           "Recruiters at Nationwide",
           "https://www.linkedin.com/search/results/people/?keywords=Nationwide%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Amazon",
+      "when": "30 Dec, 08:01 AM",
+      "job": {
+        "id": "10639065",
+        "title": "Software Development Engineer, Ship With Amazon",
+        "location": "Hyderabad, Telangana, IND",
+        "url": "https://www.amazon.jobs/en/jobs/10639065/software-development-engineer-ship-with-amazon",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": 2
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20java%20India"
+        ],
+        [
+          "Recruiters at Amazon",
+          "https://www.linkedin.com/search/results/people/?keywords=Amazon%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "Blue Yonder",
+      "when": "30 Dec, 08:03 AM",
+      "job": {
+        "id": "/job/Hyderabad/Lead-Software-Engineer---Workday-Prism-and-Accounting-Center_260519",
+        "title": "Lead Software Engineer – Workday Prism and Accounting Center",
+        "location": "2 Locations",
+        "url": "https://jda.wd5.myworkdayjobs.com/JDA_Careers/job/Hyderabad/Lead-Software-Engineer---Workday-Prism-and-Accounting-Center_260519",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=Blue%20Yonder%20NIT%20Calicut"
+        ],
+        [
+          "Javas at Blue Yonder",
+          "https://www.linkedin.com/search/results/people/?keywords=Blue%20Yonder%20java%20India"
+        ],
+        [
+          "Recruiters at Blue Yonder",
+          "https://www.linkedin.com/search/results/people/?keywords=Blue%20Yonder%20recruiter%20India"
         ]
       ]
     }
