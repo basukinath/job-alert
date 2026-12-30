@@ -3630,7 +3630,12 @@
       "10638936": 1798585312,
       "10638937": 1798585312,
       "10638938": 1798585312,
-      "10639027": 1798599705
+      "10639027": 1798599705,
+      "10639044": 1798606922,
+      "10639046": 1798606922,
+      "10639047": 1798606922,
+      "10639045": 1798606922,
+      "10639043": 1798606922
     },
     "google": {
       "143163828446601926": 1797285549,
@@ -5388,7 +5393,8 @@
       "/job/California---San-Francisco/Senior-Forward-Deployed-Engineer_JR373887": 1798574515,
       "/job/Ireland---Dublin/Senior-Manager--Sales-Development_JR373906": 1798574515,
       "/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085": 1798581720,
-      "/job/Portugal---Lisbon/Principal-Solution-Engineer_JR373923": 1798588918
+      "/job/Portugal---Lisbon/Principal-Solution-Engineer_JR373923": 1798588918,
+      "/job/India---Bangalore/Data-Engineering-SMTS_JR373946-1": 1798606939
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -6461,7 +6467,8 @@
       "8999628002": 1798124584,
       "8910828002": 1798452155,
       "8977382002": 1798585378,
-      "8872880002": 1798588988
+      "8872880002": 1798588988,
+      "8637779002": 1798607046
     },
     "greenhouse:cloudflare": {
       "8419243": 1797288262,
@@ -12747,7 +12754,8 @@
       "1000000000009235": 1798455793,
       "1000000000009212": 1798455793,
       "1000000000009281": 1798520560,
-      "1000000000009395": 1798538589
+      "1000000000009395": 1798538589,
+      "1000000000009424": 1798607064
     },
     "smartrecruiters:swiggy": {
       "6000000001649254": 1797288272,
@@ -21940,7 +21948,15 @@
       "744000169353289": 1798603434,
       "744000169353249": 1798603434,
       "744000169353168": 1798603434,
-      "744000169353099": 1798603434
+      "744000169353099": 1798603434,
+      "744000169355349": 1798607076,
+      "744000169355299": 1798607076,
+      "744000169355159": 1798607076,
+      "744000169355079": 1798607076,
+      "744000169354839": 1798607076,
+      "744000169354739": 1798607076,
+      "744000169354229": 1798607076,
+      "744000169353909": 1798607076
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -28341,7 +28357,8 @@
       "/job/Mexico-City-Mexico/Lead-Site-Reliability-Engineer_R-279410-1": 1798570920,
       "/job/Bogota-Colombia-Bancafe/Manager--Implementation_R-289608": 1798570920,
       "/job/Santiago-Chile/Senior-Analyst--Business-Development_R-296371": 1798570920,
-      "/job/Sao-Paulo-Brazil/Director--Settlement-Operations_R-296427-1": 1798578132
+      "/job/Sao-Paulo-Brazil/Director--Settlement-Operations_R-296427-1": 1798578132,
+      "/job/Sao-Paulo-Brazil/Consultant--Marketing--Advisors---Consulting-Services---Exclusiva-para-Pessoas-com-Deficincia--PcD-_R-276073": 1798606944
     },
     "workday:paypal/jobs": {
       "/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer---Android_R0139799": 1797292981,
