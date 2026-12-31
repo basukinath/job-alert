@@ -2119,7 +2119,8 @@
       "210820300": 1798693289,
       "210812731": 1798696896,
       "210814694": 1798696896,
-      "210815683": 1798696896
+      "210815683": 1798696896,
+      "210810470": 1798698290
     },
     "oracle:eeho/CX_45001": {
       "339052": 1797285545,
@@ -13162,7 +13163,9 @@
       "6000000001675976": 1798621400,
       "6000000001676080": 1798628577,
       "6000000001676111": 1798635792,
-      "6000000001676469": 1798697025
+      "6000000001676469": 1798697025,
+      "6000000001676498": 1798698417,
+      "6000000001676492": 1798698417
     },
     "ashby:snowflake": {
       "57131f28-cdf8-4776-aa87-8f9339e494ab": 1797288272,
@@ -22229,7 +22232,8 @@
       "744000169490059": 1798693418,
       "744000169491729": 1798697042,
       "744000169491679": 1798697042,
-      "744000169491639": 1798697042
+      "744000169491639": 1798697042,
+      "744000169492999": 1798698444
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -29691,7 +29695,8 @@
       "/job/Fab-10W-Singapore/Intern---Manufacturing-Dry-Etch-Technician_JR121334": 1798696974,
       "/job/MSB-Singapore/Procurement-ATSM-Network-Supply-Manager_JR120607": 1798696974,
       "/job/Fab-10NX-Singapore/Intern---Manufacturing-CVD-Technician_JR121249": 1798696974,
-      "/job/Fab-10NX-Singapore/Intern---Manufacturing-Photo-Equipment-Technician_JR121034": 1798696974
+      "/job/Fab-10NX-Singapore/Intern---Manufacturing-Photo-Equipment-Technician_JR121034": 1798696974,
+      "/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257": 1798698370
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -35247,6 +35252,34 @@
         [
           "Recruiters at Wells Fargo",
           "https://www.linkedin.com/search/results/people/?keywords=Wells%20Fargo%20recruiter%20India"
+        ]
+      ]
+    },
+    {
+      "company": "JPMorgan Chase",
+      "when": "31 Dec, 06:24 AM",
+      "job": {
+        "id": "210810470",
+        "title": "Lead Software Engineer - Java, React, Cloud",
+        "location": "Hyderabad, Telangana, India",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810470",
+        "age_h": 0.0,
+        "precision": "day",
+        "text": null,
+        "min_years": null
+      },
+      "people": [
+        [
+          "Alumni from NIT Calicut",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20NIT%20Calicut"
+        ],
+        [
+          "Javas at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20java%20India"
+        ],
+        [
+          "Recruiters at JPMorgan Chase",
+          "https://www.linkedin.com/search/results/people/?keywords=JPMorgan%20Chase%20recruiter%20India"
         ]
       ]
     }
