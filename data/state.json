@@ -5573,7 +5573,8 @@
       "/job/California---San-Francisco/Software-Engineering-SMTS_JR357622": 1798671715,
       "/job/California---San-Francisco/Sr-Infrastructure-Engineer_JR368921": 1798686124,
       "/job/Ireland---Dublin/Senior-Manager--Software-Engineering_JR373969": 1798704114,
-      "/job/United-Kingdom---London/Senior-Manager--Field-Marketing_JR372887": 1798707722
+      "/job/United-Kingdom---London/Senior-Manager--Field-Marketing_JR372887": 1798707722,
+      "/job/Ireland---Dublin/Associate-Manager-Sponsorship-Marketing_JR373992": 1798714922
     },
     "workday:vanguard/vanguard_external": {
       "/job/Malvern-PA/Fund-Accounting-Operations--Alternative-Investments-_183038-1": 1797288228,
@@ -12601,7 +12602,8 @@
       "54bf71dc-4496-4d3d-a6db-24d7e71f54b9": 1798092184,
       "ebb76d2d-56a4-44b1-ad2d-861bf926ce49": 1798099399,
       "3bdc952b-d9f0-4083-a85d-ddddc3220143": 1798552990,
-      "6fc868eb-1069-4f68-adba-b02be122cf90": 1798700592
+      "6fc868eb-1069-4f68-adba-b02be122cf90": 1798700592,
+      "972d12ff-51a3-4196-a96f-62a9e38b7773": 1798715027
     },
     "smartrecruiters:freshworks": {
       "744000167045390": 1797288270,
@@ -15439,7 +15441,8 @@
       "8345825": 1798556608,
       "8516918": 1798617805,
       "8516935": 1798621402,
-      "8522048": 1798625018
+      "8522048": 1798625018,
+      "8522149": 1798715033
     },
     "greenhouse:fastly": {
       "8105433": 1797288273,
@@ -25724,7 +25727,10 @@
       "/job/UZ---Tashkent-Uzbekistan/Marketing-Services-Manager_REF092225W": 1798707733,
       "/job/KZ---Almaty-Kazakhstan/Manager-Services-Manager_REF092226W": 1798707733,
       "/job/PL---Warsaw-Poland/Assoc-Application-Analyst_REF089811W-1": 1798707733,
-      "/job/AM---Yerevan-Armenia/Marketing-Services-Manager_REF092224W-1": 1798707733
+      "/job/AM---Yerevan-Armenia/Marketing-Services-Manager_REF092224W-1": 1798707733,
+      "/job/SE---Stockholm-Sweden/Senior-Account-Executive_REF092218W": 1798714938,
+      "/job/FI---Helsinki-Finland/Senior-Business-Development-Manager-_REF092219W": 1798714938,
+      "/job/SE---Stockholm-Sweden/Sales-Analyst_REF092220W": 1798714938
     },
     "workday:nationwide/Nationwide_Career_India": {
       "/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Senior-Analyst--Quality-Engineer_101824": 1797289363,
@@ -25860,7 +25866,8 @@
       "/job/India-GCC-Puppalaguda-Village/IND-Staff-Software-Engineer_R2627938": 1798700551,
       "/job/India-GCC-Puppalaguda-Village/IND-Staff-Engineer--Data_R2627849": 1798700551,
       "/job/India-GCC-Puppalaguda-Village/IND-Senior-Software-Engineer_R2627691": 1798707761,
-      "/job/India-GCC-Puppalaguda-Village/IND-Staff-Engineer--Data_R2626906": 1798707761
+      "/job/India-GCC-Puppalaguda-Village/IND-Staff-Engineer--Data_R2626906": 1798707761,
+      "/job/India-GCC-Puppalaguda-Village/Senior-Software-Engineer-Net_R2627975": 1798714966
     },
     "workday:jda/JDA_Careers": {
       "/job/Monterrey/Sr-Support-Engineer-1---WMS_263138": 1797289375,
@@ -28822,7 +28829,13 @@
       "/job/Tokyo-Japan/Senior-Representative--Specialist-Sales_R-296052": 1798624930,
       "/job/Dublin-Ireland/Senior-Software-Engineer_R-293208": 1798628516,
       "/job/Gurgaon-India/Director--Tax_R-291345": 1798660931,
-      "/job/Remote---Pennsylvania/Sales-Specialist-Manager--Loyalty-Issuers_R-293607": 1798660931
+      "/job/Remote---Pennsylvania/Sales-Specialist-Manager--Loyalty-Issuers_R-293607": 1798660931,
+      "/job/Lagos-Nigeria/Senior-Managing-Consultant--Services-Business-Development---Fintech---Telecommunications_R-293216": 1798714930,
+      "/job/Johannesburg-South-Africa/Director--AI---Technology-Services-Business-Development-Lead--Africa_R-293781": 1798714930,
+      "/job/Dubai-United-Arab-Emirates/Director--East-Arabia-Division-Lead---Security-Solutions_R-294321": 1798714930,
+      "/job/Riyadh-Saudi-Arabia/Director--West-Arabia-Division-Lead---Security-Solutions_R-294319": 1798714930,
+      "/job/Johannesburg-South-Africa/Director--Africa-Division-Lead---Security-Solutions_R-294320": 1798714930,
+      "/job/Besiktas-Istanbul-Turkey/Director--B2B-Services-Development_R-294167": 1798714930
     },
     "workday:paypal/jobs": {
       "/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer---Android_R0139799": 1797292981,
@@ -29753,7 +29766,9 @@
       "/job/Fab-10NX-Singapore/Intern---Manufacturing-CVD-Technician_JR121249": 1798696974,
       "/job/Fab-10NX-Singapore/Intern---Manufacturing-Photo-Equipment-Technician_JR121034": 1798696974,
       "/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257": 1798698370,
-      "/job/Hyderabad---Phoenix-Aquila-India/PRINCIPAL-ENGINEER--ASIC-DESIGN_JR121278": 1798707745
+      "/job/Hyderabad---Phoenix-Aquila-India/PRINCIPAL-ENGINEER--ASIC-DESIGN_JR121278": 1798707745,
+      "/job/Hyderabad---Phoenix-Aquila-India/SR-ENGINEER_JR109668": 1798714950,
+      "/job/MSB-Singapore/Quality-Inspector_JR121439": 1798714950
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
