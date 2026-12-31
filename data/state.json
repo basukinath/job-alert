@@ -11082,7 +11082,8 @@
       "8506024": 1798092180,
       "8384365": 1798578215,
       "8521489": 1798578215,
-      "8399924": 1798639434
+      "8399924": 1798639434,
+      "8406347": 1798682615
     },
     "greenhouse:druva": {
       "7727374002": 1797288263,
@@ -22173,7 +22174,9 @@
       "744000169398759": 1798639480,
       "744000169451979": 1798671815,
       "744000169453239": 1798675439,
-      "744000169453609": 1798679017
+      "744000169453609": 1798679017,
+      "744000169480470": 1798682642,
+      "744000169474820": 1798682642
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -28192,7 +28195,10 @@
       "/job/DALLAS-TX/Branch-Operations-Coordinator-Abrams-and-Royal_R-595038": 1798675306,
       "/job/IRVING-TX/Senior-Commercial-Banking-Relationship-Manager_R-595085": 1798675306,
       "/job/MINNEAPOLIS-MN/Senior-HR-Service-Delivery-Representative_R-592373": 1798675306,
-      "/job/SUGAR-LAND-TX/Premier-Banker-at-Sugar-Land_R-595080-1": 1798675306
+      "/job/SUGAR-LAND-TX/Premier-Banker-at-Sugar-Land_R-595080-1": 1798675306,
+      "/job/HIGHLANDS-RANCH-CO/Senior-Branch-Premier-Banker-Highlands-South_R-595068": 1798682504,
+      "/job/FLUSHING-NY/Branch-Operations-Coordinator---Sunnyside--NY_R-594878": 1798682504,
+      "/job/ISELIN-NJ/Software-Engineering-Senior-Manager-Payments-Data-Modernization-and-Client-Reporting_R-593597": 1798682504
     },
     "workday:fmr/FidelityCareers": {
       "/job/Westlake-TX/Customer-Relationship-Advocate-Career-Development-Experience--Westlake--TX_2132740-2": 1797292945,
@@ -29616,7 +29622,8 @@
       "/job/Manassas-VA----Fab-6/Intern---Industrial-Engineer--SIC-_JR121173": 1798660959,
       "/job/Boise-ID---Main-Site/Principal-ASIC-Engineer---AI-augmented-Design_JR119707": 1798660959,
       "/job/Boise-ID---Main-Site/PRINCIPAL-SI-ENGINEER_JR120681-1": 1798660959,
-      "/job/Boise-ID---Main-Site/Global-Front-End--FE--Materials-Category-Supplier-Manager_JR119683": 1798675365
+      "/job/Boise-ID---Main-Site/Global-Front-End--FE--Materials-Category-Supplier-Manager_JR119683": 1798675365,
+      "/job/Fab-10A-Singapore/Department-Administrative-Assistant_JR120345": 1798682562
     },
     "workday:lbg/Lloyds_Technology_Centre": {
       "/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Infrastructure-Engineer_163412": 1797293009,
@@ -30077,7 +30084,9 @@
       "/job/US---North-Carolina---Holly-Springs/Senior-Manager--Reliability-Engineering---Work-Management_R-258893": 1798582563,
       "/job/US---Puerto-Rico---Juncos/Sr-Maintenance-Technician_R-263758": 1798639383,
       "/job/US---Puerto-Rico---Juncos/Sr-Associate-Supply-Chain_R-263310": 1798646905,
-      "/job/US---North-Carolina---Holly-Springs/Facilities-Compliance-Mgr-Engineer_R-248682": 1798660979
+      "/job/US---North-Carolina---Holly-Springs/Facilities-Compliance-Mgr-Engineer_R-248682": 1798660979,
+      "/job/US---North-Carolina---Holly-Springs/Mgr-QA-I---2nd-shift_R-265340": 1798682582,
+      "/job/US---North-Carolina---Holly-Springs/Sr-Associate-Quality-Assurance---PQA---2nd-Shift_R-265718": 1798682582
     },
     "workday:cubic/cubic_global_careers": {
       "/job/IND-Hyderabad-Aparna/Service-Desk-Technician_REQ_49989": 1797293098,
