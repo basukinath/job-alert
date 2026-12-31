@@ -12581,7 +12581,8 @@
       "bb47cc39-7451-4e75-a73d-91c0d4504b95": 1798025554,
       "54bf71dc-4496-4d3d-a6db-24d7e71f54b9": 1798092184,
       "ebb76d2d-56a4-44b1-ad2d-861bf926ce49": 1798099399,
-      "3bdc952b-d9f0-4083-a85d-ddddc3220143": 1798552990
+      "3bdc952b-d9f0-4083-a85d-ddddc3220143": 1798552990,
+      "6fc868eb-1069-4f68-adba-b02be122cf90": 1798700592
     },
     "smartrecruiters:freshworks": {
       "744000167045390": 1797288270,
@@ -22233,7 +22234,11 @@
       "744000169491729": 1798697042,
       "744000169491679": 1798697042,
       "744000169491639": 1798697042,
-      "744000169492999": 1798698444
+      "744000169492999": 1798698444,
+      "744000169494879": 1798700615,
+      "744000169494829": 1798700615,
+      "744000169494310": 1798700615,
+      "744000169494539": 1798700615
     },
     "smartrecruiters:continental": {
       "744000167033180": 1797288286,
@@ -25806,7 +25811,9 @@
       "/job/India-GCC-Puppalaguda-Village/Sr-Staff-Software-Engineer-NodeJS_R2625698": 1798621374,
       "/job/Los-Angeles-CA/Senior-Executive-Underwriter--Wholesale-Property---Navigators--a-Brand-of-The-Hartford_R2627821": 1798660975,
       "/job/India-GCC-Puppalaguda-Village/Senior-Product-Manager_R2628125": 1798660975,
-      "/job/India-GCC-Puppalaguda-Village/Director---Engineering--AI-Security_R2628247": 1798660975
+      "/job/India-GCC-Puppalaguda-Village/Director---Engineering--AI-Security_R2628247": 1798660975,
+      "/job/India-GCC-Puppalaguda-Village/IND-Staff-Software-Engineer_R2627938": 1798700551,
+      "/job/India-GCC-Puppalaguda-Village/IND-Staff-Engineer--Data_R2627849": 1798700551
     },
     "workday:jda/JDA_Careers": {
       "/job/Monterrey/Sr-Support-Engineer-1---WMS_263138": 1797289375,
